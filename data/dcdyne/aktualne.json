@@ -1,6 +1,6 @@
 {
   "zdroj": "https://dcdyne.com/",
-  "zmeneno": "2026-11-25 21:31",
+  "zmeneno": "2026-11-28 22:09",
   "metoda": "selektor",
   "piva": [
     {
@@ -15,23 +15,23 @@
     },
     {
       "pozice": 2,
-      "pivovar": "Obora",
-      "nazev": "Malina SOUR",
+      "pivovar": "Twinberg",
+      "nazev": "Černý rybíz + borůvka + malina SOUR",
       "stupen": "",
       "alkohol": "",
       "styl": "",
       "dalsi": "",
-      "raw": "Malina SOUR (Obora)"
+      "raw": "Černý rybíz + borůvka + malina SOUR (Twinberg)"
     },
     {
       "pozice": 3,
-      "pivovar": "Únětice",
-      "nazev": "Xpa",
+      "pivovar": "Twinberg",
+      "nazev": "NZ IPA",
       "stupen": "12",
       "alkohol": "",
-      "styl": "IPA",
+      "styl": "",
       "dalsi": "",
-      "raw": "Xpa 12° IPA (Únětice)"
+      "raw": "NZ IPA 12° (Twinberg)"
     },
     {
       "pozice": 4,

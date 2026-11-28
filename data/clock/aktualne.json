@@ -1,6 +1,6 @@
 {
   "zdroj": "https://www.pivniceclock.cz/nabidka/",
-  "zmeneno": "2026-11-27 18:58",
+  "zmeneno": "2026-11-28 22:09",
   "metoda": "nadpis",
   "piva": [
     {
@@ -36,16 +36,6 @@
     {
       "pozice": 4,
       "pivovar": "Clock",
-      "nazev": "Podzim",
-      "stupen": "13",
-      "alkohol": "",
-      "styl": "NEIPA",
-      "dalsi": "",
-      "raw": "13° Podzim (NEIPA)"
-    },
-    {
-      "pozice": 5,
-      "pivovar": "Clock",
       "nazev": "VánočníLežák",
       "stupen": "13",
       "alkohol": "",
@@ -54,7 +44,7 @@
       "raw": "13° VánočníLežák (Polotmavý ležák)"
     },
     {
-      "pozice": 6,
+      "pozice": 5,
       "pivovar": "Clock",
       "nazev": "Bezovka",
       "stupen": "",
@@ -64,7 +54,7 @@
       "raw": "Bezovka (Limonáda)"
     },
     {
-      "pozice": 7,
+      "pozice": 6,
       "pivovar": "Clock",
       "nazev": "Krystus",
       "stupen": "",

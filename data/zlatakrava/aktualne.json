@@ -1,6 +1,6 @@
 {
   "zdroj": "https://zk.vhost.cz/",
-  "zmeneno": "2026-11-24 15:54",
+  "zmeneno": "2026-11-28 22:09",
   "metoda": "selektor",
   "piva": [
     {
@@ -16,12 +16,12 @@
     {
       "pozice": 2,
       "pivovar": "Zlatá kráva",
-      "nazev": "TRACTOR IPA",
+      "nazev": "MIKULÁŠ",
       "stupen": "14",
       "alkohol": "",
-      "styl": "Pivo s měděným odstínem má jemnou chmelovou vůni citrusových plodů, v doznívání je pak…",
+      "styl": "White IPA s lehkým nádechem mandarinky, kokosu a lehký nádech cedru",
       "dalsi": "",
-      "raw": "Zlatá kráva | 14 TRACTOR IPA | Pivo s měděným odstínem má jemnou chmelovou vůni citrusových plodů, v doznívání je pak výrazná chmelová hořkost."
+      "raw": "Zlatá kráva | 14 MIKULÁŠ | White IPA s lehkým nádechem mandarinky, kokosu a lehký nádech cedru."
     },
     {
       "pozice": 3,
@@ -55,13 +55,13 @@
     },
     {
       "pozice": 6,
-      "pivovar": "",
-      "nazev": "Zlatá kráva",
-      "stupen": "",
+      "pivovar": "Zlatá kráva",
+      "nazev": "ANDĚL",
+      "stupen": "13",
       "alkohol": "",
-      "styl": "",
+      "styl": "Světlý spodně kvašený speciál",
       "dalsi": "",
-      "raw": "Zlatá kráva"
+      "raw": "Zlatá kráva | 13 ANDĚL | Světlý spodně kvašený speciál. Klasické české pivo s lahodnou plností, vyváženou chmelovou chutí, jemným řízem a zlatavou barvou. Vyšší, ale lahodná hořkost piva, je dosažena trojitým dávkováním chmele."
     },
     {
       "pozice": 7,

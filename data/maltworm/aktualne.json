@@ -1,6 +1,6 @@
 {
   "zdroj": "https://maltworm.cz/dnes-na-cepu/",
-  "zmeneno": "2026-11-28 20:07",
+  "zmeneno": "2026-11-28 22:09",
   "metoda": "selektor",
   "piva": [
     {
@@ -15,13 +15,13 @@
     },
     {
       "pozice": 2,
-      "pivovar": "Libertas",
-      "nazev": "Bohemian Beer 10",
-      "stupen": "10",
-      "alkohol": "4",
-      "styl": "Pale Lager",
+      "pivovar": "Sibeeria",
+      "nazev": "Iwa",
+      "stupen": "9",
+      "alkohol": "3.4",
+      "styl": "New World Pale Lager",
       "dalsi": "",
-      "raw": "Libertas Bohemian Beer 10 | Pale Lager | 10° | 4% | Libertas"
+      "raw": "Sibeeria Iwa | New World Pale Lager | 9° | 3,4% | Sibeeria"
     },
     {
       "pozice": 3,
