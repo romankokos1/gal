@@ -1,6 +1,6 @@
 {
   "zdroj": "https://beerknir.cz/",
-  "zmeneno": "2026-11-25 15:26",
+  "zmeneno": "2026-11-28 20:07",
   "metoda": "selektor",
   "piva": [
     {
@@ -55,13 +55,13 @@
     },
     {
       "pozice": 6,
-      "pivovar": "SQBRU",
-      "nazev": "SICKY BOY",
+      "pivovar": "Sibeeria",
+      "nazev": "The Toastmaster",
       "stupen": "14",
-      "alkohol": "6.4",
-      "styl": "IPA",
+      "alkohol": "6.3",
+      "styl": "West coast IPA",
       "dalsi": "",
-      "raw": "SICKY BOY 14° | IPA | 14° | 6.4% | Pivovar SQBRU"
+      "raw": "The Toastmaster 14° | West coast IPA | 14° | 6.3% | Pivovar Sibeeria"
     }
   ]
 }
