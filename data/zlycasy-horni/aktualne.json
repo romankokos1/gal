@@ -1,6 +1,6 @@
 {
   "zdroj": "https://zlycasy.eu/section:horni-bar",
-  "zmeneno": "2026-11-27 16:56",
+  "zmeneno": "2026-11-28 18:05",
   "metoda": "selektor",
   "piva": [
     {
@@ -55,26 +55,6 @@
     },
     {
       "pozice": 6,
-      "pivovar": "Schneider",
-      "nazev": "Weisse Original",
-      "stupen": "13",
-      "alkohol": "",
-      "styl": "",
-      "dalsi": "",
-      "raw": "Schneider Weisse Original 13°"
-    },
-    {
-      "pozice": 7,
-      "pivovar": "Bad Flash",
-      "nazev": "Blackcurrant & Pink Pepper Sour Ale",
-      "stupen": "12",
-      "alkohol": "",
-      "styl": "",
-      "dalsi": "",
-      "raw": "Bad Flash Blackcurrant & Pink Pepper 12° Sour Ale | 0,3l"
-    },
-    {
-      "pozice": 8,
       "pivovar": "Bad Flash",
       "nazev": "Citra IPL",
       "stupen": "12",
@@ -84,7 +64,7 @@
       "raw": "Bad Flash Citra IPL 12°"
     },
     {
-      "pozice": 9,
+      "pozice": 7,
       "pivovar": "Bad Flash",
       "nazev": "Summer Sadness Pale Ale",
       "stupen": "10",
@@ -94,7 +74,7 @@
       "raw": "Bad Flash Summer Sadness 10° Pale Ale"
     },
     {
-      "pozice": 10,
+      "pozice": 8,
       "pivovar": "Bad Flash",
       "nazev": "Fotbalová jedenáctka světlý ležák",
       "stupen": "11",
@@ -104,7 +84,7 @@
       "raw": "Bad Flash Fotbalová jedenáctka 11° světlý ležák"
     },
     {
-      "pozice": 11,
+      "pozice": 9,
       "pivovar": "Bad Flash",
       "nazev": "Mini Boss NEIPA",
       "stupen": "9",
@@ -114,7 +94,7 @@
       "raw": "Bad Flash Mini Boss 9° NEIPA | 0,4l"
     },
     {
-      "pozice": 12,
+      "pozice": 10,
       "pivovar": "Lomnický",
       "nazev": "Bierzeit světlý ležák",
       "stupen": "11",
@@ -124,7 +104,7 @@
       "raw": "Lomnický Bierzeit 11° světlý ležák"
     },
     {
-      "pozice": 13,
+      "pozice": 11,
       "pivovar": "Bad Flash",
       "nazev": "Podél plotu Sour Ale",
       "stupen": "10",

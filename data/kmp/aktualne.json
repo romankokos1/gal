@@ -1,6 +1,6 @@
 {
   "zdroj": "https://www.klubmalychpivovaru.cz/",
-  "zmeneno": "2026-11-26 21:01",
+  "zmeneno": "2026-11-28 18:05",
   "metoda": "selektor",
   "piva": [
     {
@@ -15,13 +15,13 @@
     },
     {
       "pozice": 2,
-      "pivovar": "Hubertus Kácov",
-      "nazev": "Zelený Chmel",
+      "pivovar": "Stadioner",
+      "nazev": "Profesor",
       "stupen": "12",
-      "alkohol": "4.7",
-      "styl": "světlý ležák s čerstvým chmelem",
+      "alkohol": "5.1",
+      "styl": "světlý ležák",
       "dalsi": "",
-      "raw": "Hubertus Kácov - Zelený Chmel, světlý ležák s čerstvým chmelem 12° sv., 4, 7% vol. Alc"
+      "raw": "Stadioner - Profesor, světlý ležák, 12° sv. nef., 5, 1% vol. Alc"
     },
     {
       "pozice": 3,
@@ -75,13 +75,13 @@
     },
     {
       "pozice": 8,
-      "pivovar": "SQBRU & HOPFENNEBEL",
-      "nazev": "Hazy Pale Ale",
+      "pivovar": "Kompresor/Joe's Garage, Czech Pale Ale",
+      "nazev": "z novošlechtěných žateckých chmelů",
       "stupen": "11",
-      "alkohol": "5.3",
+      "alkohol": "4.4",
       "styl": "",
       "dalsi": "",
-      "raw": "SQBRU- HOPFENNEBEL - Hazy Pale Ale, 11° sv. nef., 5, 3% vol. Alc"
+      "raw": "Kompresor/Joe's Garage, Czech Pale Ale - z novošlechtěných žateckých chmelů 11° sv. nef., 4, 4% vol. Alc, 30 IBU"
     },
     {
       "pozice": 9,
@@ -95,13 +95,13 @@
     },
     {
       "pozice": 10,
-      "pivovar": "Radouš",
-      "nazev": "Stodolní",
+      "pivovar": "Stadioner",
+      "nazev": "Požárník",
       "stupen": "10",
-      "alkohol": "4",
+      "alkohol": "4.2",
       "styl": "světlé výčepní",
       "dalsi": "",
-      "raw": "Radouš - Stodolní, světlé výčepní, 10° sv. nef., 4% vol. Alc, 28 IBU"
+      "raw": "Stadioner - Požárník, světlé výčepní, 10° sv. nef., 4, 2% vol. Alc"
     }
   ]
 }
