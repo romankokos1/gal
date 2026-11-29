@@ -1,6 +1,6 @@
 {
   "zdroj": "https://www.klubmalychpivovaru.cz/",
-  "zmeneno": "2026-11-28 18:05",
+  "zmeneno": "2026-11-29 18:30",
   "metoda": "selektor",
   "piva": [
     {
@@ -45,43 +45,43 @@
     },
     {
       "pozice": 5,
-      "pivovar": "SQBRU",
-      "nazev": "Lassi Milkshake Breakfast of Champions",
-      "stupen": "14",
-      "alkohol": "6.4",
-      "styl": "Kyseláč s jahodou, malinou, banánem a černým rybízem",
+      "pivovar": "",
+      "nazev": "Kynšperský pivovar",
+      "stupen": "12",
+      "alkohol": "5",
+      "styl": "Zajíc, jantarový ležák",
       "dalsi": "",
-      "raw": "SQBRU - Lassi Milkshake Breakfast of Champions, Kyseláč s jahodou, malinou, banánem a černým rybízem , 14° sv. nef., 6, 4% vol. Alc"
+      "raw": "Kynšperský pivovar, Zajíc, jantarový ležák, 12° polotm. nef., 5% vol. Alc, 32 IBU"
     },
     {
       "pozice": 6,
-      "pivovar": "SQBRU",
-      "nazev": "Whiteout",
-      "stupen": "14",
-      "alkohol": "6.2",
-      "styl": "White Stout s kávou a kakaovými boby",
+      "pivovar": "The Barn Beer Co.",
+      "nazev": "Suavamente",
+      "stupen": "16",
+      "alkohol": "6",
+      "styl": "New England IPA",
       "dalsi": "",
-      "raw": "SQBRU - Whiteout, White Stout s kávou a kakaovými boby, 14° sv. nef., 6, 2% vol. Alc"
+      "raw": "The Barn Beer Co. - Suavamente, New England IPA, 16° sv. nef., 6% vol. Alc, 25 IBU"
     },
     {
       "pozice": 7,
-      "pivovar": "Václav",
-      "nazev": "Murica",
-      "stupen": "11",
-      "alkohol": "4.3",
-      "styl": "American Pale Ale",
+      "pivovar": "",
+      "nazev": "Permon P.I.P.A.",
+      "stupen": "14",
+      "alkohol": "5.8",
+      "styl": "India Pale Ale",
       "dalsi": "",
-      "raw": "Václav - Murica, American Pale Ale, 11° sv. nef., 4, 3% vol. Alc, 32 IBU"
+      "raw": "Permon P.I.P.A., India Pale Ale, 14° sv. nef., 5, 8% vol. Alc"
     },
     {
       "pozice": 8,
-      "pivovar": "Kompresor/Joe's Garage, Czech Pale Ale",
-      "nazev": "z novošlechtěných žateckých chmelů",
-      "stupen": "11",
-      "alkohol": "4.4",
-      "styl": "",
+      "pivovar": "Nachmelená Opice",
+      "nazev": "Sun APA",
+      "stupen": "12",
+      "alkohol": "5.2",
+      "styl": "American Pale Ale",
       "dalsi": "",
-      "raw": "Kompresor/Joe's Garage, Czech Pale Ale - z novošlechtěných žateckých chmelů 11° sv. nef., 4, 4% vol. Alc, 30 IBU"
+      "raw": "Nachmelená Opice - Sun APA, American Pale Ale, 12° sv. nef., 5, 2% vol. Alc, 36 IBU"
     },
     {
       "pozice": 9,

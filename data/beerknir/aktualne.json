@@ -1,6 +1,6 @@
 {
   "zdroj": "https://beerknir.cz/",
-  "zmeneno": "2026-11-28 20:07",
+  "zmeneno": "2026-11-29 18:30",
   "metoda": "selektor",
   "piva": [
     {
@@ -35,13 +35,13 @@
     },
     {
       "pozice": 4,
-      "pivovar": "Obora",
-      "nazev": "Gose Lemongrass",
-      "stupen": "12",
-      "alkohol": "4.9",
-      "styl": "Gose",
+      "pivovar": "Chroust",
+      "nazev": "Glogg (, 5.5%)",
+      "stupen": "14",
+      "alkohol": "5.5",
+      "styl": "Sour s brusinkou, višní a skořicí",
       "dalsi": "",
-      "raw": "Gose Lemongrass 12° | Gose | 12° | 4.9% | Pivovar Obora"
+      "raw": "Glogg 14° (, 5.5%) | Sour s brusinkou, višní a skořicí | 14° | 5.5% | Pivovar Chroust"
     },
     {
       "pozice": 5,
