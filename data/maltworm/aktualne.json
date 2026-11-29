@@ -1,6 +1,6 @@
 {
   "zdroj": "https://maltworm.cz/dnes-na-cepu/",
-  "zmeneno": "2026-11-29 00:11",
+  "zmeneno": "2026-11-29 14:26",
   "metoda": "selektor",
   "piva": [
     {
@@ -75,13 +75,13 @@
     },
     {
       "pozice": 8,
-      "pivovar": "Obora",
-      "nazev": "Philadelphia Sour Marakuja a mango",
-      "stupen": "12",
-      "alkohol": "4.4",
-      "styl": "Passion Fruit & Mango Sour Ale",
+      "pivovar": "Libertas",
+      "nazev": "Berliner Weisse Blackberry & Blueberry",
+      "stupen": "10",
+      "alkohol": "4.2",
+      "styl": "Blackberry & Blueberry Sour Ale",
       "dalsi": "",
-      "raw": "Obora Philadelphia Sour Marakuja a mango | Passion Fruit & Mango Sour Ale | 12° | 4,4% | Obora"
+      "raw": "Libertas Berliner Weisse Blackberry & Blueberry | Blackberry & Blueberry Sour Ale | 10° | 4,2% | Libertas"
     },
     {
       "pozice": 9,

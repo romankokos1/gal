@@ -1,6 +1,6 @@
 {
   "zdroj": "https://www.pivniceclock.cz/nabidka/",
-  "zmeneno": "2026-11-28 22:09",
+  "zmeneno": "2026-11-29 14:26",
   "metoda": "nadpis",
   "piva": [
     {
@@ -26,6 +26,16 @@
     {
       "pozice": 3,
       "pivovar": "Clock",
+      "nazev": "Clock",
+      "stupen": "12",
+      "alkohol": "",
+      "styl": "American Pale Ale",
+      "dalsi": "",
+      "raw": "12° Clock (American Pale Ale)"
+    },
+    {
+      "pozice": 4,
+      "pivovar": "Clock",
       "nazev": "Tekutý Kapr",
       "stupen": "12",
       "alkohol": "",
@@ -34,7 +44,7 @@
       "raw": "12° Tekutý Kapr (Brut IPA)"
     },
     {
-      "pozice": 4,
+      "pozice": 5,
       "pivovar": "Clock",
       "nazev": "VánočníLežák",
       "stupen": "13",
@@ -44,7 +54,7 @@
       "raw": "13° VánočníLežák (Polotmavý ležák)"
     },
     {
-      "pozice": 5,
+      "pozice": 6,
       "pivovar": "Clock",
       "nazev": "Bezovka",
       "stupen": "",
@@ -54,7 +64,7 @@
       "raw": "Bezovka (Limonáda)"
     },
     {
-      "pozice": 6,
+      "pozice": 7,
       "pivovar": "Clock",
       "nazev": "Krystus",
       "stupen": "",

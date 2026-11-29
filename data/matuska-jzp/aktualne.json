@@ -1,6 +1,6 @@
 {
   "zdroj": "https://script.google.com/macros/s/AKfycbwjbw54JsFO2Vt_HA8qMqidmMJyxUVEwJyGm_aVaUxD1BQdGj9gWBogD4i3ZZL8ZxBo/exec",
-  "zmeneno": "2026-11-27 23:02",
+  "zmeneno": "2026-11-29 14:26",
   "metoda": "selektor",
   "piva": [
     {
@@ -15,13 +15,13 @@
     },
     {
       "pozice": 2,
-      "pivovar": "Matuška",
-      "nazev": "DŘEVO",
-      "stupen": "19",
-      "alkohol": "7.8",
-      "styl": "WOOD-AGED DOPPELBOCK",
+      "pivovar": "VIK",
+      "nazev": "SOURPRISE!",
+      "stupen": "6",
+      "alkohol": "0.5",
+      "styl": "ALC. FREE SOUR ALE",
       "dalsi": "",
-      "raw": "DŘEVO | WOOD-AGED DOPPELBOCK | 19° | 7,8 %"
+      "raw": "VIK - SOURPRISE! | ALC. FREE SOUR ALE | 6° | 0,5 %"
     },
     {
       "pozice": 3,
@@ -35,13 +35,13 @@
     },
     {
       "pozice": 4,
-      "pivovar": "VIK",
-      "nazev": "SOURPRISE!",
-      "stupen": "6",
-      "alkohol": "0.5",
-      "styl": "ALC. FREE SOUR ALE",
+      "pivovar": "BOARD",
+      "nazev": "JÍZDA Z PIVA",
+      "stupen": "11",
+      "alkohol": "4.5",
+      "styl": "GOSE",
       "dalsi": "",
-      "raw": "VIK - SOURPRISE! | ALC. FREE SOUR ALE | 6° | 0,5 %"
+      "raw": "BOARD: JÍZDA Z PIVA | GOSE | 11° | 4,5 %"
     },
     {
       "pozice": 5,
@@ -55,13 +55,13 @@
     },
     {
       "pozice": 6,
-      "pivovar": "BOARD",
-      "nazev": "JÍZDA Z PIVA",
-      "stupen": "11",
-      "alkohol": "4.5",
-      "styl": "GOSE",
+      "pivovar": "Matuška",
+      "nazev": "ADVENTNÍ FENIX # 1 KOKOSKA",
+      "stupen": "24",
+      "alkohol": "",
+      "styl": "INFUSED STOUT",
       "dalsi": "",
-      "raw": "BOARD: JÍZDA Z PIVA | GOSE | 11° | 4,5 %"
+      "raw": "ADVENTNÍ FENIX # 1 KOKOSKA | INFUSED STOUT | 24° | 0.084"
     },
     {
       "pozice": 7,
@@ -76,12 +76,12 @@
     {
       "pozice": 8,
       "pivovar": "Matuška",
-      "nazev": "SV. MARTIN",
-      "stupen": "16",
-      "alkohol": "6.3",
-      "styl": "LAGER",
+      "nazev": "DŘEVO",
+      "stupen": "19",
+      "alkohol": "7.8",
+      "styl": "WOOD-AGED DOPPELBOCK",
       "dalsi": "",
-      "raw": "SV. MARTIN | LAGER | 16° | 6,3 %"
+      "raw": "DŘEVO | WOOD-AGED DOPPELBOCK | 19° | 7,8 %"
     }
   ]
 }

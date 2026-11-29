@@ -1,6 +1,6 @@
 {
   "zdroj": "https://www.facebook.com/barnapalme/",
-  "zmeneno": "2026-11-28 12:03",
+  "zmeneno": "2026-11-29 13:24",
   "metoda": "rucne",
   "piva": [
     {
@@ -25,6 +25,16 @@
     },
     {
       "pozice": 3,
+      "pivovar": "MadCat",
+      "nazev": "Jedenáctka",
+      "stupen": "11",
+      "alkohol": "",
+      "styl": "světlý ležák",
+      "dalsi": "",
+      "raw": "MadCat Jedenáctka světlý ležák 11"
+    },
+    {
+      "pozice": 4,
       "pivovar": "Zichovec",
       "nazev": "The Irish Black Stout - infuze cherry cola",
       "stupen": "11",
@@ -34,7 +44,7 @@
       "raw": "Zichovec The Irish Black Stout - infuze cherry cola 11"
     },
     {
-      "pozice": 4,
+      "pozice": 5,
       "pivovar": "SQBRU",
       "nazev": "APA 810",
       "stupen": "11",
@@ -44,7 +54,7 @@
       "raw": "SQBRU APA 810 11"
     },
     {
-      "pozice": 5,
+      "pozice": 6,
       "pivovar": "Napalmě",
       "nazev": "Krém Béčko bezlepkový NZ Cream",
       "stupen": "11",
@@ -52,16 +62,6 @@
       "styl": "Ale",
       "dalsi": "",
       "raw": "Napalmě Krém Béčko bezlepkový NZ Cream Ale 11"
-    },
-    {
-      "pozice": 6,
-      "pivovar": "Beránek",
-      "nazev": "Ovečka",
-      "stupen": "11",
-      "alkohol": "",
-      "styl": "světlý ležák",
-      "dalsi": "",
-      "raw": "Beránek Ovečka světlý ležák 11"
     },
     {
       "pozice": 7,
@@ -96,12 +96,12 @@
     {
       "pozice": 10,
       "pivovar": "Zichovec",
-      "nazev": "Vánoční Zmrzka Vegan Ice Cream",
-      "stupen": "18",
+      "nazev": "Anything Gose: Dark Fruits",
+      "stupen": "16",
       "alkohol": "",
-      "styl": "Sour",
+      "styl": "Imperial Gose",
       "dalsi": "",
-      "raw": "Zichovec Vánoční Zmrzka Vegan Ice Cream Sour 18"
+      "raw": "Zichovec Anything Gose: Dark Fruits Imperial Gose 16"
     },
     {
       "pozice": 11,
