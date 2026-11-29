@@ -1,6 +1,6 @@
 {
   "zdroj": "https://www.crafthouse.cz/en/",
-  "zmeneno": "2026-11-27 16:56",
+  "zmeneno": "2026-11-30 00:36",
   "metoda": "selektor",
   "piva": [
     {
@@ -115,16 +115,6 @@
     },
     {
       "pozice": 12,
-      "pivovar": "Čestmír",
-      "nazev": "IPA 16 – Ratamahatta",
-      "stupen": "",
-      "alkohol": "7",
-      "styl": "IPA - American",
-      "dalsi": "",
-      "raw": "IPA 16 – Ratamahatta | IPA - American | 7% ABV | Pivovar Čestmír / CZ"
-    },
-    {
-      "pozice": 13,
       "pivovar": "Potmehúd",
       "nazev": "Weizenbock",
       "stupen": "",
@@ -134,7 +124,7 @@
       "raw": "Weizenbock | Bock - Weizenbock | 7.3% ABV | Pivovar Potmehúd /"
     },
     {
-      "pozice": 14,
+      "pozice": 13,
       "pivovar": "Obora",
       "nazev": "Ale NE",
       "stupen": "",
@@ -144,7 +134,7 @@
       "raw": "Ale NE | IPA - New England / Hazy | 5% ABV | Pivovar Obora / CZ"
     },
     {
-      "pozice": 15,
+      "pozice": 14,
       "pivovar": "ZICHOVEC",
       "nazev": "Nectar of Happiness 17",
       "stupen": "",
@@ -154,7 +144,7 @@
       "raw": "Nectar of Happiness 17 | IPA - New England / Hazy | 7% ABV | Pivovar ZICHOVEC / CZ"
     },
     {
-      "pozice": 16,
+      "pozice": 15,
       "pivovar": "Sibeeria",
       "nazev": "Smoke Lady",
       "stupen": "",
@@ -164,17 +154,7 @@
       "raw": "Smoke Lady | Rauchbier | 5.5% ABV | Sibeeria Brewery / CZ"
     },
     {
-      "pozice": 17,
-      "pivovar": "Brewnicorn",
-      "nazev": "Stromeček",
-      "stupen": "",
-      "alkohol": "8.6",
-      "styl": "IPA - Imperial / Double",
-      "dalsi": "",
-      "raw": "Stromeček | IPA - Imperial / Double | 8.6% ABV | Brewnicorn / CZ"
-    },
-    {
-      "pozice": 18,
+      "pozice": 16,
       "pivovar": "Raven",
       "nazev": "Sun Blast IPA",
       "stupen": "",
@@ -184,7 +164,7 @@
       "raw": "Sun Blast IPA | IPA - American | 6.2% ABV | Pivovar Raven / CZ"
     },
     {
-      "pozice": 19,
+      "pozice": 17,
       "pivovar": "Volt",
       "nazev": "Blackout",
       "stupen": "",
@@ -194,7 +174,7 @@
       "raw": "Blackout | Stout - Irish Dry | 6.5% ABV | Pivovar Volt / CZ"
     },
     {
-      "pozice": 20,
+      "pozice": 18,
       "pivovar": "Mazák",
       "nazev": "Baltic Porter",
       "stupen": "",
@@ -204,7 +184,7 @@
       "raw": "Baltic Porter | Porter - Baltic | 6.8% ABV | Pivovar Mazák / CZ"
     },
     {
-      "pozice": 21,
+      "pozice": 19,
       "pivovar": "Brouwerij De Brabandere",
       "nazev": "Petrus Red",
       "stupen": "",
@@ -214,7 +194,7 @@
       "raw": "Petrus Red | Fruit Beer | 8.5% ABV | Brouwerij De Brabandere / BE"
     },
     {
-      "pozice": 22,
+      "pozice": 20,
       "pivovar": "FALKON",
       "nazev": "BOCHÁNEK",
       "stupen": "",
