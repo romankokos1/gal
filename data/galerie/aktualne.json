@@ -1,6 +1,6 @@
 {
   "zdroj": "https://www.galeriepiva.cz/",
-  "zmeneno": "2026-11-29 15:58",
+  "zmeneno": "2026-11-29 17:30",
   "metoda": "nadpis",
   "piva": [
     {
@@ -15,13 +15,13 @@
     },
     {
       "pozice": 2,
-      "pivovar": "BEER KNÍR",
-      "nazev": "Shave me! knír",
+      "pivovar": "WYWAR",
+      "nazev": "Citra APA",
       "stupen": "12",
-      "alkohol": "5.1",
-      "styl": "American pale ALE (simcoe)",
+      "alkohol": "4.8",
+      "styl": "Single Hop Ale",
       "dalsi": "",
-      "raw": "BEER KNÍR – Shave me! knír 12°/5,1% American pale ALE (simcoe)"
+      "raw": "WYWAR – Citra APA 12°/4,8% Single Hop Ale"
     },
     {
       "pozice": 3,
@@ -35,13 +35,13 @@
     },
     {
       "pozice": 4,
-      "pivovar": "TWINBERG",
-      "nazev": "Arabeerska",
-      "stupen": "13",
-      "alkohol": "5.3",
-      "styl": "Juicy Candies NEIPA (ipa s rozpuštěnými želé bonbony)",
+      "pivovar": "ZICHOVEC & STRAHOV",
+      "nazev": "Germknödel",
+      "stupen": "17",
+      "alkohol": "7",
+      "styl": "Bock s mákem a vanilkou",
       "dalsi": "",
-      "raw": "TWINBERG – Arabeerska 13°/5,3% Juicy Candies NEIPA (ipa s rozpuštěnými želé bonbony)"
+      "raw": "ZICHOVEC & STRAHOV – Germknödel 17°/7% Bock s mákem a vanilkou"
     },
     {
       "pozice": 5,
