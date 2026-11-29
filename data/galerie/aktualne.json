@@ -1,6 +1,6 @@
 {
   "zdroj": "https://www.galeriepiva.cz/",
-  "zmeneno": "2026-11-29 20:02",
+  "zmeneno": "2026-11-29 21:34",
   "metoda": "nadpis",
   "piva": [
     {
@@ -45,13 +45,13 @@
     },
     {
       "pozice": 5,
-      "pivovar": "PIVEČKA",
-      "nazev": "Grapefruit and Rosemary",
-      "stupen": "11",
-      "alkohol": "4.7",
-      "styl": "Gose s grepem, rozmarýnem a solí",
+      "pivovar": "ZICHOVEC",
+      "nazev": "Vánoční zmrzka",
+      "stupen": "18",
+      "alkohol": "5",
+      "styl": "Sour (švestky, zázvor, perníkové koření, vanilka)",
       "dalsi": "",
-      "raw": "PIVEČKA – Grapefruit and Rosemary 11°/4,7% Gose s grepem, rozmarýnem a solí"
+      "raw": "ZICHOVEC – Vánoční zmrzka 18°/5% Sour (švestky, zázvor, perníkové koření, vanilka)"
     }
   ]
 }
