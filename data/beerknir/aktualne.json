@@ -1,6 +1,6 @@
 {
   "zdroj": "https://beerknir.cz/",
-  "zmeneno": "2026-11-29 18:30",
+  "zmeneno": "2026-11-29 20:32",
   "metoda": "selektor",
   "piva": [
     {
@@ -45,13 +45,13 @@
     },
     {
       "pozice": 5,
-      "pivovar": "Hoppydog",
-      "nazev": "New Dog: Luna",
-      "stupen": "13",
-      "alkohol": "5.4",
-      "styl": "NEIPA",
+      "pivovar": "Černý Potoka",
+      "nazev": "Cloud Scanner",
+      "stupen": "15",
+      "alkohol": "6.5",
+      "styl": "NEIPA s chmely Motueka / Nelson",
       "dalsi": "",
-      "raw": "New Dog: Luna 13° | NEIPA | 13° | 5.4% | Pivovar Hoppydog"
+      "raw": "Cloud Scanner 15° | NEIPA s chmely Motueka / Nelson | 15° | 6.5% | Pivovar Černý Potoka"
     },
     {
       "pozice": 6,
