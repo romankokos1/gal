@@ -1,17 +1,17 @@
 {
   "zdroj": "https://www.galeriepiva.cz/",
-  "zmeneno": "2026-11-29 14:26",
+  "zmeneno": "2026-11-29 15:58",
   "metoda": "nadpis",
   "piva": [
     {
       "pozice": 1,
-      "pivovar": "CLOCK",
-      "nazev": "Anežka",
+      "pivovar": "LOMNICE",
+      "nazev": "Světlý ležák",
       "stupen": "11",
-      "alkohol": "4.8",
+      "alkohol": "4.6",
       "styl": "světlý ležák",
       "dalsi": "",
-      "raw": "CLOCK – Anežka 11°/4,8% světlý ležák"
+      "raw": "LOMNICE – Světlý ležák 11°/4,6% světlý ležák"
     },
     {
       "pozice": 2,
