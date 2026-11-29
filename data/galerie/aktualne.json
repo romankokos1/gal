@@ -1,17 +1,17 @@
 {
   "zdroj": "https://www.galeriepiva.cz/",
-  "zmeneno": "2026-11-29 17:30",
+  "zmeneno": "2026-11-29 20:02",
   "metoda": "nadpis",
   "piva": [
     {
       "pozice": 1,
-      "pivovar": "LOMNICE",
+      "pivovar": "CHROUST",
       "nazev": "Světlý ležák",
       "stupen": "11",
-      "alkohol": "4.6",
-      "styl": "světlý ležák",
+      "alkohol": "",
+      "styl": "5,1 světlý ležák",
       "dalsi": "",
-      "raw": "LOMNICE – Světlý ležák 11°/4,6% světlý ležák"
+      "raw": "CHROUST – Světlý ležák 11°/5,1 světlý ležák"
     },
     {
       "pozice": 2,
