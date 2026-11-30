@@ -1,6 +1,6 @@
 {
   "zdroj": "https://script.google.com/macros/s/AKfycbxr-NJuTt9ujr3HV01EbTPsczwLapK1ej_BzNaODyn9Jotj3iE_LzBcKvrsjbzV0kI/exec",
-  "zmeneno": "2026-11-30 16:30",
+  "zmeneno": "2026-12-01 00:37",
   "metoda": "selektor",
   "piva": [
     {
@@ -16,12 +16,12 @@
     {
       "pozice": 2,
       "pivovar": "Matuška",
-      "nazev": "BYLINNÝ BLAŽENEC",
-      "stupen": "12",
-      "alkohol": "4.8",
-      "styl": "BOTANICAL GOSE",
+      "nazev": "DŘEVO",
+      "stupen": "19",
+      "alkohol": "7.8",
+      "styl": "WOOD-AGED DOPPELBOCK",
       "dalsi": "",
-      "raw": "BYLINNÝ BLAŽENEC | BOTANICAL GOSE | 12° | 4,8 %"
+      "raw": "DŘEVO | WOOD-AGED DOPPELBOCK | 19° | 7,8 %"
     },
     {
       "pozice": 3,
@@ -35,13 +35,13 @@
     },
     {
       "pozice": 4,
-      "pivovar": "CLOCK",
-      "nazev": "KRYSTUS",
-      "stupen": "7",
-      "alkohol": "0.5",
-      "styl": "ALC. FREE IPA",
+      "pivovar": "Matuška",
+      "nazev": "BYLINNÝ BLAŽENEC",
+      "stupen": "12",
+      "alkohol": "4.8",
+      "styl": "BOTANICAL GOSE",
       "dalsi": "",
-      "raw": "CLOCK- KRYSTUS | ALC. FREE IPA | 7° | 0,5 %"
+      "raw": "BYLINNÝ BLAŽENEC | BOTANICAL GOSE | 12° | 4,8 %"
     },
     {
       "pozice": 5,
@@ -55,6 +55,26 @@
     },
     {
       "pozice": 6,
+      "pivovar": "CLOCK",
+      "nazev": "KRYSTUS",
+      "stupen": "7",
+      "alkohol": "0.5",
+      "styl": "ALC. FREE IPA",
+      "dalsi": "",
+      "raw": "CLOCK- KRYSTUS | ALC. FREE IPA | 7° | 0,5 %"
+    },
+    {
+      "pozice": 7,
+      "pivovar": "Matuška",
+      "nazev": "APOLLO GALAXY",
+      "stupen": "13",
+      "alkohol": "5.5",
+      "styl": "PALE ALE",
+      "dalsi": "",
+      "raw": "APOLLO GALAXY | PALE ALE | 13° | 5,5 %"
+    },
+    {
+      "pozice": 8,
       "pivovar": "Matuška",
       "nazev": "AUTOMAT OG IV.",
       "stupen": "14",
@@ -64,7 +84,7 @@
       "raw": "AUTOMAT OG IV. | COLD IPA | 14° | 0.059"
     },
     {
-      "pozice": 7,
+      "pozice": 9,
       "pivovar": "Matuška",
       "nazev": "RAPTOR",
       "stupen": "15",
@@ -74,7 +94,7 @@
       "raw": "RAPTOR | INDIA PALE ALE | 15° | 6,3 %"
     },
     {
-      "pozice": 8,
+      "pozice": 10,
       "pivovar": "NACHMELENÁ OPICE",
       "nazev": "NEIPA",
       "stupen": "15",
@@ -82,26 +102,6 @@
       "styl": "NEIPA",
       "dalsi": "",
       "raw": "NACHMELENÁ OPICE - NEIPA | NEIPA | 15° | 0.06"
-    },
-    {
-      "pozice": 9,
-      "pivovar": "Matuška",
-      "nazev": "DŘEVO",
-      "stupen": "19",
-      "alkohol": "7.8",
-      "styl": "WOOD-AGED DOPPELBOCK",
-      "dalsi": "",
-      "raw": "DŘEVO | WOOD-AGED DOPPELBOCK | 19° | 7,8 %"
-    },
-    {
-      "pozice": 10,
-      "pivovar": "Matuška",
-      "nazev": "FÉNIX",
-      "stupen": "24",
-      "alkohol": "8.5",
-      "styl": "IMPERIAl MILK STOUT",
-      "dalsi": "",
-      "raw": "FÉNIX | IMPERIAl MILK STOUT | 24° | 8,5 %"
     }
   ]
 }

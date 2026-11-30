@@ -1,6 +1,6 @@
 {
   "zdroj": "https://www.crafthouse.cz/en/",
-  "zmeneno": "2026-11-30 20:34",
+  "zmeneno": "2026-12-01 00:37",
   "metoda": "selektor",
   "piva": [
     {
@@ -202,6 +202,16 @@
       "styl": "Fruit Beer",
       "dalsi": "",
       "raw": "Petrus Red | Fruit Beer | 8.5% ABV | Brouwerij De Brabandere / BE"
+    },
+    {
+      "pozice": 21,
+      "pivovar": "Cobolis",
+      "nazev": "Meč Světla",
+      "stupen": "24",
+      "alkohol": "10.5",
+      "styl": "Stout - Russian Imperial",
+      "dalsi": "",
+      "raw": "Meč Světla 24° | Stout - Russian Imperial | 10.5% ABV | Cobolis / CZ"
     }
   ]
 }
