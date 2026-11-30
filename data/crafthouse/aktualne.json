@@ -1,6 +1,6 @@
 {
   "zdroj": "https://www.crafthouse.cz/en/",
-  "zmeneno": "2026-11-30 00:36",
+  "zmeneno": "2026-11-30 20:34",
   "metoda": "selektor",
   "piva": [
     {
@@ -155,6 +155,16 @@
     },
     {
       "pozice": 16,
+      "pivovar": "Brewnicorn",
+      "nazev": "Predátor",
+      "stupen": "",
+      "alkohol": "6.7",
+      "styl": "IPA - American",
+      "dalsi": "",
+      "raw": "Predátor | IPA - American | 6.7% ABV | Brewnicorn / CZ"
+    },
+    {
+      "pozice": 17,
       "pivovar": "Raven",
       "nazev": "Sun Blast IPA",
       "stupen": "",
@@ -164,7 +174,7 @@
       "raw": "Sun Blast IPA | IPA - American | 6.2% ABV | Pivovar Raven / CZ"
     },
     {
-      "pozice": 17,
+      "pozice": 18,
       "pivovar": "Volt",
       "nazev": "Blackout",
       "stupen": "",
@@ -174,7 +184,7 @@
       "raw": "Blackout | Stout - Irish Dry | 6.5% ABV | Pivovar Volt / CZ"
     },
     {
-      "pozice": 18,
+      "pozice": 19,
       "pivovar": "Mazák",
       "nazev": "Baltic Porter",
       "stupen": "",
@@ -184,7 +194,7 @@
       "raw": "Baltic Porter | Porter - Baltic | 6.8% ABV | Pivovar Mazák / CZ"
     },
     {
-      "pozice": 19,
+      "pozice": 20,
       "pivovar": "Brouwerij De Brabandere",
       "nazev": "Petrus Red",
       "stupen": "",
@@ -192,16 +202,6 @@
       "styl": "Fruit Beer",
       "dalsi": "",
       "raw": "Petrus Red | Fruit Beer | 8.5% ABV | Brouwerij De Brabandere / BE"
-    },
-    {
-      "pozice": 20,
-      "pivovar": "FALKON",
-      "nazev": "BOCHÁNEK",
-      "stupen": "",
-      "alkohol": "10.1",
-      "styl": "Stout - Russian Imperial",
-      "dalsi": "",
-      "raw": "BOCHÁNEK | Stout - Russian Imperial | 10.1% ABV | FALKON / CZ"
     }
   ]
 }
