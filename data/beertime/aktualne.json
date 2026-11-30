@@ -1,6 +1,6 @@
 {
   "zdroj": "https://www.beertime.pub/",
-  "zmeneno": "2026-11-27 23:02",
+  "zmeneno": "2026-11-30 16:30",
   "metoda": "selektor",
   "piva": [
     {
@@ -146,12 +146,12 @@
     {
       "pozice": 15,
       "pivovar": "OUD BEERSEL",
-      "nazev": "Rebarber",
+      "nazev": "Krieken",
       "stupen": "",
-      "alkohol": "5",
-      "styl": "Lambic with Rhubarb",
+      "alkohol": "6.8",
+      "styl": "Lambic with Sour Cherries",
       "dalsi": "",
-      "raw": "OUD BEERSEL | Rebarber | Lambic with Rhubarb, Alc. 5%"
+      "raw": "OUD BEERSEL | Krieken | Lambic with Sour Cherries, Alc. 6,8%"
     }
   ]
 }

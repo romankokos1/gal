@@ -1,6 +1,6 @@
 {
   "zdroj": "https://zlycasy.eu/section:prostredni-bar",
-  "zmeneno": "2026-11-27 14:54",
+  "zmeneno": "2026-11-30 16:30",
   "metoda": "selektor",
   "piva": [
     {
@@ -35,23 +35,23 @@
     },
     {
       "pozice": 4,
-      "pivovar": "Zvíkovský",
-      "nazev": "Rarášek pšeničné",
-      "stupen": "11",
+      "pivovar": "Bad Flash",
+      "nazev": "Mini Boss NEIPA",
+      "stupen": "9",
       "alkohol": "",
-      "styl": "",
+      "styl": "NEIPA",
       "dalsi": "",
-      "raw": "Zvíkovský Rarášek 11° pšeničné"
+      "raw": "Bad Flash Mini Boss NEIPA 9° | NEIPA | 0,4l"
     },
     {
       "pozice": 5,
       "pivovar": "Bad Flash",
-      "nazev": "Rock Café APA",
+      "nazev": "Bikini Ale",
       "stupen": "11",
       "alkohol": "",
-      "styl": "",
+      "styl": "Session Pale Ale",
       "dalsi": "",
-      "raw": "Bad Flash Rock Café APA 11°"
+      "raw": "Bad Flash Bikini Ale 11° | Session Pale Ale"
     },
     {
       "pozice": 6,
@@ -65,13 +65,13 @@
     },
     {
       "pozice": 7,
-      "pivovar": "Hendrych",
-      "nazev": "H11 světlý ležák",
-      "stupen": "",
+      "pivovar": "Zvíkovský",
+      "nazev": "Rarášek pšeničné",
+      "stupen": "11",
       "alkohol": "",
       "styl": "",
       "dalsi": "",
-      "raw": "Hendrych H11 světlý ležák"
+      "raw": "Zvíkovský Rarášek 11° pšeničné"
     },
     {
       "pozice": 8,
@@ -115,13 +115,13 @@
     },
     {
       "pozice": 12,
-      "pivovar": "Zvíkovská",
-      "nazev": "Zlatá Labuť",
-      "stupen": "11",
+      "pivovar": "Bad Flash",
+      "nazev": "Staročeská Stupická",
+      "stupen": "12",
       "alkohol": "",
-      "styl": "Světlý ležák",
+      "styl": "světlý ležák",
       "dalsi": "",
-      "raw": "Zvíkovská Zlatá Labuť 11° | Světlý ležák"
+      "raw": "Bad Flash Staročeská Stupická 12° | světlý ležák"
     }
   ]
 }

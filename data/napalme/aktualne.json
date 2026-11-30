@@ -1,6 +1,6 @@
 {
   "zdroj": "https://www.facebook.com/barnapalme/",
-  "zmeneno": "2026-11-29 13:24",
+  "zmeneno": "2026-11-30 14:09",
   "metoda": "rucne",
   "piva": [
     {
@@ -35,26 +35,6 @@
     },
     {
       "pozice": 4,
-      "pivovar": "Zichovec",
-      "nazev": "The Irish Black Stout - infuze cherry cola",
-      "stupen": "11",
-      "alkohol": "",
-      "styl": "",
-      "dalsi": "",
-      "raw": "Zichovec The Irish Black Stout - infuze cherry cola 11"
-    },
-    {
-      "pozice": 5,
-      "pivovar": "SQBRU",
-      "nazev": "APA 810",
-      "stupen": "11",
-      "alkohol": "",
-      "styl": "",
-      "dalsi": "",
-      "raw": "SQBRU APA 810 11"
-    },
-    {
-      "pozice": 6,
       "pivovar": "Napalmě",
       "nazev": "Krém Béčko bezlepkový NZ Cream",
       "stupen": "11",
@@ -64,24 +44,44 @@
       "raw": "Napalmě Krém Béčko bezlepkový NZ Cream Ale 11"
     },
     {
-      "pozice": 7,
-      "pivovar": "Napalmě",
-      "nazev": "Cannabis",
-      "stupen": "12",
+      "pozice": 5,
+      "pivovar": "Černý potoka",
+      "nazev": "Cold Fish",
+      "stupen": "11",
       "alkohol": "",
-      "styl": "gose",
+      "styl": "Hazy Session IPA",
       "dalsi": "",
-      "raw": "Napalmě Cannabis gose 12"
+      "raw": "Černý potoka Cold Fish Hazy Session IPA 11"
+    },
+    {
+      "pozice": 6,
+      "pivovar": "Mazák",
+      "nazev": "Vánoční Punč",
+      "stupen": "13",
+      "alkohol": "",
+      "styl": "Gose",
+      "dalsi": "",
+      "raw": "Mazák Vánoční Punč Gose 13"
+    },
+    {
+      "pozice": 7,
+      "pivovar": "Beránek",
+      "nazev": "Černá ovce",
+      "stupen": "14",
+      "alkohol": "",
+      "styl": "Tmavý ležák",
+      "dalsi": "",
+      "raw": "Beránek Černá ovce Tmavý ležák 14"
     },
     {
       "pozice": 8,
-      "pivovar": "SQBRU",
-      "nazev": "Sicky Boy",
-      "stupen": "14",
+      "pivovar": "Matuška",
+      "nazev": "Raptor",
+      "stupen": "15",
       "alkohol": "",
       "styl": "IPA",
       "dalsi": "",
-      "raw": "SQBRU Sicky Boy IPA 14"
+      "raw": "Matuška Raptor IPA 15"
     },
     {
       "pozice": 9,
