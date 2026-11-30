@@ -1,17 +1,17 @@
 {
   "zdroj": "https://www.kmpcb.cz/",
-  "zmeneno": "2026-11-28 14:01",
+  "zmeneno": "2026-11-30 22:36",
   "metoda": "selektor",
   "piva": [
     {
       "pozice": 1,
-      "pivovar": "Popelín",
-      "nazev": "HOŘKÁ",
+      "pivovar": "Kynšperský ZAJÍC",
+      "nazev": "Kynšperský ZAJÍC 10°",
       "stupen": "10",
       "alkohol": "",
       "styl": "",
       "dalsi": "",
-      "raw": "Popelín HOŘKÁ 10° sv.nef."
+      "raw": "Kynšperský ZAJÍC 10° sv.nef."
     },
     {
       "pozice": 2,
@@ -25,23 +25,23 @@
     },
     {
       "pozice": 3,
-      "pivovar": "Jílovice",
-      "nazev": "ležák",
-      "stupen": "11",
-      "alkohol": "",
-      "styl": "Ležák",
-      "dalsi": "",
-      "raw": "Jílovice ležák 11° sv.nef."
-    },
-    {
-      "pozice": 4,
       "pivovar": "Žumberk",
       "nazev": "ležák",
       "stupen": "11",
       "alkohol": "",
       "styl": "Ležák",
       "dalsi": "",
-      "raw": "-> Žumberk ležák 11° sv.nef."
+      "raw": "Žumberk ležák 11° sv.nef."
+    },
+    {
+      "pozice": 4,
+      "pivovar": "Jílovice",
+      "nazev": "ležák",
+      "stupen": "11",
+      "alkohol": "",
+      "styl": "Ležák",
+      "dalsi": "",
+      "raw": "-> Jílovice ležák 11° sv.nef."
     },
     {
       "pozice": 5,
@@ -55,66 +55,46 @@
     },
     {
       "pozice": 6,
-      "pivovar": "Cobolis",
-      "nazev": "PRAOTEC",
-      "stupen": "12",
-      "alkohol": "",
-      "styl": "",
-      "dalsi": "",
-      "raw": "Cobolis PRAOTEC 12° sv.nef."
-    },
-    {
-      "pozice": 7,
       "pivovar": "Rampušák",
       "nazev": "ležák",
       "stupen": "12",
       "alkohol": "",
       "styl": "Ležák",
       "dalsi": "",
-      "raw": "-> Rampušák ležák 12° sv.nef."
+      "raw": "Rampušák ležák 12° sv.nef."
     },
     {
-      "pozice": 8,
-      "pivovar": "Hulvát",
+      "pozice": 7,
+      "pivovar": "Kladenský",
       "nazev": "ležák",
       "stupen": "12",
       "alkohol": "",
       "styl": "Ležák",
       "dalsi": "",
-      "raw": "Hulvát ležák 12° sv.nef."
+      "raw": "Kladenský ležák 12° sv.nef."
+    },
+    {
+      "pozice": 8,
+      "pivovar": "Postřižiny",
+      "nazev": "Něžný BARBAR",
+      "stupen": "13",
+      "alkohol": "",
+      "styl": "polotmavé",
+      "dalsi": "",
+      "raw": "Postřižiny Něžný BARBAR 13° polotmavé"
     },
     {
       "pozice": 9,
-      "pivovar": "Kamenice nad Lipou",
-      "nazev": "Kamenice nad Lipou 13°",
-      "stupen": "13",
-      "alkohol": "",
-      "styl": "",
-      "dalsi": "",
-      "raw": "Kamenice nad Lipou 13° polotm.nef."
-    },
-    {
-      "pozice": 10,
-      "pivovar": "Potmehúd",
-      "nazev": "Weizenbock",
-      "stupen": "16",
-      "alkohol": "",
-      "styl": "pšeníčné",
-      "dalsi": "",
-      "raw": "Potmehúd Weizenbock 16° pšeníčné"
-    },
-    {
-      "pozice": 11,
       "pivovar": "Maisel's",
       "nazev": "Weisse",
       "stupen": "12",
       "alkohol": "",
       "styl": "pšeničné",
       "dalsi": "",
-      "raw": "-> Maisel's Weisse 12° pšeničné"
+      "raw": "Maisel's Weisse 12° pšeničné"
     },
     {
-      "pozice": 12,
+      "pozice": 10,
       "pivovar": "Čestmír",
       "nazev": "KORU",
       "stupen": "11",
@@ -124,47 +104,57 @@
       "raw": "Čestmír KORU 11° NZ NEIPA"
     },
     {
-      "pozice": 13,
-      "pivovar": "Thrill's",
-      "nazev": "Sea Level",
-      "stupen": "12",
-      "alkohol": "",
-      "styl": "ALE",
-      "dalsi": "",
-      "raw": "Thrill's Sea Level 12° ALE"
-    },
-    {
-      "pozice": 14,
-      "pivovar": "Matuška",
-      "nazev": "CALIFORNIA",
-      "stupen": "12",
-      "alkohol": "",
-      "styl": "APA",
-      "dalsi": "",
-      "raw": "Matuška CALIFORNIA 12° APA"
-    },
-    {
-      "pozice": 15,
-      "pivovar": "Cobolis",
-      "nazev": "Převážně neškodná",
-      "stupen": "13",
+      "pozice": 11,
+      "pivovar": "Č.Potoka",
+      "nazev": "Plecháč 242",
+      "stupen": "11",
       "alkohol": "",
       "styl": "Session IPA",
       "dalsi": "",
-      "raw": "Cobolis Převážně neškodná 13° Session IPA"
+      "raw": "-> Č.Potoka Plecháč 242 11° Session IPA"
+    },
+    {
+      "pozice": 12,
+      "pivovar": "Zichovec",
+      "nazev": "Mosaic ALE",
+      "stupen": "12",
+      "alkohol": "",
+      "styl": "",
+      "dalsi": "",
+      "raw": "Zichovec Mosaic ALE 12°"
+    },
+    {
+      "pozice": 13,
+      "pivovar": "Matuška",
+      "nazev": "Apollo Galaxy",
+      "stupen": "13",
+      "alkohol": "",
+      "styl": "ALE",
+      "dalsi": "",
+      "raw": "Matuška Apollo Galaxy 13° ALE"
+    },
+    {
+      "pozice": 14,
+      "pivovar": "Kocour",
+      "nazev": "SAMURAI",
+      "stupen": "14",
+      "alkohol": "",
+      "styl": "IPA",
+      "dalsi": "",
+      "raw": "Kocour SAMURAI 14° IPA"
+    },
+    {
+      "pozice": 15,
+      "pivovar": "HoppyDog",
+      "nazev": "NewDog",
+      "stupen": "15",
+      "alkohol": "",
+      "styl": "NEIPA (Galaxy/Sabro)",
+      "dalsi": "",
+      "raw": "HoppyDog NewDog 15° NEIPA (Galaxy/Sabro)"
     },
     {
       "pozice": 16,
-      "pivovar": "Clock",
-      "nazev": "TWIST",
-      "stupen": "14",
-      "alkohol": "",
-      "styl": "Red IPA",
-      "dalsi": "",
-      "raw": "Clock TWIST 14° Red IPA"
-    },
-    {
-      "pozice": 17,
       "pivovar": "Brewnicorn",
       "nazev": "RASPBERRY",
       "stupen": "11",
@@ -174,7 +164,7 @@
       "raw": "Brewnicorn RASPBERRY 11° Sour ALE"
     },
     {
-      "pozice": 18,
+      "pozice": 17,
       "pivovar": "Louka",
       "nazev": "Fresh Breakfast #007",
       "stupen": "13",
@@ -184,17 +174,17 @@
       "raw": "Louka Fresh Breakfast #007 13° Smoothie Sour (Hruška, Mirabelka, Papaja)"
     },
     {
-      "pozice": 19,
+      "pozice": 18,
       "pivovar": "FunkyFluid",
-      "nazev": "Gelato: White Fluff",
+      "nazev": "Gelato: Guilty Pleasure",
       "stupen": "",
       "alkohol": "5.5",
       "styl": "Pastry SOUR (PL)",
       "dalsi": "",
-      "raw": "FunkyFluid Gelato: White Fluff 5,5%Alc. Pastry SOUR (PL)"
+      "raw": "FunkyFluid Gelato: Guilty Pleasure 5,5%Alc. Pastry SOUR (PL)"
     },
     {
-      "pozice": 20,
+      "pozice": 19,
       "pivovar": "Kasteel",
       "nazev": "Rouge",
       "stupen": "",
@@ -204,7 +194,7 @@
       "raw": "Kasteel Rouge 8%Alc. (BELGIE - VIŠEŇ)"
     },
     {
-      "pozice": 21,
+      "pozice": 20,
       "pivovar": "Hákův",
       "nazev": "pivovar STOUT Šalvěj",
       "stupen": "14",
@@ -214,7 +204,7 @@
       "raw": "Hákův pivovar STOUT Šalvěj 14°"
     },
     {
-      "pozice": 22,
+      "pozice": 21,
       "pivovar": "Postřižiny",
       "nazev": "NYKOLA Grep",
       "stupen": "",
