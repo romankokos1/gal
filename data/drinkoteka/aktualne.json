@@ -1,6 +1,6 @@
 {
   "zdroj": "https://drinkoteka.cz/",
-  "zmeneno": "2026-11-30 16:30",
+  "zmeneno": "2026-12-01 16:01",
   "metoda": "selektor",
   "piva": [
     {
@@ -25,26 +25,6 @@
     },
     {
       "pozice": 3,
-      "pivovar": "černý potoka",
-      "nazev": "Cloud Scanner (Motueka / Nelson)",
-      "stupen": "",
-      "alkohol": "6.5",
-      "styl": "New England IPA",
-      "dalsi": "",
-      "raw": "Cloud Scanner (Motueka / Nelson) | New England IPA · 6.5% | černý potoka"
-    },
-    {
-      "pozice": 4,
-      "pivovar": "Piggy",
-      "nazev": "Elani Warm Up",
-      "stupen": "",
-      "alkohol": "6.0",
-      "styl": "New England IPA",
-      "dalsi": "",
-      "raw": "Elani Warm Up | New England IPA · 6.0% | Piggy"
-    },
-    {
-      "pozice": 5,
       "pivovar": "ZICHOVEC",
       "nazev": "Too Cold To Handle 14",
       "stupen": "",
@@ -54,7 +34,7 @@
       "raw": "Too Cold To Handle 14 | IPA - Cold · 6.5% | ZICHOVEC"
     },
     {
-      "pozice": 6,
+      "pozice": 4,
       "pivovar": "Ārpus",
       "nazev": "TDH Cryo Mosaic X Nectaron X Krush",
       "stupen": "",
@@ -64,7 +44,7 @@
       "raw": "TDH Cryo Mosaic X Nectaron X Krush | New England · 6.3% | Ārpus"
     },
     {
-      "pozice": 7,
+      "pozice": 5,
       "pivovar": "Verdant",
       "nazev": "High Fives",
       "stupen": "",
@@ -74,7 +54,7 @@
       "raw": "High Fives | New England IPA · 5.9% | Verdant"
     },
     {
-      "pozice": 8,
+      "pozice": 6,
       "pivovar": "Einsiedler",
       "nazev": "Schwarz bier",
       "stupen": "",
@@ -84,7 +64,7 @@
       "raw": "Schwarz bier | Schwarzbier · 5.0% | Einsiedler"
     },
     {
-      "pozice": 9,
+      "pozice": 7,
       "pivovar": "Transient Artisan Ales X Ārpus",
       "nazev": "Vanilla/Coffee Imperial Stout",
       "stupen": "",
@@ -94,7 +74,7 @@
       "raw": "Vanilla/Coffee Imperial Stout | 13.0% | Transient Artisan Ales X Ārpus"
     },
     {
-      "pozice": 10,
+      "pozice": 8,
       "pivovar": "Wild Creatures",
       "nazev": "Femme Fanale 2024",
       "stupen": "",
@@ -104,7 +84,7 @@
       "raw": "Femme Fanale 2024 | Wild Ale · 6.4% | Wild Creatures"
     },
     {
-      "pozice": 11,
+      "pozice": 9,
       "pivovar": "Verdant",
       "nazev": "DR:ink",
       "stupen": "",
