@@ -1,10 +1,20 @@
 {
   "zdroj": "https://maltworm.cz/dnes-na-cepu/",
-  "zmeneno": "2026-12-01 00:37",
+  "zmeneno": "2026-12-01 07:54",
   "metoda": "selektor",
   "piva": [
     {
       "pozice": 1,
+      "pivovar": "Hauskrecht",
+      "nazev": "Brněnská 11",
+      "stupen": "11",
+      "alkohol": "4.5",
+      "styl": "Czech Pale Lager",
+      "dalsi": "",
+      "raw": "Hauskrecht Brněnská 11 | Czech Pale Lager | 11° | 4,5% | Hauskrecht"
+    },
+    {
+      "pozice": 2,
       "pivovar": "Mazák",
       "nazev": "Vánoční polotmavý speciál",
       "stupen": "13",
@@ -14,7 +24,7 @@
       "raw": "Mazák Vánoční polotmavý speciál | Amber Lager | 13° | 5,5% | Mazák"
     },
     {
-      "pozice": 2,
+      "pozice": 3,
       "pivovar": "Sibeeria",
       "nazev": "The Disappearer",
       "stupen": "17",
@@ -24,7 +34,7 @@
       "raw": "Sibeeria The Disappearer | New England IPA | 17° | 7,3% | Sibeeria"
     },
     {
-      "pozice": 3,
+      "pozice": 4,
       "pivovar": "Libertas",
       "nazev": "Berliner Weisse Blackberry & Blueberry",
       "stupen": "10",
@@ -34,7 +44,7 @@
       "raw": "Libertas Berliner Weisse Blackberry & Blueberry | Blackberry & Blueberry Sour Ale | 10° | 4,2% | Libertas"
     },
     {
-      "pozice": 4,
+      "pozice": 5,
       "pivovar": "Haksna",
       "nazev": "Dirty Little Secret",
       "stupen": "14",
@@ -44,7 +54,7 @@
       "raw": "Haksna Dirty Little Secret | Flavoured Sour Ale | 14° | 5,7% | Haksna"
     },
     {
-      "pozice": 5,
+      "pozice": 6,
       "pivovar": "Rodinný pivovar Vik",
       "nazev": "Free Hazy IPA",
       "stupen": "",
@@ -54,7 +64,7 @@
       "raw": "Vik Free Hazy IPA | Alcohol Free IPA | ° | 0% | Rodinný pivovar Vik"
     },
     {
-      "pozice": 6,
+      "pozice": 7,
       "pivovar": "Kundmüller",
       "nazev": "Weiherer Bock",
       "stupen": "16.3",
@@ -64,7 +74,7 @@
       "raw": "Kundmüller Weiherer Bock | Helles Bock | 16.3° | 6,6% | Kundmüller"
     },
     {
-      "pozice": 7,
+      "pozice": 8,
       "pivovar": "Van Honsebrouck",
       "nazev": "Kasteel Rouge",
       "stupen": "18",
@@ -74,7 +84,7 @@
       "raw": "Van Honsebrouck Kasteel Rouge | Belgian Strong Dark Ale/Kriek | 18° | 8% | Van Honsebrouck"
     },
     {
-      "pozice": 8,
+      "pozice": 9,
       "pivovar": "Johannes Cyder",
       "nazev": "Demi Sec",
       "stupen": "",
