@@ -1,6 +1,6 @@
 {
   "zdroj": "https://www.galeriepiva.cz/",
-  "zmeneno": "2026-11-30 20:04",
+  "zmeneno": "2026-12-01 15:31",
   "metoda": "nadpis",
   "piva": [
     {
@@ -15,13 +15,13 @@
     },
     {
       "pozice": 2,
-      "pivovar": "",
-      "nazev": "MAZÁK",
+      "pivovar": "MAZÁK",
+      "nazev": "Session IPA",
       "stupen": "12",
       "alkohol": "5.2",
       "styl": "session IPA (columbus, simcoe, cashmere)",
       "dalsi": "",
-      "raw": "MAZÁK 12°/5,2%/45IBU session IPA (columbus, simcoe, cashmere)"
+      "raw": "MAZÁK – Session IPA 12°/5,2%/45IBU session IPA (columbus, simcoe, cashmere)"
     },
     {
       "pozice": 3,
