@@ -1,90 +1,80 @@
 {
   "zdroj": "https://maltworm.cz/dnes-na-cepu/",
-  "zmeneno": "2026-12-01 07:54",
+  "zmeneno": "2026-12-01 09:56",
   "metoda": "selektor",
   "piva": [
     {
       "pozice": 1,
-      "pivovar": "Hauskrecht",
-      "nazev": "Brněnská 11",
-      "stupen": "11",
-      "alkohol": "4.5",
-      "styl": "Czech Pale Lager",
+      "pivovar": "Stern",
+      "nazev": "Ponávka",
+      "stupen": "10",
+      "alkohol": "4.1",
+      "styl": "Pale Lager",
       "dalsi": "",
-      "raw": "Hauskrecht Brněnská 11 | Czech Pale Lager | 11° | 4,5% | Hauskrecht"
+      "raw": "Stern Ponávka | Pale Lager | 10° | 4,1% | Stern"
     },
     {
       "pozice": 2,
-      "pivovar": "Mazák",
-      "nazev": "Vánoční polotmavý speciál",
-      "stupen": "13",
-      "alkohol": "5.5",
-      "styl": "Amber Lager",
+      "pivovar": "Stern",
+      "nazev": "Svratecká 11",
+      "stupen": "11",
+      "alkohol": "4.6",
+      "styl": "Czech Pale Lager",
       "dalsi": "",
-      "raw": "Mazák Vánoční polotmavý speciál | Amber Lager | 13° | 5,5% | Mazák"
+      "raw": "Stern Svratecká 11 | Czech Pale Lager | 11° | 4,6% | Stern"
     },
     {
       "pozice": 3,
-      "pivovar": "Sibeeria",
-      "nazev": "The Disappearer",
-      "stupen": "17",
-      "alkohol": "7.3",
-      "styl": "New England IPA",
+      "pivovar": "Stern",
+      "nazev": "Svitavská 12",
+      "stupen": "12",
+      "alkohol": "5",
+      "styl": "Czech Pale Lager",
       "dalsi": "",
-      "raw": "Sibeeria The Disappearer | New England IPA | 17° | 7,3% | Sibeeria"
+      "raw": "Stern Svitavská 12 | Czech Pale Lager | 12° | 5% | Stern"
     },
     {
       "pozice": 4,
-      "pivovar": "Libertas",
-      "nazev": "Berliner Weisse Blackberry & Blueberry",
-      "stupen": "10",
-      "alkohol": "4.2",
-      "styl": "Blackberry & Blueberry Sour Ale",
+      "pivovar": "Stern",
+      "nazev": "Američan",
+      "stupen": "11",
+      "alkohol": "5.1",
+      "styl": "American Pale Ale",
       "dalsi": "",
-      "raw": "Libertas Berliner Weisse Blackberry & Blueberry | Blackberry & Blueberry Sour Ale | 10° | 4,2% | Libertas"
+      "raw": "Stern Američan | American Pale Ale | 11° | 5,1% | Stern"
     },
     {
       "pozice": 5,
-      "pivovar": "Haksna",
-      "nazev": "Dirty Little Secret",
-      "stupen": "14",
-      "alkohol": "5.7",
-      "styl": "Flavoured Sour Ale",
+      "pivovar": "Stern",
+      "nazev": "Bohemian IPA",
+      "stupen": "13",
+      "alkohol": "5.8",
+      "styl": "American Pale Ale",
       "dalsi": "",
-      "raw": "Haksna Dirty Little Secret | Flavoured Sour Ale | 14° | 5,7% | Haksna"
+      "raw": "Stern Bohemian IPA | American Pale Ale | 13° | 5,8% | Stern"
     },
     {
       "pozice": 6,
-      "pivovar": "Rodinný pivovar Vik",
-      "nazev": "Free Hazy IPA",
-      "stupen": "",
-      "alkohol": "0",
-      "styl": "Alcohol Free IPA",
+      "pivovar": "Stern",
+      "nazev": "Sierra",
+      "stupen": "14",
+      "alkohol": "6.3",
+      "styl": "New England IPA",
       "dalsi": "",
-      "raw": "Vik Free Hazy IPA | Alcohol Free IPA | ° | 0% | Rodinný pivovar Vik"
+      "raw": "Stern Sierra | New England IPA | 14° | 6,3% | Stern"
     },
     {
       "pozice": 7,
-      "pivovar": "Kundmüller",
-      "nazev": "Weiherer Bock",
-      "stupen": "16.3",
-      "alkohol": "6.6",
-      "styl": "Helles Bock",
+      "pivovar": "Stern",
+      "nazev": "Nebula",
+      "stupen": "16",
+      "alkohol": "6.4",
+      "styl": "Blackberry & Black Currant Milkshake Sour IPA",
       "dalsi": "",
-      "raw": "Kundmüller Weiherer Bock | Helles Bock | 16.3° | 6,6% | Kundmüller"
+      "raw": "Stern Nebula | Blackberry & Black Currant Milkshake Sour IPA | 16° | 6,4% | Stern"
     },
     {
       "pozice": 8,
-      "pivovar": "Van Honsebrouck",
-      "nazev": "Kasteel Rouge",
-      "stupen": "18",
-      "alkohol": "8",
-      "styl": "Belgian Strong Dark Ale/Kriek",
-      "dalsi": "",
-      "raw": "Van Honsebrouck Kasteel Rouge | Belgian Strong Dark Ale/Kriek | 18° | 8% | Van Honsebrouck"
-    },
-    {
-      "pozice": 9,
       "pivovar": "Johannes Cyder",
       "nazev": "Demi Sec",
       "stupen": "",
