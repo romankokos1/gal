@@ -1,6 +1,6 @@
 {
   "zdroj": "https://www.facebook.com/barnapalme/",
-  "zmeneno": "2026-11-30 14:09",
+  "zmeneno": "2026-12-01 13:58",
   "metoda": "rucne",
   "piva": [
     {
@@ -25,16 +25,6 @@
     },
     {
       "pozice": 3,
-      "pivovar": "MadCat",
-      "nazev": "Jedenáctka",
-      "stupen": "11",
-      "alkohol": "",
-      "styl": "světlý ležák",
-      "dalsi": "",
-      "raw": "MadCat Jedenáctka světlý ležák 11"
-    },
-    {
-      "pozice": 4,
       "pivovar": "Napalmě",
       "nazev": "Krém Béčko bezlepkový NZ Cream",
       "stupen": "11",
@@ -44,7 +34,7 @@
       "raw": "Napalmě Krém Béčko bezlepkový NZ Cream Ale 11"
     },
     {
-      "pozice": 5,
+      "pozice": 4,
       "pivovar": "Černý potoka",
       "nazev": "Cold Fish",
       "stupen": "11",
@@ -52,6 +42,16 @@
       "styl": "Hazy Session IPA",
       "dalsi": "",
       "raw": "Černý potoka Cold Fish Hazy Session IPA 11"
+    },
+    {
+      "pozice": 5,
+      "pivovar": "Zichovec",
+      "nazev": "Euphoria Vera Dry-Hopped",
+      "stupen": "12",
+      "alkohol": "",
+      "styl": "Lager",
+      "dalsi": "",
+      "raw": "Zichovec Euphoria Vera Dry-Hopped Lager 12"
     },
     {
       "pozice": 6,
