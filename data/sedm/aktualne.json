@@ -1,10 +1,20 @@
 {
   "zdroj": "https://www.sedmstupnu.cz/",
-  "zmeneno": "2026-11-30 22:36",
+  "zmeneno": "2026-12-01 18:03",
   "metoda": "selektor",
   "piva": [
     {
       "pozice": 1,
+      "pivovar": "Kamenice",
+      "nazev": "Kamenická",
+      "stupen": "10",
+      "alkohol": "4.2",
+      "styl": "Lager",
+      "dalsi": "",
+      "raw": "Kamenice - Kamenická | 10% | Lager,, ABV 4,2%"
+    },
+    {
+      "pozice": 2,
       "pivovar": "haksna",
       "nazev": "dirty little secret",
       "stupen": "14",
@@ -14,7 +24,7 @@
       "raw": "haksna - dirty little secret | 14% | sour, ABV 5,7%"
     },
     {
-      "pozice": 2,
+      "pozice": 3,
       "pivovar": "Čestmír",
       "nazev": "Harakore",
       "stupen": "12",
@@ -24,7 +34,7 @@
       "raw": "Čestmír - Harakore | 12% | New Zealand, ABV 5%"
     },
     {
-      "pozice": 3,
+      "pozice": 4,
       "pivovar": "Blud",
       "nazev": "Černota",
       "stupen": "11",
@@ -34,7 +44,7 @@
       "raw": "Blud - Černota | 11% | Irish Dry Stout, ABV 4,6%"
     },
     {
-      "pozice": 4,
+      "pozice": 5,
       "pivovar": "Preisler x Sedm° x CHIŽ",
       "nazev": "Problém trpaslíků v mlze",
       "stupen": "13",
@@ -44,7 +54,7 @@
       "raw": "Preisler x Sedm° x CHIŽ - Problém trpaslíků v mlze | 13% | Hazy IPA, ABV 6,2%"
     },
     {
-      "pozice": 5,
+      "pozice": 6,
       "pivovar": "Haksna",
       "nazev": "Nest In West",
       "stupen": "15",
@@ -54,7 +64,7 @@
       "raw": "Haksna - Nest In West | 15% | West Coast IPA, ABV 6,5%"
     },
     {
-      "pozice": 6,
+      "pozice": 7,
       "pivovar": "Psychovar",
       "nazev": "Juicy Mate Lager",
       "stupen": "8",
@@ -64,7 +74,7 @@
       "raw": "Psychovar - Juicy Mate Lager | 8% | Mate Lager, ABV 3,4%"
     },
     {
-      "pozice": 7,
+      "pozice": 8,
       "pivovar": "Thrills x Schrott",
       "nazev": "Good Company",
       "stupen": "14",
