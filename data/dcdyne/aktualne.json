@@ -1,6 +1,6 @@
 {
   "zdroj": "https://dcdyne.com/",
-  "zmeneno": "2026-11-28 22:09",
+  "zmeneno": "2026-12-02 00:10",
   "metoda": "selektor",
   "piva": [
     {
@@ -25,13 +25,13 @@
     },
     {
       "pozice": 3,
-      "pivovar": "Twinberg",
-      "nazev": "NZ IPA",
+      "pivovar": "Mad cat",
+      "nazev": "NEIPA",
       "stupen": "12",
       "alkohol": "",
       "styl": "",
       "dalsi": "",
-      "raw": "NZ IPA 12° (Twinberg)"
+      "raw": "NEIPA 12° (Mad cat)"
     },
     {
       "pozice": 4,
