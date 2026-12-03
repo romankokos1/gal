@@ -1,37 +1,97 @@
 {
   "zdroj": "https://drinkoteka.cz/",
-  "zmeneno": "2026-12-03 06:04",
+  "zmeneno": "2026-12-03 14:12",
   "metoda": "selektor",
   "piva": [
     {
       "pozice": 1,
-      "pivovar": "Einsiedler",
-      "nazev": "Schwarz bier",
+      "pivovar": "",
+      "nazev": "9 Year Anniversary imperial Stout",
       "stupen": "",
-      "alkohol": "5.0",
-      "styl": "Schwarzbier",
+      "alkohol": "13.5",
+      "styl": "",
       "dalsi": "",
-      "raw": "Schwarz bier | Schwarzbier · 5.0% | Einsiedler"
+      "raw": "9 Year Anniversary imperial Stout | 12-Month Cognac Barrel Aged Imperial Stout · 13.5%"
     },
     {
       "pozice": 2,
-      "pivovar": "Wild Creatures",
-      "nazev": "Femme Fanale 2024",
+      "pivovar": "",
+      "nazev": "Cherry Ice Cream Stout",
       "stupen": "",
-      "alkohol": "6.4",
-      "styl": "Wild Ale",
+      "alkohol": "7.5",
+      "styl": "",
       "dalsi": "",
-      "raw": "Femme Fanale 2024 | Wild Ale · 6.4% | Wild Creatures"
+      "raw": "Cherry Ice Cream Stout | 7.5%"
     },
     {
       "pozice": 3,
-      "pivovar": "Verdant",
-      "nazev": "DR:ink",
+      "pivovar": "",
+      "nazev": "Spicy Mango X Pineapple",
       "stupen": "",
       "alkohol": "4.5",
-      "styl": "American Pale Ale",
+      "styl": "Fruited Gose",
       "dalsi": "",
-      "raw": "DR:ink | American Pale Ale · 4.5% | Verdant"
+      "raw": "Spicy Mango X Pineapple | Fruited Gose · 4.5%"
+    },
+    {
+      "pozice": 4,
+      "pivovar": "",
+      "nazev": "Cherry X Mango X Banana",
+      "stupen": "",
+      "alkohol": "4.5",
+      "styl": "Smoothie Sour",
+      "dalsi": "",
+      "raw": "Cherry X Mango X Banana | Smoothie Sour · 4.5%"
+    },
+    {
+      "pozice": 5,
+      "pivovar": "",
+      "nazev": "Tropical Ice Cream",
+      "stupen": "",
+      "alkohol": "4.5",
+      "styl": "Smoothie Sour",
+      "dalsi": "",
+      "raw": "Tropical Ice Cream | Smoothie Sour · 4.5%"
+    },
+    {
+      "pozice": 6,
+      "pivovar": "",
+      "nazev": "Hand-Selected Cryo Citra X Cryo Mosaic",
+      "stupen": "",
+      "alkohol": "6.5",
+      "styl": "New England IPA",
+      "dalsi": "",
+      "raw": "Hand-Selected Cryo Citra X Cryo Mosaic | New England IPA · 6.5%"
+    },
+    {
+      "pozice": 7,
+      "pivovar": "",
+      "nazev": "Hand-Selected Eggers Hops",
+      "stupen": "",
+      "alkohol": "8.0",
+      "styl": "Double New England",
+      "dalsi": "",
+      "raw": "Hand-Selected Eggers Hops | Double New England · 8.0%"
+    },
+    {
+      "pozice": 8,
+      "pivovar": "",
+      "nazev": "9 Year Anniversary Premium Pils",
+      "stupen": "",
+      "alkohol": "5.0",
+      "styl": "Pilsner",
+      "dalsi": "",
+      "raw": "9 Year Anniversary Premium Pils | Pilsner · 5.0%"
+    },
+    {
+      "pozice": 9,
+      "pivovar": "",
+      "nazev": "Vanilla X Coffee Imperial Stout",
+      "stupen": "",
+      "alkohol": "13.5",
+      "styl": "",
+      "dalsi": "",
+      "raw": "Vanilla X Coffee Imperial Stout | 20-Month Bourbon Barrel Aged Imperial Stout · 13.5%"
     }
   ]
 }
