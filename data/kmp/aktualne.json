@@ -1,6 +1,6 @@
 {
   "zdroj": "https://www.klubmalychpivovaru.cz/",
-  "zmeneno": "2026-12-03 06:04",
+  "zmeneno": "2026-12-03 10:08",
   "metoda": "selektor",
   "piva": [
     {
@@ -15,13 +15,13 @@
     },
     {
       "pozice": 2,
-      "pivovar": "",
-      "nazev": "Kocour",
-      "stupen": "12",
-      "alkohol": "5",
-      "styl": "světlý ležák",
+      "pivovar": "Chroust",
+      "nazev": "Světlé",
+      "stupen": "11",
+      "alkohol": "5.1",
+      "styl": "světlý ležák, - to samé",
       "dalsi": "",
-      "raw": "Kocour, světlý ležák, 12° sv. nef., 5% vol. Alc, 30 IBU"
+      "raw": "Chroust - Světlé, světlý ležák, 11° sv. nef., 5, 1% vol. Alc - to samé"
     },
     {
       "pozice": 3,

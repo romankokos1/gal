@@ -1,6 +1,6 @@
 {
   "zdroj": "https://www.facebook.com/barnapalme/",
-  "zmeneno": "2026-12-01 13:58",
+  "zmeneno": "2026-12-02 13:19",
   "metoda": "rucne",
   "piva": [
     {
@@ -55,6 +55,16 @@
     },
     {
       "pozice": 6,
+      "pivovar": "Napalmě",
+      "nazev": "Cannabis",
+      "stupen": "12",
+      "alkohol": "",
+      "styl": "Gose",
+      "dalsi": "",
+      "raw": "Napalmě Cannabis Gose 12"
+    },
+    {
+      "pozice": 7,
       "pivovar": "Mazák",
       "nazev": "Vánoční Punč",
       "stupen": "13",
@@ -64,7 +74,7 @@
       "raw": "Mazák Vánoční Punč Gose 13"
     },
     {
-      "pozice": 7,
+      "pozice": 8,
       "pivovar": "Beránek",
       "nazev": "Černá ovce",
       "stupen": "14",
@@ -74,7 +84,7 @@
       "raw": "Beránek Černá ovce Tmavý ležák 14"
     },
     {
-      "pozice": 8,
+      "pozice": 9,
       "pivovar": "Matuška",
       "nazev": "Raptor",
       "stupen": "15",
@@ -84,7 +94,7 @@
       "raw": "Matuška Raptor IPA 15"
     },
     {
-      "pozice": 9,
+      "pozice": 10,
       "pivovar": "To Øl",
       "nazev": "( Dánsko ) Palm Fiction",
       "stupen": "15",
@@ -94,24 +104,14 @@
       "raw": "To Øl ( Dánsko ) Palm Fiction American IPA 15"
     },
     {
-      "pozice": 10,
-      "pivovar": "Zichovec",
-      "nazev": "Anything Gose: Dark Fruits",
-      "stupen": "16",
-      "alkohol": "",
-      "styl": "Imperial Gose",
-      "dalsi": "",
-      "raw": "Zichovec Anything Gose: Dark Fruits Imperial Gose 16"
-    },
-    {
       "pozice": 11,
-      "pivovar": "Sibeeria",
-      "nazev": "Triple",
-      "stupen": "20",
+      "pivovar": "Blud",
+      "nazev": "Snouflejk",
+      "stupen": "18",
       "alkohol": "",
-      "styl": "Milkshake IPA",
+      "styl": "Double NEIPA",
       "dalsi": "",
-      "raw": "Sibeeria Triple Milkshake IPA 20"
+      "raw": "Blud Snouflejk Double NEIPA 18"
     },
     {
       "pozice": 12,
