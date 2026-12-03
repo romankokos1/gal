@@ -1,6 +1,6 @@
 {
   "zdroj": "https://www.sedmstupnu.cz/",
-  "zmeneno": "2026-12-01 22:08",
+  "zmeneno": "2026-12-03 06:04",
   "metoda": "selektor",
   "piva": [
     {
@@ -15,23 +15,23 @@
     },
     {
       "pozice": 2,
-      "pivovar": "haksna",
-      "nazev": "dirty little secret",
-      "stupen": "14",
-      "alkohol": "5.7",
+      "pivovar": "čestmír",
+      "nazev": "vánoční sour",
+      "stupen": "12",
+      "alkohol": "4.9",
       "styl": "sour",
       "dalsi": "",
-      "raw": "haksna - dirty little secret | 14% | sour, ABV 5,7%"
+      "raw": "čestmír - vánoční sour | 12% | sour, ABV 4,9%"
     },
     {
       "pozice": 3,
-      "pivovar": "Čestmír",
-      "nazev": "Harakore",
+      "pivovar": "Pioneer",
+      "nazev": "Prskavka",
       "stupen": "12",
       "alkohol": "5",
-      "styl": "New Zealand",
+      "styl": "New Zealand Lager",
       "dalsi": "",
-      "raw": "Čestmír - Harakore | 12% | New Zealand, ABV 5%"
+      "raw": "Pioneer - Prskavka | 12% | New Zealand Lager, ABV 5%"
     },
     {
       "pozice": 4,
@@ -55,23 +55,33 @@
     },
     {
       "pozice": 6,
-      "pivovar": "Haksna",
-      "nazev": "Nest In West",
-      "stupen": "15",
-      "alkohol": "6.5",
-      "styl": "West Coast IPA",
+      "pivovar": "čestmír",
+      "nazev": "vánoční apa",
+      "stupen": "12",
+      "alkohol": "5",
+      "styl": "APA",
       "dalsi": "",
-      "raw": "Haksna - Nest In West | 15% | West Coast IPA, ABV 6,5%"
+      "raw": "čestmír - vánoční apa | 12% | APA, ABV 5%"
     },
     {
       "pozice": 7,
-      "pivovar": "Thrills x Schrott",
-      "nazev": "Good Company",
-      "stupen": "14",
-      "alkohol": "5.6",
-      "styl": "hazy IPA",
+      "pivovar": "Nozib",
+      "nazev": "Hazy Citra",
+      "stupen": "13",
+      "alkohol": "5",
+      "styl": "Hazy IPA",
       "dalsi": "",
-      "raw": "Thrills x Schrott - Good Company | 14% | hazy IPA, ABV 5,6%"
+      "raw": "Nozib - Hazy Citra | 13% | Hazy IPA, ABV 5%"
+    },
+    {
+      "pozice": 8,
+      "pivovar": "Chroust",
+      "nazev": "Hesoyam",
+      "stupen": "14",
+      "alkohol": "6",
+      "styl": "Cold IPA",
+      "dalsi": "",
+      "raw": "Chroust - Hesoyam | 14% | Cold IPA, ABV 6%"
     }
   ]
 }

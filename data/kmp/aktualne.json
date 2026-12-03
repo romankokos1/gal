@@ -1,6 +1,6 @@
 {
   "zdroj": "https://www.klubmalychpivovaru.cz/",
-  "zmeneno": "2026-12-01 20:06",
+  "zmeneno": "2026-12-03 06:04",
   "metoda": "selektor",
   "piva": [
     {
@@ -65,33 +65,33 @@
     },
     {
       "pozice": 7,
-      "pivovar": "",
-      "nazev": "Permon P.I.P.A.",
+      "pivovar": "Kocour",
+      "nazev": "Samurai IPA",
       "stupen": "14",
-      "alkohol": "5.8",
+      "alkohol": "6",
       "styl": "India Pale Ale",
       "dalsi": "",
-      "raw": "Permon P.I.P.A., India Pale Ale, 14° sv. nef., 5, 8% vol. Alc"
+      "raw": "Kocour - Samurai IPA, India Pale Ale, 14° sv. nef., 6% vol. Alc, 75 IBU"
     },
     {
       "pozice": 8,
-      "pivovar": "Nachmelená Opice",
-      "nazev": "Sun APA",
-      "stupen": "12",
-      "alkohol": "5.2",
-      "styl": "American Pale Ale",
+      "pivovar": "Kocour",
+      "nazev": "Samotář",
+      "stupen": "11",
+      "alkohol": "4.5",
+      "styl": "Single Hop Ale",
       "dalsi": "",
-      "raw": "Nachmelená Opice - Sun APA, American Pale Ale, 12° sv. nef., 5, 2% vol. Alc, 36 IBU"
+      "raw": "Kocour - Samotář, Single Hop Ale, 11° sv. nef., 4, 5% vol. Alc, 25 IBU"
     },
     {
       "pozice": 9,
-      "pivovar": "Permon",
-      "nazev": "Vánoční Čert",
-      "stupen": "11",
-      "alkohol": "4.6",
+      "pivovar": "Zvíkov",
+      "nazev": "Zlatá labuť tmavá",
+      "stupen": "13",
+      "alkohol": "5.6",
       "styl": "tmavý ležák",
       "dalsi": "",
-      "raw": "Permon - Vánoční Čert, tmavý ležák, 11° tm. nef., 4, 6% vol. Alc, 32 IBU"
+      "raw": "Zvíkov - Zlatá labuť tmavá, tmavý ležák, 13° tm. nef., 5, 6% vol. Alc"
     },
     {
       "pozice": 10,

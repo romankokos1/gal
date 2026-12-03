@@ -1,6 +1,6 @@
 {
   "zdroj": "https://www.pivofalkenstejn.cz/restaurace/napojovy-listek.html",
-  "zmeneno": "2026-11-24 15:54",
+  "zmeneno": "2026-12-03 06:04",
   "metoda": "nadpis",
   "piva": [
     {
@@ -62,6 +62,16 @@
       "styl": "",
       "dalsi": "",
       "raw": "Rudoch 13°"
+    },
+    {
+      "pozice": 7,
+      "pivovar": "Falkenštejn",
+      "nazev": "Svatá Koza",
+      "stupen": "16",
+      "alkohol": "",
+      "styl": "",
+      "dalsi": "",
+      "raw": "Svatá Koza 16°"
     }
   ]
 }

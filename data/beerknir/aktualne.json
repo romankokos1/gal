@@ -1,6 +1,6 @@
 {
   "zdroj": "https://beerknir.cz/",
-  "zmeneno": "2026-11-29 20:32",
+  "zmeneno": "2026-12-03 06:04",
   "metoda": "selektor",
   "piva": [
     {
@@ -36,12 +36,12 @@
     {
       "pozice": 4,
       "pivovar": "Chroust",
-      "nazev": "Glogg (, 5.5%)",
+      "nazev": "Glogg",
       "stupen": "14",
       "alkohol": "5.5",
       "styl": "Sour s brusinkou, višní a skořicí",
       "dalsi": "",
-      "raw": "Glogg 14° (, 5.5%) | Sour s brusinkou, višní a skořicí | 14° | 5.5% | Pivovar Chroust"
+      "raw": "Glogg 14° | Sour s brusinkou, višní a skořicí | 14° | 5.5% | Pivovar Chroust"
     },
     {
       "pozice": 5,
@@ -55,13 +55,13 @@
     },
     {
       "pozice": 6,
-      "pivovar": "Sibeeria",
-      "nazev": "The Toastmaster",
+      "pivovar": "Zichovec",
+      "nazev": "Too Cold to Handle",
       "stupen": "14",
-      "alkohol": "6.3",
-      "styl": "West coast IPA",
+      "alkohol": "6.5",
+      "styl": "Cold IPA",
       "dalsi": "",
-      "raw": "The Toastmaster 14° | West coast IPA | 14° | 6.3% | Pivovar Sibeeria"
+      "raw": "Too Cold to Handle 14° | Cold IPA | 14° | 6.5% | Pivovar Zichovec"
     }
   ]
 }

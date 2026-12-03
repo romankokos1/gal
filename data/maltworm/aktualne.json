@@ -1,37 +1,37 @@
 {
   "zdroj": "https://maltworm.cz/dnes-na-cepu/",
-  "zmeneno": "2026-12-01 11:57",
+  "zmeneno": "2026-12-03 06:04",
   "metoda": "selektor",
   "piva": [
     {
       "pozice": 1,
-      "pivovar": "Stern",
-      "nazev": "Ponávka",
-      "stupen": "10",
-      "alkohol": "4.1",
+      "pivovar": "Hauskrecht",
+      "nazev": "Brněnská 11",
+      "stupen": "11",
+      "alkohol": "4.5",
       "styl": "Czech Pale Lager",
       "dalsi": "",
-      "raw": "Stern Ponávka | Czech Pale Lager | 10° | 4,1% | Stern"
+      "raw": "Hauskrecht Brněnská 11 | Czech Pale Lager | 11° | 4,5% | Hauskrecht"
     },
     {
       "pozice": 2,
-      "pivovar": "Stern",
-      "nazev": "Svratecká 11",
+      "pivovar": "Libertas",
+      "nazev": "Bohemian Lager 11",
       "stupen": "11",
-      "alkohol": "4.6",
-      "styl": "Czech Pale Lager",
+      "alkohol": "4.4",
+      "styl": "Pale Lager",
       "dalsi": "",
-      "raw": "Stern Svratecká 11 | Czech Pale Lager | 11° | 4,6% | Stern"
+      "raw": "Libertas Bohemian Lager 11 | Pale Lager | 11° | 4,4% | Libertas"
     },
     {
       "pozice": 3,
-      "pivovar": "Stern",
-      "nazev": "Svitavská 12",
-      "stupen": "12",
-      "alkohol": "5",
-      "styl": "Czech Pale Lager",
+      "pivovar": "Mazák",
+      "nazev": "Vánoční polotmavý speciál",
+      "stupen": "13",
+      "alkohol": "5.5",
+      "styl": "Amber Lager",
       "dalsi": "",
-      "raw": "Stern Svitavská 12 | Czech Pale Lager | 12° | 5% | Stern"
+      "raw": "Mazák Vánoční polotmavý speciál | Amber Lager | 13° | 5,5% | Mazák"
     },
     {
       "pozice": 4,
@@ -56,16 +56,6 @@
     {
       "pozice": 6,
       "pivovar": "Stern",
-      "nazev": "Sierra",
-      "stupen": "14",
-      "alkohol": "6.3",
-      "styl": "New England IPA",
-      "dalsi": "",
-      "raw": "Stern Sierra | New England IPA | 14° | 6,3% | Stern"
-    },
-    {
-      "pozice": 7,
-      "pivovar": "Stern",
       "nazev": "Christmas Tree",
       "stupen": "14",
       "alkohol": "6.3",
@@ -74,7 +64,7 @@
       "raw": "Stern Christmas Tree | Spruce American IPA | 14° | 6,3% | Stern"
     },
     {
-      "pozice": 8,
+      "pozice": 7,
       "pivovar": "Stern",
       "nazev": "Christmas Pie",
       "stupen": "19",
@@ -84,7 +74,7 @@
       "raw": "Stern Christmas Pie | Raspberry & Lime Pastry Sour Ale | 19° | 6,5% | Stern"
     },
     {
-      "pozice": 9,
+      "pozice": 8,
       "pivovar": "Stern/Som Pivo",
       "nazev": "Kyiv Mule",
       "stupen": "15",
@@ -94,17 +84,17 @@
       "raw": "Stern Kyiv Mule | Ginger & Lime Sour Ale | 15° | 7% | Stern/Som Pivo"
     },
     {
-      "pozice": 10,
-      "pivovar": "Stern",
-      "nazev": "Christmas Krush",
-      "stupen": "12",
-      "alkohol": "5.2",
-      "styl": "India Pale Lager",
+      "pozice": 9,
+      "pivovar": "Rodinný pivovar Vik",
+      "nazev": "Free Hazy IPA",
+      "stupen": "",
+      "alkohol": "0",
+      "styl": "Alcohol Free IPA",
       "dalsi": "",
-      "raw": "Stern Christmas Krush | India Pale Lager | 12° | 5,2% | Stern"
+      "raw": "Vik Free Hazy IPA | Alcohol Free IPA | ° | 0% | Rodinný pivovar Vik"
     },
     {
-      "pozice": 11,
+      "pozice": 10,
       "pivovar": "Stern",
       "nazev": "Brut(al) Grep",
       "stupen": "12",
@@ -114,7 +104,7 @@
       "raw": "Stern Brut(al) Grep | Grapefruit Extra Brut IPA | 12° | 6.5% | Stern"
     },
     {
-      "pozice": 12,
+      "pozice": 11,
       "pivovar": "Stern",
       "nazev": "Nebula",
       "stupen": "16",
@@ -124,7 +114,7 @@
       "raw": "Stern Nebula | Blackberry & Black Currant Milkshake Sour IPA | 16° | 6,4% | Stern"
     },
     {
-      "pozice": 13,
+      "pozice": 12,
       "pivovar": "Stern",
       "nazev": "Barleywine 2025 Sherry",
       "stupen": "24",
@@ -134,17 +124,17 @@
       "raw": "Stern Barleywine 2025 Sherry | Barell Aged Figs & Orange Barley Wine | 24° | 11,5% | Stern"
     },
     {
-      "pozice": 14,
-      "pivovar": "Stern",
-      "nazev": "Barleywine 2025 Whisky",
-      "stupen": "24",
-      "alkohol": "11.4",
-      "styl": "Barrel Aged Apple & Pear Barley Wine",
+      "pozice": 13,
+      "pivovar": "Van Honsebrouck",
+      "nazev": "Kasteel Rouge",
+      "stupen": "18",
+      "alkohol": "8",
+      "styl": "Belgian Strong Dark Ale/Kriek",
       "dalsi": "",
-      "raw": "Stern Barleywine 2025 Whisky | Barrel Aged Apple & Pear Barley Wine | 24° | 11,4% | Stern"
+      "raw": "Van Honsebrouck Kasteel Rouge | Belgian Strong Dark Ale/Kriek | 18° | 8% | Van Honsebrouck"
     },
     {
-      "pozice": 15,
+      "pozice": 14,
       "pivovar": "Johannes Cyder",
       "nazev": "Demi Sec",
       "stupen": "",
