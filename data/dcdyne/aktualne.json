@@ -1,6 +1,6 @@
 {
   "zdroj": "https://dcdyne.com/",
-  "zmeneno": "2026-12-02 00:10",
+  "zmeneno": "2026-12-03 22:20",
   "metoda": "selektor",
   "piva": [
     {
@@ -25,13 +25,13 @@
     },
     {
       "pozice": 3,
-      "pivovar": "Mad cat",
-      "nazev": "NEIPA",
+      "pivovar": "Únětice",
+      "nazev": "Xpa",
       "stupen": "12",
       "alkohol": "",
-      "styl": "",
+      "styl": "IPA",
       "dalsi": "",
-      "raw": "NEIPA 12° (Mad cat)"
+      "raw": "Xpa 12° IPA (Únětice)"
     },
     {
       "pozice": 4,

@@ -1,6 +1,6 @@
 {
   "zdroj": "https://zk.vhost.cz/",
-  "zmeneno": "2026-11-28 22:09",
+  "zmeneno": "2026-12-03 22:20",
   "metoda": "selektor",
   "piva": [
     {
@@ -46,12 +46,12 @@
     {
       "pozice": 5,
       "pivovar": "Zlatá kráva",
-      "nazev": "BLACK IPA",
-      "stupen": "14",
+      "nazev": "ČERT",
+      "stupen": "13",
       "alkohol": "",
-      "styl": "Svrchně kvašený tmavý speciál, který vznikl u příležitosti Vánoc a právě zimního období…",
+      "styl": "Nakuřovaný čertovský světlý ležák se špetkou soli",
       "dalsi": "",
-      "raw": "Zlatá kráva | 14 BLACK IPA | Svrchně kvašený tmavý speciál, který vznikl u příležitosti Vánoc a právě zimního období, kdy je potřeba, aby nás pivo takzvaně zahřálo."
+      "raw": "Zlatá kráva | 13 ČERT | Nakuřovaný čertovský světlý ležák se špetkou soli. Základem je nakouřený slad, který dodává pivu unikátní charakter. Ucítíš chuť slaniny se solí."
     },
     {
       "pozice": 6,

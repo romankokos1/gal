@@ -1,6 +1,6 @@
 {
   "zdroj": "https://maltworm.cz/dnes-na-cepu/",
-  "zmeneno": "2026-12-03 20:18",
+  "zmeneno": "2026-12-03 22:20",
   "metoda": "selektor",
   "piva": [
     {
@@ -25,13 +25,13 @@
     },
     {
       "pozice": 3,
-      "pivovar": "Mazák",
-      "nazev": "Vánoční polotmavý speciál",
-      "stupen": "13",
-      "alkohol": "5.5",
-      "styl": "Amber Lager",
+      "pivovar": "Augustiner",
+      "nazev": "Lagerbier Hell",
+      "stupen": "12",
+      "alkohol": "5.2",
+      "styl": "Münchner Helles",
       "dalsi": "",
-      "raw": "Mazák Vánoční polotmavý speciál | Amber Lager | 13° | 5,5% | Mazák"
+      "raw": "Augustiner Lagerbier Hell | Münchner Helles | 12° | 5,2% | Augustiner"
     },
     {
       "pozice": 4,
