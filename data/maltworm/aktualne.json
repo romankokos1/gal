@@ -1,6 +1,6 @@
 {
   "zdroj": "https://maltworm.cz/dnes-na-cepu/",
-  "zmeneno": "2026-12-03 18:15",
+  "zmeneno": "2026-12-03 20:18",
   "metoda": "selektor",
   "piva": [
     {
@@ -75,23 +75,23 @@
     },
     {
       "pozice": 8,
-      "pivovar": "Stern",
-      "nazev": "Christmas Pie",
-      "stupen": "19",
-      "alkohol": "6.5",
-      "styl": "Raspberry & Lime Pastry Sour Ale",
+      "pivovar": "Obora",
+      "nazev": "Philadelphia Sour Jahoda",
+      "stupen": "12.7",
+      "alkohol": "5.4",
+      "styl": "Strawberry Sour Ale",
       "dalsi": "",
-      "raw": "Stern Christmas Pie | Raspberry & Lime Pastry Sour Ale | 19° | 6,5% | Stern"
+      "raw": "Obora Philadelphia Sour Jahoda | Strawberry Sour Ale | 12.7° | 5,4% | Obora"
     },
     {
       "pozice": 9,
-      "pivovar": "Stern/Som Pivo",
-      "nazev": "Kyiv Mule",
-      "stupen": "15",
-      "alkohol": "7",
-      "styl": "Ginger & Lime Sour Ale",
+      "pivovar": "Haksna",
+      "nazev": "Dirty Little Secret",
+      "stupen": "14",
+      "alkohol": "5.7",
+      "styl": "Flavoured Sour Ale",
       "dalsi": "",
-      "raw": "Stern Kyiv Mule | Ginger & Lime Sour Ale | 15° | 7% | Stern/Som Pivo"
+      "raw": "Haksna Dirty Little Secret | Flavoured Sour Ale | 14° | 5,7% | Haksna"
     },
     {
       "pozice": 10,

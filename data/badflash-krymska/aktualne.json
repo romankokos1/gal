@@ -1,6 +1,6 @@
 {
   "zdroj": "https://badflash-krymska.cz/section:pivni-listek",
-  "zmeneno": "2026-11-29 20:32",
+  "zmeneno": "2026-12-03 20:18",
   "metoda": "selektor",
   "piva": [
     {
@@ -55,6 +55,16 @@
     },
     {
       "pozice": 6,
+      "pivovar": "BAD FLASH",
+      "nazev": "PROSTĚ LEŽÁK",
+      "stupen": "12",
+      "alkohol": "5",
+      "styl": "světlý ležák",
+      "dalsi": "",
+      "raw": "BAD FLASH PROSTĚ LEŽÁK 12° | světlý ležák 5%"
+    },
+    {
+      "pozice": 7,
       "pivovar": "BUDVAR",
       "nazev": "33",
       "stupen": "11",
@@ -64,7 +74,7 @@
       "raw": "BUDVAR 33 11°"
     },
     {
-      "pozice": 7,
+      "pozice": 8,
       "pivovar": "BAD FLASH",
       "nazev": "DESÍTKA",
       "stupen": "10",
@@ -74,7 +84,7 @@
       "raw": "BAD FLASH DESÍTKA 10°"
     },
     {
-      "pozice": 8,
+      "pozice": 9,
       "pivovar": "BAD FLASH",
       "nazev": "CITRA IPL",
       "stupen": "12",
@@ -82,16 +92,6 @@
       "styl": "",
       "dalsi": "",
       "raw": "BAD FLASH CITRA IPL 12°"
-    },
-    {
-      "pozice": 9,
-      "pivovar": "STAROČESKÁ",
-      "nazev": "STUPICKÁ",
-      "stupen": "12",
-      "alkohol": "",
-      "styl": "světlý ležák/lager",
-      "dalsi": "",
-      "raw": "STAROČESKÁ STUPICKÁ 12' | světlý ležák/lager"
     },
     {
       "pozice": 10,
