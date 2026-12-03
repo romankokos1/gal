@@ -36,10 +36,11 @@ from bs4 import BeautifulSoup
 PODNIKY = [
     # interval_min = jak často podnik stahovat (výchozí 120); workflow běží každých 30 min
     {"id": "galerie", "nazev": "Galerie piva", "url": "https://www.galeriepiva.cz/", "interval_min": 30},
+    # web předělaný 3. 12. 2026: <article class="tap"> – pivovar (.eyebrow), název (h3),
+    # „Lager · 4,2 % ABV“ (p), stupně zvlášť (.gravity)
     {"id": "sedm", "nazev": "sedm°", "url": "https://www.sedmstupnu.cz/",
-     "polozky": "ul.elementor-price-list > li",
-     "pole": [".elementor-price-list-title", ".elementor-price-list-price",
-              ".elementor-price-list-description"]},
+     "polozky": "#piva article.tap", "pole": [".eyebrow", "h3", "p", ".gravity"],
+     "format": "pivovar|nazev|styl stupne, alc", "jen_selektor": True},
     # pivovarská pivnice – na čepu jen vlastní piva, pivovar se v textu neuvádí
     {"id": "clock", "nazev": "Pivnice Clock", "url": "https://www.pivniceclock.cz/nabidka/",
      "pivovar": "Clock"},
@@ -658,17 +659,19 @@ def parse_item(raw: str, quiet: bool = False, default_brewery: str = "", fmt: st
             out["alkohol"] = a.group(1).replace(",", ".")
         return out
 
-    if fmt == "pivovar|nazev|styl stupne, alc" and " | " in main:
+    if fmt == "pivovar|nazev|styl stupne, alc" and " | " in main \
+            and not re.match(r"^[^|]+ \| \d{1,2}(?:[.,]\d)?\s*%\s*\|", main):   # starý sedm°: „Blud - Černota | 11% | …“
         # „KAMENICE | Jedenáctka | Světlý Ležák 11°, Alc. 4,7%, IBU 25“ (Beertime)
+        # „Preisler × Sedm° × CHIŽ | Problém trpaslíků v mlze | Hazy IPA · 6,2 % ABV | 13°“ (sedm°)
         parts = [x.strip() for x in main.split(" | ")] + ["", ""]
-        out["pivovar"], out["nazev"], popis = parts[0], parts[1], parts[2]
+        out["pivovar"], out["nazev"], popis = parts[0].replace(" × ", " x "), parts[1], " ".join(parts[2:]).strip()
         d = DEG.search(popis)
         if d:
             out["stupen"] = d.group(1).replace(",", ".")
         a = re.search(r"\b(?:Alc|All)\.?\s*(\d+(?:[.,]\d+)?)\s*%", popis, re.I) or re.search(NUM + r"\s*%", popis)
         if a:
             out["alkohol"] = a.group(1).replace(",", ".")
-        out["styl"] = clean(re.split(r"\s*\d+(?:[.,]\d+)?\s*°|,\s*(?:Alc|All|IBU)\b", popis, flags=re.I)[0]).strip(" ,")
+        out["styl"] = clean(re.split(r"\s*\d+(?:[.,]\d+)?\s*[°%]|,\s*(?:Alc|All|IBU)\b", popis, flags=re.I)[0]).strip(" ,·")
         return out
 
     if fmt == "nazev|styl|°|%|pivovar" and " | " in main:
@@ -1179,6 +1182,10 @@ def replay(log: list[dict], p: dict):
     Vrací (historie, výsledek posledního kroku)."""
     hist, ann, prev, last = [], {}, "", None
     for e in log:
+        # sedm° 3. 12. 2026: po změně webu se uložily jen řádky stylů („Lager · 4,2 % ABV“) –
+        # takový záznam bez jediného „ | “ u podniku se stažením po polích je smetí, přeskočit
+        if p.get("id") == "sedm" and e["cas"][:10] == "2026-12-03" and not any(" | " in r for r in e["radky"]):
+            continue
         # stejný řádek dvakrát = jedno pivo, i když se liší jen velikostí písmen („Cannabis gose“ / „Gose“)
         radky = e["radky"]
         if p.get("bez_objemu") or p.get("bez_duplicit"):
