@@ -1,6 +1,6 @@
 {
   "zdroj": "https://www.facebook.com/barnapalme/",
-  "zmeneno": "2026-12-02 13:19",
+  "zmeneno": "2026-12-03 12:52",
   "metoda": "rucne",
   "piva": [
     {
@@ -25,6 +25,26 @@
     },
     {
       "pozice": 3,
+      "pivovar": "MadCat",
+      "nazev": "Mango-piňa-coco",
+      "stupen": "10",
+      "alkohol": "",
+      "styl": "sour",
+      "dalsi": "",
+      "raw": "MadCat Mango-piňa-coco sour 10"
+    },
+    {
+      "pozice": 4,
+      "pivovar": "Zichovec",
+      "nazev": "Malý Ježíšek",
+      "stupen": "10",
+      "alkohol": "",
+      "styl": "Session Cold IPA",
+      "dalsi": "",
+      "raw": "Zichovec Malý Ježíšek Session Cold IPA 10"
+    },
+    {
+      "pozice": 5,
       "pivovar": "Napalmě",
       "nazev": "Krém Béčko bezlepkový NZ Cream",
       "stupen": "11",
@@ -34,27 +54,17 @@
       "raw": "Napalmě Krém Béčko bezlepkový NZ Cream Ale 11"
     },
     {
-      "pozice": 4,
-      "pivovar": "Černý potoka",
-      "nazev": "Cold Fish",
-      "stupen": "11",
-      "alkohol": "",
-      "styl": "Hazy Session IPA",
-      "dalsi": "",
-      "raw": "Černý potoka Cold Fish Hazy Session IPA 11"
-    },
-    {
-      "pozice": 5,
-      "pivovar": "Zichovec",
-      "nazev": "Euphoria Vera Dry-Hopped",
-      "stupen": "12",
-      "alkohol": "",
-      "styl": "Lager",
-      "dalsi": "",
-      "raw": "Zichovec Euphoria Vera Dry-Hopped Lager 12"
-    },
-    {
       "pozice": 6,
+      "pivovar": "Sibeeria",
+      "nazev": "The Napper",
+      "stupen": "13",
+      "alkohol": "",
+      "styl": "Czech Pilsner",
+      "dalsi": "",
+      "raw": "Sibeeria The Napper Czech Pilsner 13"
+    },
+    {
+      "pozice": 7,
       "pivovar": "Napalmě",
       "nazev": "Cannabis",
       "stupen": "12",
@@ -62,16 +72,6 @@
       "styl": "Gose",
       "dalsi": "",
       "raw": "Napalmě Cannabis Gose 12"
-    },
-    {
-      "pozice": 7,
-      "pivovar": "Mazák",
-      "nazev": "Vánoční Punč",
-      "stupen": "13",
-      "alkohol": "",
-      "styl": "Gose",
-      "dalsi": "",
-      "raw": "Mazák Vánoční Punč Gose 13"
     },
     {
       "pozice": 8,
