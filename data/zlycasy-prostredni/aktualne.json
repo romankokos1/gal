@@ -1,20 +1,10 @@
 {
   "zdroj": "https://zlycasy.eu/section:prostredni-bar",
-  "zmeneno": "2026-11-30 16:30",
+  "zmeneno": "2026-12-03 16:13",
   "metoda": "selektor",
   "piva": [
     {
       "pozice": 1,
-      "pivovar": "Kocour",
-      "nazev": "Mango Maracuja NealkoIPA",
-      "stupen": "",
-      "alkohol": "",
-      "styl": "Alkohol Free ochucená IPA",
-      "dalsi": "",
-      "raw": "Kocour Mango Maracuja NealkoIPA | Alkohol Free ochucená IPA"
-    },
-    {
-      "pozice": 2,
       "pivovar": "Bad Flash",
       "nazev": "Lost Chance",
       "stupen": "14",
@@ -24,17 +14,7 @@
       "raw": "Bad Flash Lost Chance 14° | India Pale Ale | 6%"
     },
     {
-      "pozice": 3,
-      "pivovar": "Bad Flash",
-      "nazev": "Mango Chilli Sour Ale",
-      "stupen": "12",
-      "alkohol": "",
-      "styl": "",
-      "dalsi": "",
-      "raw": "Bad Flash Mango Chilli Sour Ale 12° | 0.3l"
-    },
-    {
-      "pozice": 4,
+      "pozice": 2,
       "pivovar": "Bad Flash",
       "nazev": "Mini Boss NEIPA",
       "stupen": "9",
@@ -44,7 +24,7 @@
       "raw": "Bad Flash Mini Boss NEIPA 9° | NEIPA | 0,4l"
     },
     {
-      "pozice": 5,
+      "pozice": 3,
       "pivovar": "Bad Flash",
       "nazev": "Bikini Ale",
       "stupen": "11",
@@ -54,7 +34,7 @@
       "raw": "Bad Flash Bikini Ale 11° | Session Pale Ale"
     },
     {
-      "pozice": 6,
+      "pozice": 4,
       "pivovar": "Kojetín",
       "nazev": "Frajer Session IPA",
       "stupen": "10",
@@ -64,7 +44,7 @@
       "raw": "Kojetín Frajer 10° Session IPA | 4l"
     },
     {
-      "pozice": 7,
+      "pozice": 5,
       "pivovar": "Zvíkovský",
       "nazev": "Rarášek pšeničné",
       "stupen": "11",
@@ -74,7 +54,7 @@
       "raw": "Zvíkovský Rarášek 11° pšeničné"
     },
     {
-      "pozice": 8,
+      "pozice": 6,
       "pivovar": "Bad Flash",
       "nazev": "Summer Sadness",
       "stupen": "10",
@@ -84,7 +64,7 @@
       "raw": "Bad Flash Summer Sadness 10° | Pale Ale"
     },
     {
-      "pozice": 9,
+      "pozice": 7,
       "pivovar": "Bad Flash",
       "nazev": "Torpid Mind Imperial Stout",
       "stupen": "24",
@@ -94,7 +74,7 @@
       "raw": "Bad Flash Torpid Mind 24° Imperial Stout | 0,3l"
     },
     {
-      "pozice": 10,
+      "pozice": 8,
       "pivovar": "Budvar",
       "nazev": "Tmavý ležák",
       "stupen": "12",
@@ -104,7 +84,7 @@
       "raw": "Budvar Tmavý ležák 12°"
     },
     {
-      "pozice": 11,
+      "pozice": 9,
       "pivovar": "Budvar",
       "nazev": "33 ležák",
       "stupen": "11",
@@ -114,7 +94,7 @@
       "raw": "Budvar 33 ležák 11° | Světlý ležák"
     },
     {
-      "pozice": 12,
+      "pozice": 10,
       "pivovar": "Bad Flash",
       "nazev": "Staročeská Stupická",
       "stupen": "12",
@@ -122,6 +102,26 @@
       "styl": "světlý ležák",
       "dalsi": "",
       "raw": "Bad Flash Staročeská Stupická 12° | světlý ležák"
+    },
+    {
+      "pozice": 11,
+      "pivovar": "Griess",
+      "nazev": "Keller Bier",
+      "stupen": "12",
+      "alkohol": "",
+      "styl": "Světlý nefiltrovaný ležák",
+      "dalsi": "",
+      "raw": "Griess Keller Bier 12° | Světlý nefiltrovaný ležák"
+    },
+    {
+      "pozice": 12,
+      "pivovar": "Raven",
+      "nazev": "Mandarin Sour",
+      "stupen": "9",
+      "alkohol": "",
+      "styl": "",
+      "dalsi": "",
+      "raw": "Raven Mandarin Sour 9° | 0,4l"
     }
   ]
 }

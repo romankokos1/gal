@@ -1,17 +1,17 @@
 {
   "zdroj": "https://drinkoteka.cz/",
-  "zmeneno": "2026-12-03 14:12",
+  "zmeneno": "2026-12-03 16:13",
   "metoda": "selektor",
   "piva": [
     {
       "pozice": 1,
       "pivovar": "",
-      "nazev": "9 Year Anniversary imperial Stout",
+      "nazev": "12m Cognac Barrel Aged Imperial Stout",
       "stupen": "",
       "alkohol": "13.5",
       "styl": "",
       "dalsi": "",
-      "raw": "9 Year Anniversary imperial Stout | 12-Month Cognac Barrel Aged Imperial Stout · 13.5%"
+      "raw": "12m Cognac Barrel Aged Imperial Stout | 13.5%"
     },
     {
       "pozice": 2,
@@ -76,22 +76,22 @@
     {
       "pozice": 8,
       "pivovar": "",
-      "nazev": "9 Year Anniversary Premium Pils",
+      "nazev": "Pilsner",
       "stupen": "",
       "alkohol": "5.0",
-      "styl": "Pilsner",
+      "styl": "",
       "dalsi": "",
-      "raw": "9 Year Anniversary Premium Pils | Pilsner · 5.0%"
+      "raw": "Pilsner | 5.0%"
     },
     {
       "pozice": 9,
       "pivovar": "",
-      "nazev": "Vanilla X Coffee Imperial Stout",
+      "nazev": "20m Bourbon Barrel Aged Imperial Stout",
       "stupen": "",
       "alkohol": "13.5",
       "styl": "",
       "dalsi": "",
-      "raw": "Vanilla X Coffee Imperial Stout | 20-Month Bourbon Barrel Aged Imperial Stout · 13.5%"
+      "raw": "20m Bourbon Barrel Aged Imperial Stout | 13.5%"
     }
   ]
 }
