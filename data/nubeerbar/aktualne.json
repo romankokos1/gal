@@ -1,6 +1,6 @@
 {
   "zdroj": "https://nubeerbar.cz/online-menu",
-  "zmeneno": "2026-12-01 20:06",
+  "zmeneno": "2026-12-03 18:15",
   "metoda": "selektor",
   "piva": [
     {
@@ -55,6 +55,16 @@
     },
     {
       "pozice": 6,
+      "pivovar": "CLOCK",
+      "nazev": "NO IDLOS! WEST COAST IPA",
+      "stupen": "14",
+      "alkohol": "6.1",
+      "styl": "WEST COAST IPA",
+      "dalsi": "",
+      "raw": "CLOCK NO IDLOS! WEST COAST IPA 14° | WEST COAST IPA | 6.1%"
+    },
+    {
+      "pozice": 7,
       "pivovar": "CHROUST",
       "nazev": "ŠTĚDRÁ IPA",
       "stupen": "11",
@@ -64,24 +74,14 @@
       "raw": "CHROUST ŠTĚDRÁ IPA 11° | SESSION IPA | 4.3%"
     },
     {
-      "pozice": 7,
-      "pivovar": "ZICHOVEC",
-      "nazev": "MALÝ JEŽÍŠEK",
-      "stupen": "10",
-      "alkohol": "4.3",
-      "styl": "SESSION COLD IPA",
-      "dalsi": "",
-      "raw": "ZICHOVEC MALÝ JEŽÍŠEK 10° | SESSION COLD IPA | 4.3%"
-    },
-    {
       "pozice": 8,
-      "pivovar": "RAVEN",
-      "nazev": "UNICORN MILK",
-      "stupen": "16",
-      "alkohol": "5.5",
-      "styl": "MILKSHAKE IPA",
+      "pivovar": "MORDYŘ",
+      "nazev": "NEIPA",
+      "stupen": "14",
+      "alkohol": "6.3",
+      "styl": "NEIPA",
       "dalsi": "",
-      "raw": "RAVEN UNICORN MILK 16° | MILKSHAKE IPA | 5.5%"
+      "raw": "MORDYŘ NEIPA 14° | NEIPA | 6.3%"
     },
     {
       "pozice": 9,
