@@ -1,6 +1,6 @@
 {
   "zdroj": "https://script.google.com/macros/s/AKfycbwjbw54JsFO2Vt_HA8qMqidmMJyxUVEwJyGm_aVaUxD1BQdGj9gWBogD4i3ZZL8ZxBo/exec",
-  "zmeneno": "2026-12-01 20:06",
+  "zmeneno": "2026-12-04 00:22",
   "metoda": "selektor",
   "piva": [
     {
@@ -26,12 +26,12 @@
     {
       "pozice": 3,
       "pivovar": "Matuška",
-      "nazev": "DVANÁCTKA",
+      "nazev": "CALIFORNIA",
       "stupen": "12",
-      "alkohol": "5.1",
-      "styl": "LAGER",
+      "alkohol": "5.3",
+      "styl": "AMERICAN PALE ALE",
       "dalsi": "",
-      "raw": "DVANÁCTKA | LAGER | 12° | 5,1 %"
+      "raw": "CALIFORNIA | AMERICAN PALE ALE | 12° | 5,3 %"
     },
     {
       "pozice": 4,
@@ -46,12 +46,12 @@
     {
       "pozice": 5,
       "pivovar": "Matuška",
-      "nazev": "CALIFORNIA",
-      "stupen": "12",
-      "alkohol": "5.3",
-      "styl": "AMERICAN PALE ALE",
+      "nazev": "RAPTOR",
+      "stupen": "15",
+      "alkohol": "6.3",
+      "styl": "INDIA PALE ALE",
       "dalsi": "",
-      "raw": "CALIFORNIA | AMERICAN PALE ALE | 12° | 5,3 %"
+      "raw": "RAPTOR | INDIA PALE ALE | 15° | 6,3 %"
     },
     {
       "pozice": 6,
@@ -66,22 +66,22 @@
     {
       "pozice": 7,
       "pivovar": "Matuška",
-      "nazev": "RAPTOR",
-      "stupen": "15",
-      "alkohol": "6.3",
-      "styl": "INDIA PALE ALE",
-      "dalsi": "",
-      "raw": "RAPTOR | INDIA PALE ALE | 15° | 6,3 %"
-    },
-    {
-      "pozice": 8,
-      "pivovar": "Matuška",
       "nazev": "SV. MARTIN",
       "stupen": "16",
       "alkohol": "6.3",
       "styl": "LAGER",
       "dalsi": "",
       "raw": "SV. MARTIN | LAGER | 16° | 6,3 %"
+    },
+    {
+      "pozice": 8,
+      "pivovar": "Matuška",
+      "nazev": "ANDĚL",
+      "stupen": "13",
+      "alkohol": "5.7",
+      "styl": "BELGIAN BLONDE ALE",
+      "dalsi": "",
+      "raw": "ANDĚL | BELGIAN BLONDE ALE | 13° | 5,7 %"
     }
   ]
 }

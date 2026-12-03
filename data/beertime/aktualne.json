@@ -1,6 +1,6 @@
 {
   "zdroj": "https://www.beertime.pub/",
-  "zmeneno": "2026-12-03 20:18",
+  "zmeneno": "2026-12-04 00:22",
   "metoda": "selektor",
   "piva": [
     {
@@ -46,12 +46,12 @@
     {
       "pozice": 5,
       "pivovar": "SIBEERIA",
-      "nazev": "Grapefruit Lollihop",
+      "nazev": "Lollihop",
       "stupen": "15",
       "alkohol": "6.6",
       "styl": "West Coast I.P.A.",
       "dalsi": "",
-      "raw": "SIBEERIA | Grapefruit Lollihop | West Coast I.P.A. 15°, Alc. 6,6%"
+      "raw": "SIBEERIA | Lollihop | West Coast I.P.A. 15°, Alc. 6,6%"
     },
     {
       "pozice": 6,

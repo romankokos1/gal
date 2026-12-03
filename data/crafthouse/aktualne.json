@@ -1,6 +1,6 @@
 {
   "zdroj": "https://www.crafthouse.cz/en/",
-  "zmeneno": "2026-12-01 00:37",
+  "zmeneno": "2026-12-04 00:22",
   "metoda": "selektor",
   "piva": [
     {
@@ -95,16 +95,6 @@
     },
     {
       "pozice": 10,
-      "pivovar": "The Barn Beer Co.",
-      "nazev": "Ummagumma",
-      "stupen": "",
-      "alkohol": "7",
-      "styl": "IPA - New England / Hazy",
-      "dalsi": "",
-      "raw": "Ummagumma | IPA - New England / Hazy | 7% ABV | The Barn Beer Co. / CZ"
-    },
-    {
-      "pozice": 11,
       "pivovar": "ZICHOVEC",
       "nazev": "Robin na Grepu 12",
       "stupen": "",
@@ -112,6 +102,16 @@
       "styl": "Pale Ale - American",
       "dalsi": "",
       "raw": "Robin na Grepu 12 | Pale Ale - American | 5.1% ABV | Pivovar ZICHOVEC / CZ"
+    },
+    {
+      "pozice": 11,
+      "pivovar": "Čestmír",
+      "nazev": "IPA Stereo Lab (Krush/Mosaic)",
+      "stupen": "13",
+      "alkohol": "5.5",
+      "styl": "IPA - Other",
+      "dalsi": "",
+      "raw": "IPA 13° Stereo Lab (Krush/Mosaic) | IPA - Other | 5.5% ABV | Pivovar Čestmír / CZ"
     },
     {
       "pozice": 12,
