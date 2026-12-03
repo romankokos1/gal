@@ -1,87 +1,87 @@
 {
   "zdroj": "https://www.sedmstupnu.cz/",
-  "zmeneno": "2026-12-03 06:04",
-  "metoda": "selektor",
+  "zmeneno": "2026-12-03 12:10",
+  "metoda": "podle-obsahu",
   "piva": [
     {
       "pozice": 1,
-      "pivovar": "Kamenice",
-      "nazev": "Kamenická",
-      "stupen": "10",
+      "pivovar": "",
+      "nazev": "Lager ·",
+      "stupen": "",
       "alkohol": "4.2",
-      "styl": "Lager",
+      "styl": "ABV",
       "dalsi": "",
-      "raw": "Kamenice - Kamenická | 10% | Lager,, ABV 4,2%"
+      "raw": "Lager · 4,2 % ABV"
     },
     {
       "pozice": 2,
-      "pivovar": "čestmír",
-      "nazev": "vánoční sour",
-      "stupen": "12",
+      "pivovar": "",
+      "nazev": "Sour ·",
+      "stupen": "",
       "alkohol": "4.9",
-      "styl": "sour",
+      "styl": "ABV",
       "dalsi": "",
-      "raw": "čestmír - vánoční sour | 12% | sour, ABV 4,9%"
+      "raw": "Sour · 4,9 % ABV"
     },
     {
       "pozice": 3,
-      "pivovar": "Pioneer",
-      "nazev": "Prskavka",
-      "stupen": "12",
+      "pivovar": "",
+      "nazev": "New Zealand Lager ·",
+      "stupen": "",
       "alkohol": "5",
-      "styl": "New Zealand Lager",
+      "styl": "ABV",
       "dalsi": "",
-      "raw": "Pioneer - Prskavka | 12% | New Zealand Lager, ABV 5%"
+      "raw": "New Zealand Lager · 5 % ABV"
     },
     {
       "pozice": 4,
-      "pivovar": "Blud",
-      "nazev": "Černota",
-      "stupen": "11",
+      "pivovar": "",
+      "nazev": "Irish Dry Stout ·",
+      "stupen": "",
       "alkohol": "4.6",
-      "styl": "Irish Dry Stout",
+      "styl": "ABV",
       "dalsi": "",
-      "raw": "Blud - Černota | 11% | Irish Dry Stout, ABV 4,6%"
+      "raw": "Irish Dry Stout · 4,6 % ABV"
     },
     {
       "pozice": 5,
-      "pivovar": "Preisler x Sedm° x CHIŽ",
-      "nazev": "Problém trpaslíků v mlze",
-      "stupen": "13",
+      "pivovar": "",
+      "nazev": "Hazy IPA ·",
+      "stupen": "",
       "alkohol": "6.2",
-      "styl": "Hazy IPA",
+      "styl": "ABV",
       "dalsi": "",
-      "raw": "Preisler x Sedm° x CHIŽ - Problém trpaslíků v mlze | 13% | Hazy IPA, ABV 6,2%"
+      "raw": "Hazy IPA · 6,2 % ABV"
     },
     {
       "pozice": 6,
-      "pivovar": "čestmír",
-      "nazev": "vánoční apa",
-      "stupen": "12",
+      "pivovar": "",
+      "nazev": "APA ·",
+      "stupen": "",
       "alkohol": "5",
-      "styl": "APA",
+      "styl": "ABV",
       "dalsi": "",
-      "raw": "čestmír - vánoční apa | 12% | APA, ABV 5%"
+      "raw": "APA · 5 % ABV"
     },
     {
       "pozice": 7,
-      "pivovar": "Nozib",
-      "nazev": "Hazy Citra",
-      "stupen": "13",
+      "pivovar": "",
+      "nazev": "Hazy IPA ·",
+      "stupen": "",
       "alkohol": "5",
-      "styl": "Hazy IPA",
+      "styl": "ABV",
       "dalsi": "",
-      "raw": "Nozib - Hazy Citra | 13% | Hazy IPA, ABV 5%"
+      "raw": "Hazy IPA · 5 % ABV"
     },
     {
       "pozice": 8,
-      "pivovar": "Chroust",
-      "nazev": "Hesoyam",
-      "stupen": "14",
+      "pivovar": "",
+      "nazev": "Cold IPA ·",
+      "stupen": "",
       "alkohol": "6",
-      "styl": "Cold IPA",
+      "styl": "ABV",
       "dalsi": "",
-      "raw": "Chroust - Hesoyam | 14% | Cold IPA, ABV 6%"
+      "raw": "Cold IPA · 6 % ABV"
     }
   ]
 }

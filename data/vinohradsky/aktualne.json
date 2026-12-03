@@ -1,6 +1,6 @@
 {
   "zdroj": "https://www.vinohradskypivovar.cz/cs/korunni/",
-  "zmeneno": "2026-12-01 13:59",
+  "zmeneno": "2026-12-03 12:10",
   "metoda": "selektor",
   "piva": [
     {
@@ -56,22 +56,22 @@
     {
       "pozice": 6,
       "pivovar": "Vinohradský",
-      "nazev": "Liberator",
-      "stupen": "",
-      "alkohol": "",
-      "styl": "AMERICAN PALE ALE",
-      "dalsi": "",
-      "raw": "Liberator | AMERICAN PALE ALE"
-    },
-    {
-      "pozice": 7,
-      "pivovar": "Vinohradský",
       "nazev": "Seaman",
       "stupen": "",
       "alkohol": "",
       "styl": "Gose",
       "dalsi": "",
       "raw": "Seaman | Gose"
+    },
+    {
+      "pozice": 7,
+      "pivovar": "Vinohradský",
+      "nazev": "Liberator",
+      "stupen": "",
+      "alkohol": "",
+      "styl": "AMERICAN PALE ALE",
+      "dalsi": "",
+      "raw": "Liberator | AMERICAN PALE ALE"
     },
     {
       "pozice": 8,

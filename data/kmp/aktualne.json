@@ -1,6 +1,6 @@
 {
   "zdroj": "https://www.klubmalychpivovaru.cz/",
-  "zmeneno": "2026-12-03 10:08",
+  "zmeneno": "2026-12-03 12:10",
   "metoda": "selektor",
   "piva": [
     {
@@ -65,13 +65,13 @@
     },
     {
       "pozice": 7,
-      "pivovar": "Kocour",
-      "nazev": "Samurai IPA",
-      "stupen": "14",
-      "alkohol": "6",
-      "styl": "India Pale Ale",
+      "pivovar": "Uiltje Brewing Co.",
+      "nazev": "Dr. Raptor",
+      "stupen": "22",
+      "alkohol": "8.2",
+      "styl": "Double IPA",
       "dalsi": "",
-      "raw": "Kocour - Samurai IPA, India Pale Ale, 14° sv. nef., 6% vol. Alc, 75 IBU"
+      "raw": "Uiltje Brewing Co. - Dr. Raptor, Double IPA, 22° sv., 8, 2% vol. Alc"
     },
     {
       "pozice": 8,
