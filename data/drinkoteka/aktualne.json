@@ -1,17 +1,17 @@
 {
   "zdroj": "https://drinkoteka.cz/",
-  "zmeneno": "2026-12-03 16:13",
+  "zmeneno": "2026-12-04 14:55",
   "metoda": "selektor",
   "piva": [
     {
       "pozice": 1,
       "pivovar": "",
-      "nazev": "12m Cognac Barrel Aged Imperial Stout",
+      "nazev": "Cognac Barrel Aged Imperial Stout",
       "stupen": "",
       "alkohol": "13.5",
       "styl": "",
       "dalsi": "",
-      "raw": "12m Cognac Barrel Aged Imperial Stout | 13.5%"
+      "raw": "Cognac Barrel Aged Imperial Stout | 13.5%"
     },
     {
       "pozice": 2,
@@ -86,12 +86,12 @@
     {
       "pozice": 9,
       "pivovar": "",
-      "nazev": "20m Bourbon Barrel Aged Imperial Stout",
+      "nazev": "Bourbon Barrel Aged Stout",
       "stupen": "",
       "alkohol": "13.5",
       "styl": "",
       "dalsi": "",
-      "raw": "20m Bourbon Barrel Aged Imperial Stout | 13.5%"
+      "raw": "Bourbon Barrel Aged Stout | 13.5%"
     }
   ]
 }
