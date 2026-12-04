@@ -1,6 +1,6 @@
 {
   "zdroj": "https://www.sedmstupnu.cz/",
-  "zmeneno": "2026-12-03 14:12",
+  "zmeneno": "2026-12-04 21:01",
   "metoda": "selektor",
   "piva": [
     {
@@ -65,23 +65,23 @@
     },
     {
       "pozice": 7,
-      "pivovar": "Nozib",
-      "nazev": "Hazy Citra",
-      "stupen": "13",
-      "alkohol": "5",
-      "styl": "Hazy IPA",
+      "pivovar": "Blud",
+      "nazev": "Snouflejk",
+      "stupen": "18",
+      "alkohol": "7.7",
+      "styl": "Double neipa",
       "dalsi": "",
-      "raw": "Nozib | Hazy Citra | Hazy IPA · 5 % ABV | 13°"
+      "raw": "Blud | Snouflejk | Double neipa · 7,7 % ABV | 18°"
     },
     {
       "pozice": 8,
-      "pivovar": "Chroust",
-      "nazev": "Hesoyam",
-      "stupen": "14",
-      "alkohol": "6",
-      "styl": "Cold IPA",
+      "pivovar": "---",
+      "nazev": "---",
+      "stupen": "",
+      "alkohol": "",
+      "styl": "--- · --- % ABV ---°",
       "dalsi": "",
-      "raw": "Chroust | Hesoyam | Cold IPA · 6 % ABV | 14°"
+      "raw": "--- | --- | --- · --- % ABV | ---°"
     }
   ]
 }

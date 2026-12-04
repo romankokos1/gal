@@ -1,6 +1,6 @@
 {
   "zdroj": "https://zk.vhost.cz/",
-  "zmeneno": "2026-12-03 22:20",
+  "zmeneno": "2026-12-04 21:01",
   "metoda": "selektor",
   "piva": [
     {
@@ -66,12 +66,12 @@
     {
       "pozice": 7,
       "pivovar": "Zlatá kráva",
-      "nazev": "END OF SUMMER APA",
-      "stupen": "11",
+      "nazev": "TRACTOR IPA",
+      "stupen": "14",
       "alkohol": "",
-      "styl": "Rakytníkovo pomerančová APA",
+      "styl": "Svrchně kvašený speciál s měděným odstínem má jemnou chmelovou vůni citrusových plodů, v…",
       "dalsi": "",
-      "raw": "Zlatá kráva | 11 END OF SUMMER APA | Rakytníkovo pomerančová APA."
+      "raw": "Zlatá kráva | 14 TRACTOR IPA | Svrchně kvašený speciál s měděným odstínem má jemnou chmelovou vůni citrusových plodů, v doznívání je pak výrazná chmelová hořkost."
     },
     {
       "pozice": 8,

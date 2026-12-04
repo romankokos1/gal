@@ -1,6 +1,6 @@
 {
   "zdroj": "https://www.crafthouse.cz/en/",
-  "zmeneno": "2026-12-04 18:59",
+  "zmeneno": "2026-12-04 21:01",
   "metoda": "selektor",
   "piva": [
     {
@@ -175,16 +175,6 @@
     },
     {
       "pozice": 18,
-      "pivovar": "Raven",
-      "nazev": "Sun Blast IPA",
-      "stupen": "",
-      "alkohol": "6.2",
-      "styl": "IPA - American",
-      "dalsi": "",
-      "raw": "Sun Blast IPA | IPA - American | 6.2% ABV | Pivovar Raven / CZ"
-    },
-    {
-      "pozice": 19,
       "pivovar": "Volt",
       "nazev": "Blackout",
       "stupen": "",
@@ -194,17 +184,7 @@
       "raw": "Blackout | Stout - Irish Dry | 6.5% ABV | Pivovar Volt / CZ"
     },
     {
-      "pozice": 20,
-      "pivovar": "Mazák",
-      "nazev": "Baltic Porter",
-      "stupen": "",
-      "alkohol": "6.8",
-      "styl": "Porter - Baltic",
-      "dalsi": "",
-      "raw": "Baltic Porter | Porter - Baltic | 6.8% ABV | Pivovar Mazák / CZ"
-    },
-    {
-      "pozice": 21,
+      "pozice": 19,
       "pivovar": "Brouwerij De Brabandere",
       "nazev": "Petrus Red",
       "stupen": "",
@@ -214,7 +194,7 @@
       "raw": "Petrus Red | Fruit Beer | 8.5% ABV | Brouwerij De Brabandere / BE"
     },
     {
-      "pozice": 22,
+      "pozice": 20,
       "pivovar": "Cobolis",
       "nazev": "Meč Světla",
       "stupen": "24",

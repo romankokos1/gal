@@ -1,6 +1,6 @@
 {
   "zdroj": "https://script.google.com/macros/s/AKfycbxr-NJuTt9ujr3HV01EbTPsczwLapK1ej_BzNaODyn9Jotj3iE_LzBcKvrsjbzV0kI/exec",
-  "zmeneno": "2026-12-04 10:50",
+  "zmeneno": "2026-12-04 21:01",
   "metoda": "selektor",
   "piva": [
     {
@@ -16,12 +16,12 @@
     {
       "pozice": 2,
       "pivovar": "Matuška",
-      "nazev": "ZLATÁ RAKETA",
-      "stupen": "17",
-      "alkohol": "7",
-      "styl": "INDIA PALE ALE",
+      "nazev": "ANDĚL",
+      "stupen": "13",
+      "alkohol": "5.7",
+      "styl": "BELGIAN BLONDE ALE",
       "dalsi": "",
-      "raw": "ZLATÁ RAKETA | INDIA PALE ALE | 17° | 7 %"
+      "raw": "ANDĚL | BELGIAN BLONDE ALE | 13° | 5,7 %"
     },
     {
       "pozice": 3,
@@ -36,12 +36,12 @@
     {
       "pozice": 4,
       "pivovar": "Matuška",
-      "nazev": "DŘEVO",
-      "stupen": "19",
-      "alkohol": "7.8",
-      "styl": "WOOD-AGED DOPPELBOCK",
+      "nazev": "BYLINNÝ BLAŽENEC",
+      "stupen": "12",
+      "alkohol": "4.8",
+      "styl": "BOTANICAL GOSE",
       "dalsi": "",
-      "raw": "DŘEVO | WOOD-AGED DOPPELBOCK | 19° | 7,8 %"
+      "raw": "BYLINNÝ BLAŽENEC | BOTANICAL GOSE | 12° | 4,8 %"
     },
     {
       "pozice": 5,
@@ -55,13 +55,13 @@
     },
     {
       "pozice": 6,
-      "pivovar": "Matuška",
-      "nazev": "BYLINNÝ BLAŽENEC",
-      "stupen": "12",
-      "alkohol": "4.8",
-      "styl": "BOTANICAL GOSE",
+      "pivovar": "CLOCK",
+      "nazev": "KRYSTUS",
+      "stupen": "7",
+      "alkohol": "0.5",
+      "styl": "ALC. FREE IPA",
       "dalsi": "",
-      "raw": "BYLINNÝ BLAŽENEC | BOTANICAL GOSE | 12° | 4,8 %"
+      "raw": "CLOCK- KRYSTUS | ALC. FREE IPA | 7° | 0,5 %"
     },
     {
       "pozice": 7,
@@ -75,23 +75,23 @@
     },
     {
       "pozice": 8,
-      "pivovar": "CLOCK",
-      "nazev": "KRYSTUS",
-      "stupen": "7",
-      "alkohol": "0.5",
-      "styl": "ALC. FREE IPA",
+      "pivovar": "Matuška",
+      "nazev": "ČERT",
+      "stupen": "11",
+      "alkohol": "4.9",
+      "styl": "STOUT",
       "dalsi": "",
-      "raw": "CLOCK- KRYSTUS | ALC. FREE IPA | 7° | 0,5 %"
+      "raw": "ČERT | STOUT | 11° | 4,9 %"
     },
     {
       "pozice": 9,
       "pivovar": "Matuška",
-      "nazev": "RAPTOR",
-      "stupen": "15",
-      "alkohol": "6.3",
+      "nazev": "ZLATÁ RAKETA",
+      "stupen": "17",
+      "alkohol": "7",
       "styl": "INDIA PALE ALE",
       "dalsi": "",
-      "raw": "RAPTOR | INDIA PALE ALE | 15° | 6,3 %"
+      "raw": "ZLATÁ RAKETA | INDIA PALE ALE | 17° | 7 %"
     },
     {
       "pozice": 10,

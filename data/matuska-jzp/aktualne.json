@@ -1,6 +1,6 @@
 {
   "zdroj": "https://script.google.com/macros/s/AKfycbwjbw54JsFO2Vt_HA8qMqidmMJyxUVEwJyGm_aVaUxD1BQdGj9gWBogD4i3ZZL8ZxBo/exec",
-  "zmeneno": "2026-12-04 00:22",
+  "zmeneno": "2026-12-04 21:01",
   "metoda": "selektor",
   "piva": [
     {
@@ -66,12 +66,12 @@
     {
       "pozice": 7,
       "pivovar": "Matuška",
-      "nazev": "SV. MARTIN",
-      "stupen": "16",
-      "alkohol": "6.3",
-      "styl": "LAGER",
+      "nazev": "ČERT",
+      "stupen": "14",
+      "alkohol": "5.8",
+      "styl": "BLACK ALE",
       "dalsi": "",
-      "raw": "SV. MARTIN | LAGER | 16° | 6,3 %"
+      "raw": "ČERT | BLACK ALE | 14° | 5,8 %"
     },
     {
       "pozice": 8,

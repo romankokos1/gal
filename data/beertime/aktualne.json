@@ -1,6 +1,6 @@
 {
   "zdroj": "https://www.beertime.pub/",
-  "zmeneno": "2026-12-04 16:57",
+  "zmeneno": "2026-12-04 21:01",
   "metoda": "selektor",
   "piva": [
     {
@@ -95,13 +95,13 @@
     },
     {
       "pozice": 10,
-      "pivovar": "MUFLON",
-      "nazev": "Wildberries",
-      "stupen": "10",
-      "alkohol": "3.5",
-      "styl": "Sour Ale",
+      "pivovar": "MADCAT",
+      "nazev": "Cherry Poppyns",
+      "stupen": "13",
+      "alkohol": "4.5",
+      "styl": "Višňový Sour Ale",
       "dalsi": "",
-      "raw": "MUFLON | Wildberries | Sour Ale 10°, Alc. 3,5%"
+      "raw": "MADCAT | Cherry Poppyns | Višňový Sour Ale 13°, Alc. 4,5%"
     },
     {
       "pozice": 11,

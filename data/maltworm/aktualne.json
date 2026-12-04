@@ -1,6 +1,6 @@
 {
   "zdroj": "https://maltworm.cz/dnes-na-cepu/",
-  "zmeneno": "2026-12-04 18:59",
+  "zmeneno": "2026-12-04 21:01",
   "metoda": "selektor",
   "piva": [
     {
@@ -65,13 +65,13 @@
     },
     {
       "pozice": 7,
-      "pivovar": "Sibeeria",
-      "nazev": "The Disappearer",
-      "stupen": "17",
-      "alkohol": "7.3",
+      "pivovar": "Rodinný pivovar Vik",
+      "nazev": "Full Nelson",
+      "stupen": "15",
+      "alkohol": "6.6",
       "styl": "New England IPA",
       "dalsi": "",
-      "raw": "Sibeeria The Disappearer | New England IPA | 17° | 7,3% | Sibeeria"
+      "raw": "Vik Full Nelson | New England IPA | 15° | 6,6% | Rodinný pivovar Vik"
     },
     {
       "pozice": 8,
@@ -95,13 +95,13 @@
     },
     {
       "pozice": 10,
-      "pivovar": "Rodinný pivovar Vik",
-      "nazev": "Free Hazy IPA",
+      "pivovar": "Cobolis/volt",
+      "nazev": "Vodič",
       "stupen": "",
-      "alkohol": "0",
-      "styl": "Alcohol Free IPA",
+      "alkohol": "0.5",
+      "styl": "Alcohol Free American Pale Ale",
       "dalsi": "",
-      "raw": "Vik Free Hazy IPA | Alcohol Free IPA | ° | 0% | Rodinný pivovar Vik"
+      "raw": "Cobolis & Volt Vodič | Alcohol Free American Pale Ale | ° | 0,5% | Cobolis/volt"
     },
     {
       "pozice": 11,
@@ -115,13 +115,13 @@
     },
     {
       "pozice": 12,
-      "pivovar": "Stern",
-      "nazev": "Nebula",
-      "stupen": "16",
-      "alkohol": "6.4",
-      "styl": "Blackberry & Black Currant Milkshake Sour IPA",
+      "pivovar": "Rodinný pivovar Zichovec",
+      "nazev": "Kometa (2026)",
+      "stupen": "20",
+      "alkohol": "9",
+      "styl": "Double NEIPA",
       "dalsi": "",
-      "raw": "Stern Nebula | Blackberry & Black Currant Milkshake Sour IPA | 16° | 6,4% | Stern"
+      "raw": "Zichovec Kometa (2026) | Double NEIPA | 20° | 9% | Rodinný pivovar Zichovec"
     },
     {
       "pozice": 13,
