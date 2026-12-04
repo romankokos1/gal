@@ -1,6 +1,6 @@
 {
   "zdroj": "https://maltworm.cz/dnes-na-cepu/",
-  "zmeneno": "2026-12-04 21:01",
+  "zmeneno": "2026-12-04 23:02",
   "metoda": "selektor",
   "piva": [
     {
@@ -25,13 +25,13 @@
     },
     {
       "pozice": 3,
-      "pivovar": "Augustiner",
-      "nazev": "Lagerbier Hell",
-      "stupen": "12",
-      "alkohol": "5.2",
-      "styl": "Münchner Helles",
+      "pivovar": "Heller",
+      "nazev": "Aecht Schlenkerla Märzen",
+      "stupen": "13.5",
+      "alkohol": "5.1",
+      "styl": "Rauchmärzen",
       "dalsi": "",
-      "raw": "Augustiner Lagerbier Hell | Münchner Helles | 12° | 5,2% | Augustiner"
+      "raw": "Aecht Schlenkerla Märzen | Rauchmärzen | 13.5° | 5,1% | Heller"
     },
     {
       "pozice": 4,
@@ -75,13 +75,13 @@
     },
     {
       "pozice": 8,
-      "pivovar": "Obora",
-      "nazev": "Philadelphia Sour Jahoda",
-      "stupen": "12.7",
-      "alkohol": "5.4",
-      "styl": "Strawberry Sour Ale",
+      "pivovar": "Clock",
+      "nazev": "Blackcurrant Sour",
+      "stupen": "12",
+      "alkohol": "5.1",
+      "styl": "Blackcurrant Sour Ale",
       "dalsi": "",
-      "raw": "Obora Philadelphia Sour Jahoda | Strawberry Sour Ale | 12.7° | 5,4% | Obora"
+      "raw": "Clock Blackcurrant Sour | Blackcurrant Sour Ale | 12° | 5,1% | Clock"
     },
     {
       "pozice": 9,
@@ -105,13 +105,13 @@
     },
     {
       "pozice": 11,
-      "pivovar": "Kundmüller",
-      "nazev": "Weiherer Bock",
-      "stupen": "16.3",
-      "alkohol": "6.6",
-      "styl": "Helles Bock",
+      "pivovar": "Stern",
+      "nazev": "Brut(al) Grep",
+      "stupen": "12",
+      "alkohol": "6.5",
+      "styl": "Grapefruit Extra Brut IPA",
       "dalsi": "",
-      "raw": "Kundmüller Weiherer Bock | Helles Bock | 16.3° | 6,6% | Kundmüller"
+      "raw": "Stern Brut(al) Grep | Grapefruit Extra Brut IPA | 12° | 6.5% | Stern"
     },
     {
       "pozice": 12,

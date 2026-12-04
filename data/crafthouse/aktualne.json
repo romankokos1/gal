@@ -1,6 +1,6 @@
 {
   "zdroj": "https://www.crafthouse.cz/en/",
-  "zmeneno": "2026-12-04 21:01",
+  "zmeneno": "2026-12-04 23:02",
   "metoda": "selektor",
   "piva": [
     {
@@ -175,6 +175,16 @@
     },
     {
       "pozice": 18,
+      "pivovar": "Brewnicorn",
+      "nazev": "U Krbu",
+      "stupen": "",
+      "alkohol": "8",
+      "styl": "Red Ale - Imperial / Double",
+      "dalsi": "",
+      "raw": "U Krbu | Red Ale - Imperial / Double | 8% ABV | Brewnicorn / CZ"
+    },
+    {
+      "pozice": 19,
       "pivovar": "Volt",
       "nazev": "Blackout",
       "stupen": "",
@@ -184,7 +194,17 @@
       "raw": "Blackout | Stout - Irish Dry | 6.5% ABV | Pivovar Volt / CZ"
     },
     {
-      "pozice": 19,
+      "pozice": 20,
+      "pivovar": "Raven",
+      "nazev": "Belgian Xmas",
+      "stupen": "",
+      "alkohol": "9",
+      "styl": "Belgian Tripel",
+      "dalsi": "",
+      "raw": "Belgian Xmas | Belgian Tripel | 9% ABV | Pivovar Raven / CZ"
+    },
+    {
+      "pozice": 21,
       "pivovar": "Brouwerij De Brabandere",
       "nazev": "Petrus Red",
       "stupen": "",
@@ -194,7 +214,7 @@
       "raw": "Petrus Red | Fruit Beer | 8.5% ABV | Brouwerij De Brabandere / BE"
     },
     {
-      "pozice": 20,
+      "pozice": 22,
       "pivovar": "Cobolis",
       "nazev": "Meč Světla",
       "stupen": "24",

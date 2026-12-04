@@ -1,6 +1,6 @@
 {
   "zdroj": "https://www.klubmalychpivovaru.cz/",
-  "zmeneno": "2026-12-04 21:01",
+  "zmeneno": "2026-12-04 23:02",
   "metoda": "selektor",
   "piva": [
     {
@@ -15,13 +15,13 @@
     },
     {
       "pozice": 2,
-      "pivovar": "Chroust",
-      "nazev": "Světlé",
+      "pivovar": "Zichovec",
+      "nazev": "Krahulík",
       "stupen": "11",
-      "alkohol": "5.1",
-      "styl": "světlý ležák, - to samé",
+      "alkohol": "4.6",
+      "styl": "světlý ležák",
       "dalsi": "",
-      "raw": "Chroust - Světlé, světlý ležák, 11° sv. nef., 5, 1% vol. Alc - to samé"
+      "raw": "Zichovec - Krahulík, světlý ležák, 11° sv. nef., 4, 6% vol. Alc, 40 IBU"
     },
     {
       "pozice": 3,
@@ -86,12 +86,12 @@
     {
       "pozice": 9,
       "pivovar": "Volt",
-      "nazev": "Dynamo",
-      "stupen": "10",
+      "nazev": "Jiskra",
+      "stupen": "11",
       "alkohol": "4.3",
-      "styl": "světlé výčepní",
+      "styl": "světlý ležák",
       "dalsi": "",
-      "raw": "Volt - Dynamo, světlé výčepní, 10° sv. nef., 4, 3% vol. Alc, 32 IBU"
+      "raw": "Volt - Jiskra, světlý ležák, 11° sv. nef., 4, 3% vol. Alc, 28 IBU"
     }
   ]
 }
