@@ -1,6 +1,6 @@
 {
   "zdroj": "https://www.beertime.pub/",
-  "zmeneno": "2026-12-04 00:22",
+  "zmeneno": "2026-12-04 16:57",
   "metoda": "selektor",
   "piva": [
     {
@@ -56,12 +56,12 @@
     {
       "pozice": 6,
       "pivovar": "MATUŠKA",
-      "nazev": "Apollo Galaxy",
-      "stupen": "13",
-      "alkohol": "5.5",
-      "styl": "A.P.A.",
+      "nazev": "Mikuláš",
+      "stupen": "14",
+      "alkohol": "5.8",
+      "styl": "Polotmavý ležák",
       "dalsi": "",
-      "raw": "MATUŠKA | Apollo Galaxy | A.P.A. 13°, Alc. 5,5%, IBU 45"
+      "raw": "MATUŠKA | Mikuláš | Polotmavý ležák 14°, Alc. 5,8%"
     },
     {
       "pozice": 7,

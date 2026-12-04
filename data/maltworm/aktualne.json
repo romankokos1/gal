@@ -1,6 +1,6 @@
 {
   "zdroj": "https://maltworm.cz/dnes-na-cepu/",
-  "zmeneno": "2026-12-04 00:22",
+  "zmeneno": "2026-12-04 16:57",
   "metoda": "selektor",
   "piva": [
     {
@@ -35,6 +35,16 @@
     },
     {
       "pozice": 4,
+      "pivovar": "Sibeeria",
+      "nazev": "Liquid Luck",
+      "stupen": "11",
+      "alkohol": "4.3",
+      "styl": "American Pale Ale",
+      "dalsi": "",
+      "raw": "Sibeeria Liquid Luck | American Pale Ale | 11° | 4,3% | Sibeeria"
+    },
+    {
+      "pozice": 5,
       "pivovar": "Stern",
       "nazev": "Bohemian IPA",
       "stupen": "13",
@@ -44,7 +54,7 @@
       "raw": "Stern Bohemian IPA | American Pale Ale | 13° | 5,8% | Stern"
     },
     {
-      "pozice": 5,
+      "pozice": 6,
       "pivovar": "Brewnicorn",
       "nazev": "Neonslider",
       "stupen": "14",
@@ -54,7 +64,7 @@
       "raw": "Brewnicorn Neonslider | American IPA | 14° | 5,9% | Brewnicorn"
     },
     {
-      "pozice": 6,
+      "pozice": 7,
       "pivovar": "Sibeeria",
       "nazev": "The Disappearer",
       "stupen": "17",
@@ -64,7 +74,7 @@
       "raw": "Sibeeria The Disappearer | New England IPA | 17° | 7,3% | Sibeeria"
     },
     {
-      "pozice": 7,
+      "pozice": 8,
       "pivovar": "Obora",
       "nazev": "Philadelphia Sour Jahoda",
       "stupen": "12.7",
@@ -74,7 +84,7 @@
       "raw": "Obora Philadelphia Sour Jahoda | Strawberry Sour Ale | 12.7° | 5,4% | Obora"
     },
     {
-      "pozice": 8,
+      "pozice": 9,
       "pivovar": "Haksna",
       "nazev": "Dirty Little Secret",
       "stupen": "14",
@@ -84,7 +94,7 @@
       "raw": "Haksna Dirty Little Secret | Flavoured Sour Ale | 14° | 5,7% | Haksna"
     },
     {
-      "pozice": 9,
+      "pozice": 10,
       "pivovar": "Rodinný pivovar Vik",
       "nazev": "Free Hazy IPA",
       "stupen": "",
@@ -94,7 +104,7 @@
       "raw": "Vik Free Hazy IPA | Alcohol Free IPA | ° | 0% | Rodinný pivovar Vik"
     },
     {
-      "pozice": 10,
+      "pozice": 11,
       "pivovar": "Kundmüller",
       "nazev": "Weiherer Bock",
       "stupen": "16.3",
@@ -104,7 +114,7 @@
       "raw": "Kundmüller Weiherer Bock | Helles Bock | 16.3° | 6,6% | Kundmüller"
     },
     {
-      "pozice": 11,
+      "pozice": 12,
       "pivovar": "Stern",
       "nazev": "Nebula",
       "stupen": "16",
@@ -114,7 +124,7 @@
       "raw": "Stern Nebula | Blackberry & Black Currant Milkshake Sour IPA | 16° | 6,4% | Stern"
     },
     {
-      "pozice": 12,
+      "pozice": 13,
       "pivovar": "Stern",
       "nazev": "Barleywine 2025 Whisky",
       "stupen": "24",
@@ -124,7 +134,7 @@
       "raw": "Stern Barleywine 2025 Whisky | Barrel Aged Apple & Pear Barley Wine | 24° | 11,4% | Stern"
     },
     {
-      "pozice": 13,
+      "pozice": 14,
       "pivovar": "Van Honsebrouck",
       "nazev": "Kasteel Rouge",
       "stupen": "18",
@@ -134,7 +144,7 @@
       "raw": "Van Honsebrouck Kasteel Rouge | Belgian Strong Dark Ale/Kriek | 18° | 8% | Van Honsebrouck"
     },
     {
-      "pozice": 14,
+      "pozice": 15,
       "pivovar": "Johannes Cyder",
       "nazev": "Demi Sec",
       "stupen": "",
