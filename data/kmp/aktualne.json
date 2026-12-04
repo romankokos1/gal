@@ -1,6 +1,6 @@
 {
   "zdroj": "https://www.klubmalychpivovaru.cz/",
-  "zmeneno": "2026-12-04 10:50",
+  "zmeneno": "2026-12-04 12:52",
   "metoda": "selektor",
   "piva": [
     {
@@ -11,7 +11,7 @@
       "alkohol": "4.8",
       "styl": "světlý ležák",
       "dalsi": "",
-      "raw": "KMP Ležák #73, světlý ležák, 12° sv. nef., 4,8% vol. Alc, 35 IBU"
+      "raw": "KMP Ležák #73, světlý ležák, 12° sv. nef., 4, 8% vol. Alc, 35 IBU"
     },
     {
       "pozice": 2,
@@ -21,7 +21,7 @@
       "alkohol": "5.1",
       "styl": "světlý ležák, - to samé",
       "dalsi": "",
-      "raw": "Chroust - Světlé, světlý ležák, 11° sv. nef., 5,1% vol. Alc - to samé"
+      "raw": "Chroust - Světlé, světlý ležák, 11° sv. nef., 5, 1% vol. Alc - to samé"
     },
     {
       "pozice": 3,
@@ -31,7 +31,7 @@
       "alkohol": "4.5",
       "styl": "kyseláč s krvavými pomeranči",
       "dalsi": "",
-      "raw": "Volt - Cívka, kyseláč s krvavými pomeranči, 11° sv. nef., 4,5% vol. Alc., 5 IBU"
+      "raw": "Volt - Cívka, kyseláč s krvavými pomeranči, 11° sv. nef., 4, 5% vol. Alc., 5 IBU"
     },
     {
       "pozice": 4,
@@ -71,7 +71,7 @@
       "alkohol": "8.2",
       "styl": "Double IPA",
       "dalsi": "",
-      "raw": "Uiltje Brewing Co. - Dr. Raptor, Double IPA, 22° sv., 8,2% vol. Alc"
+      "raw": "Uiltje Brewing Co. - Dr. Raptor, Double IPA, 22° sv., 8, 2% vol. Alc"
     },
     {
       "pozice": 8,
@@ -81,7 +81,7 @@
       "alkohol": "4.3",
       "styl": "American Pale Ale",
       "dalsi": "",
-      "raw": "Sibeeria - Liquid Luck, American Pale Ale, 11° sv. nef., 4,3% vol. Alc"
+      "raw": "Sibeeria - Liquid Luck, American Pale Ale, 11° sv. nef., 4, 3% vol. Alc"
     },
     {
       "pozice": 9,
@@ -91,7 +91,7 @@
       "alkohol": "5.6",
       "styl": "tmavý ležák",
       "dalsi": "",
-      "raw": "Zvíkov - Zlatá labuť tmavá, tmavý ležák, 13° tm. nef., 5,6% vol. Alc"
+      "raw": "Zvíkov - Zlatá labuť tmavá, tmavý ležák, 13° tm. nef., 5, 6% vol. Alc"
     },
     {
       "pozice": 10,
@@ -101,7 +101,7 @@
       "alkohol": "4.3",
       "styl": "světlé výčepní",
       "dalsi": "",
-      "raw": "Volt - Dynamo, světlé výčepní, 10° sv. nef., 4,3% vol. Alc, 32 IBU"
+      "raw": "Volt - Dynamo, světlé výčepní, 10° sv. nef., 4, 3% vol. Alc, 32 IBU"
     }
   ]
 }

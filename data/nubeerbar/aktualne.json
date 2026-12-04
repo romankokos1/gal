@@ -1,6 +1,6 @@
 {
   "zdroj": "https://nubeerbar.cz/online-menu",
-  "zmeneno": "2026-12-03 18:15",
+  "zmeneno": "2026-12-04 12:52",
   "metoda": "selektor",
   "piva": [
     {
@@ -25,13 +25,13 @@
     },
     {
       "pozice": 3,
-      "pivovar": "MAISEL&FRIENDS",
-      "nazev": "HOPLANDER",
-      "stupen": "13",
-      "alkohol": "5.9",
-      "styl": "1-HOP IPA",
+      "pivovar": "ČESTMÍR",
+      "nazev": "IMMORTAL STOUT",
+      "stupen": "15",
+      "alkohol": "6.5",
+      "styl": "OATMEAL STOUT",
       "dalsi": "",
-      "raw": "MAISEL&FRIENDS HOPLANDER 13° | 1-HOP IPA | 5.9%"
+      "raw": "ČESTMÍR IMMORTAL STOUT 15° | OATMEAL STOUT | 6.5%"
     },
     {
       "pozice": 4,
@@ -85,13 +85,13 @@
     },
     {
       "pozice": 9,
-      "pivovar": "MORDÝŘ",
-      "nazev": "MOCNÁŘ DOUBLE",
-      "stupen": "16",
-      "alkohol": "6.7",
-      "styl": "BOCK",
+      "pivovar": "RAVEN",
+      "nazev": "MERRY HAZY CHRISTMAS",
+      "stupen": "15",
+      "alkohol": "7",
+      "styl": "NEIPA",
       "dalsi": "",
-      "raw": "MORDÝŘ MOCNÁŘ DOUBLE 16° | BOCK | 6.7%"
+      "raw": "RAVEN MERRY HAZY CHRISTMAS 15° | NEIPA | 7%"
     },
     {
       "pozice": 10,
