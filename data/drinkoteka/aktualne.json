@@ -1,6 +1,6 @@
 {
   "zdroj": "https://drinkoteka.cz/",
-  "zmeneno": "2026-12-04 14:55",
+  "zmeneno": "2026-12-04 18:59",
   "metoda": "selektor",
   "piva": [
     {
@@ -92,6 +92,16 @@
       "styl": "",
       "dalsi": "",
       "raw": "Bourbon Barrel Aged Stout | 13.5%"
+    },
+    {
+      "pozice": 10,
+      "pivovar": "Wild Creatures",
+      "nazev": "Femme Fanale 2024",
+      "stupen": "",
+      "alkohol": "6.4",
+      "styl": "Wild Ale",
+      "dalsi": "",
+      "raw": "Femme Fanale 2024 | Wild Ale · 6.4% | Wild Creatures"
     }
   ]
 }
