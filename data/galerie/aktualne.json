@@ -1,6 +1,6 @@
 {
   "zdroj": "https://www.galeriepiva.cz/",
-  "zmeneno": "2026-12-04 13:55",
+  "zmeneno": "2026-12-04 14:25",
   "metoda": "nadpis",
   "piva": [
     {
@@ -46,12 +46,12 @@
     {
       "pozice": 5,
       "pivovar": "NOZIB",
-      "nazev": "Hruška",
-      "stupen": "14",
-      "alkohol": "6",
-      "styl": "Gose s hruškou, vanilkou, tonkou a solí",
+      "nazev": "Winter Harvest",
+      "stupen": "13",
+      "alkohol": "5.5",
+      "styl": "Sour Ale s citronem, mangem a mochyní",
       "dalsi": "",
-      "raw": "NOZIB – Hruška 14°/6% Gose s hruškou, vanilkou, tonkou a solí"
+      "raw": "NOZIB – Winter Harvest 13°/5,5% Sour Ale s citronem, mangem a mochyní"
     }
   ]
 }
