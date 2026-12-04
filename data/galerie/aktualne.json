@@ -1,6 +1,6 @@
 {
   "zdroj": "https://www.galeriepiva.cz/",
-  "zmeneno": "2026-12-04 22:02",
+  "zmeneno": "2026-12-04 22:32",
   "metoda": "nadpis",
   "piva": [
     {
@@ -15,13 +15,13 @@
     },
     {
       "pozice": 2,
-      "pivovar": "NOZIB",
-      "nazev": "Casablanca",
-      "stupen": "10",
-      "alkohol": "4.7",
-      "styl": "NZ Pale Ale Dry Hopped (riwaka, nz cascade)",
+      "pivovar": "ZICHOVEC",
+      "nazev": "Mosaic",
+      "stupen": "12",
+      "alkohol": "5.1",
+      "styl": "Single Hop Ale",
       "dalsi": "",
-      "raw": "NOZIB – Casablanca 10°/4,7% NZ Pale Ale Dry Hopped (riwaka, nz cascade)"
+      "raw": "ZICHOVEC – Mosaic 12°/5,1% Single Hop Ale"
     },
     {
       "pozice": 3,
