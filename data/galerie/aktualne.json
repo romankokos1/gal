@@ -1,17 +1,17 @@
 {
   "zdroj": "https://www.galeriepiva.cz/",
-  "zmeneno": "2026-12-04 14:25",
+  "zmeneno": "2026-12-04 22:02",
   "metoda": "nadpis",
   "piva": [
     {
       "pozice": 1,
-      "pivovar": "BIZON",
-      "nazev": "The Tap Tap",
+      "pivovar": "ZÁHORA",
+      "nazev": "Saaz",
       "stupen": "11",
-      "alkohol": "4.3",
+      "alkohol": "4.4",
       "styl": "světlý ležák",
       "dalsi": "",
-      "raw": "BIZON – The Tap Tap 11°/4,3% světlý ležák"
+      "raw": "ZÁHORA – Saaz 11°/4,4% světlý ležák"
     },
     {
       "pozice": 2,
