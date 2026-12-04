@@ -1,57 +1,57 @@
 {
   "zdroj": "https://www.galeriepiva.cz/",
-  "zmeneno": "2026-12-03 06:04",
+  "zmeneno": "2026-12-04 13:55",
   "metoda": "nadpis",
   "piva": [
     {
       "pozice": 1,
-      "pivovar": "HULVÁT",
-      "nazev": "H12",
-      "stupen": "12",
-      "alkohol": "4.8",
+      "pivovar": "BIZON",
+      "nazev": "The Tap Tap",
+      "stupen": "11",
+      "alkohol": "4.3",
       "styl": "světlý ležák",
       "dalsi": "",
-      "raw": "HULVÁT – H12 12°/4,8%/35IBU světlý ležák"
+      "raw": "BIZON – The Tap Tap 11°/4,3% světlý ležák"
     },
     {
       "pozice": 2,
-      "pivovar": "ZICHOVEC",
-      "nazev": "Mosaic",
-      "stupen": "12",
-      "alkohol": "5.1",
-      "styl": "Single Hop APA",
+      "pivovar": "NOZIB",
+      "nazev": "Casablanca",
+      "stupen": "10",
+      "alkohol": "4.7",
+      "styl": "NZ Pale Ale Dry Hopped (riwaka, nz cascade)",
       "dalsi": "",
-      "raw": "ZICHOVEC – Mosaic 12°/5,1%/43IBU Single Hop APA"
+      "raw": "NOZIB – Casablanca 10°/4,7% NZ Pale Ale Dry Hopped (riwaka, nz cascade)"
     },
     {
       "pozice": 3,
-      "pivovar": "CLOCK",
-      "nazev": "Tekutý Kapřík",
-      "stupen": "12",
-      "alkohol": "5.8",
-      "styl": "Brut IPA (nelson cryo, simcoe cryo fresh)",
+      "pivovar": "NOZIB",
+      "nazev": "Hazy Rhapsody",
+      "stupen": "14",
+      "alkohol": "5.7",
+      "styl": "New Zealand Hazy IPA DDH (rhapzody)",
       "dalsi": "",
-      "raw": "CLOCK – Tekutý Kapřík 12°/5,8%/40IBU Brut IPA (nelson cryo, simcoe cryo fresh)"
+      "raw": "NOZIB – Hazy Rhapsody 14°/5,7% New Zealand Hazy IPA DDH (rhapzody)"
     },
     {
       "pozice": 4,
-      "pivovar": "MAZÁK",
-      "nazev": "Vánoční Polotmavý Ležák",
-      "stupen": "13",
-      "alkohol": "5.5",
-      "styl": "Czech Amber Lager",
+      "pivovar": "NOZIB",
+      "nazev": "Your Dad’s",
+      "stupen": "14",
+      "alkohol": "6.4",
+      "styl": "IPA (amarillo, chinook)",
       "dalsi": "",
-      "raw": "MAZÁK – Vánoční Polotmavý Ležák 13°/5,5% Czech Amber Lager"
+      "raw": "NOZIB – Your Dad’s 14°/6,4% IPA (amarillo, chinook)"
     },
     {
       "pozice": 5,
-      "pivovar": "FALKON",
+      "pivovar": "NOZIB",
       "nazev": "Hruška",
       "stupen": "14",
       "alkohol": "6",
       "styl": "Gose s hruškou, vanilkou, tonkou a solí",
       "dalsi": "",
-      "raw": "FALKON – Hruška 14°/6% Gose s hruškou, vanilkou, tonkou a solí"
+      "raw": "NOZIB – Hruška 14°/6% Gose s hruškou, vanilkou, tonkou a solí"
     }
   ]
 }
