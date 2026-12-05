@@ -1,17 +1,17 @@
 {
   "zdroj": "https://beerspotprague.cz/beer-list/",
-  "zmeneno": "2026-11-23 15:42",
+  "zmeneno": "2026-12-05 14:23",
   "metoda": "selektor",
   "piva": [
     {
       "pozice": 1,
-      "pivovar": "Akciový pivovar Libertas",
-      "nazev": "Libertas Bohemian Lager",
-      "stupen": "11",
-      "alkohol": "4.4",
-      "styl": "Lager - Pale",
+      "pivovar": "JungBerg",
+      "nazev": "300 Kurven",
+      "stupen": "10",
+      "alkohol": "4.1",
+      "styl": "Pilsner - Czech",
       "dalsi": "",
-      "raw": "Libertas 11° Bohemian Lager | Lager - Pale | 4.4% ABV | Akciový pivovar Libertas"
+      "raw": "300 Kurven 10° | Pilsner - Czech | 4.1% ABV | Pivovar JungBerg"
     },
     {
       "pozice": 2,
@@ -75,13 +75,13 @@
     },
     {
       "pozice": 8,
-      "pivovar": "Garp",
-      "nazev": "Garp 811 - Raspberry Sour",
+      "pivovar": "Pioneer Beer",
+      "nazev": "SOUR JAM - Meruňka, Mandarinka, Kdoule",
       "stupen": "",
-      "alkohol": "4.2",
+      "alkohol": "5",
       "styl": "Sour - Fruited",
       "dalsi": "",
-      "raw": "Garp 811 - Raspberry Sour | Sour - Fruited | 4.2% ABV | Pivovar Garp"
+      "raw": "SOUR JAM - Meruňka, Mandarinka, Kdoule | Sour - Fruited | 5% ABV | Pioneer Beer"
     },
     {
       "pozice": 9,

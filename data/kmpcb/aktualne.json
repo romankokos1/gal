@@ -1,6 +1,6 @@
 {
   "zdroj": "https://www.kmpcb.cz/",
-  "zmeneno": "2026-12-04 10:50",
+  "zmeneno": "2026-12-05 14:23",
   "metoda": "selektor",
   "piva": [
     {
@@ -15,23 +15,23 @@
     },
     {
       "pozice": 2,
-      "pivovar": "Mazák",
-      "nazev": "EXTRA HOŘKÁ",
+      "pivovar": "Čestmír",
+      "nazev": "ČEST",
       "stupen": "11",
       "alkohol": "",
       "styl": "",
       "dalsi": "",
-      "raw": "Mazák EXTRA HOŘKÁ 11° sv.nef."
+      "raw": "Čestmír ČEST 11° sv.nef."
     },
     {
       "pozice": 3,
-      "pivovar": "Jílovice",
-      "nazev": "ležák",
+      "pivovar": "Strážská",
+      "nazev": "EMA",
       "stupen": "11",
       "alkohol": "",
-      "styl": "Ležák",
+      "styl": "",
       "dalsi": "",
-      "raw": "Jílovice ležák 11° sv.nef."
+      "raw": "Strážská EMA 11° sv.nef."
     },
     {
       "pozice": 4,
@@ -45,13 +45,13 @@
     },
     {
       "pozice": 5,
-      "pivovar": "Rampušák",
+      "pivovar": "Č.Krumlov",
       "nazev": "ležák",
       "stupen": "12",
       "alkohol": "",
       "styl": "Ležák",
       "dalsi": "",
-      "raw": "Rampušák ležák 12° sv.nef."
+      "raw": "Č.Krumlov ležák 12° sv.nef."
     },
     {
       "pozice": 6,
@@ -105,6 +105,16 @@
     },
     {
       "pozice": 11,
+      "pivovar": "Kocour",
+      "nazev": "SUMEČEK",
+      "stupen": "11",
+      "alkohol": "",
+      "styl": "APA",
+      "dalsi": "",
+      "raw": "-> Kocour SUMEČEK 11° APA"
+    },
+    {
+      "pozice": 12,
       "pivovar": "Zichovec",
       "nazev": "Mosaic ALE",
       "stupen": "12",
@@ -112,16 +122,6 @@
       "styl": "",
       "dalsi": "",
       "raw": "Zichovec Mosaic ALE 12°"
-    },
-    {
-      "pozice": 12,
-      "pivovar": "Matuška",
-      "nazev": "Apollo Galaxy",
-      "stupen": "13",
-      "alkohol": "",
-      "styl": "ALE",
-      "dalsi": "",
-      "raw": "Matuška Apollo Galaxy 13° ALE"
     },
     {
       "pozice": 13,

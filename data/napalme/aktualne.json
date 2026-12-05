@@ -1,6 +1,6 @@
 {
   "zdroj": "https://www.facebook.com/barnapalme/",
-  "zmeneno": "2026-12-04 14:16",
+  "zmeneno": "2026-12-05 13:22",
   "metoda": "rucne",
   "piva": [
     {
@@ -45,16 +45,6 @@
     },
     {
       "pozice": 5,
-      "pivovar": "Sibeeria",
-      "nazev": "The Napper",
-      "stupen": "13",
-      "alkohol": "",
-      "styl": "Czech Pilsner",
-      "dalsi": "",
-      "raw": "Sibeeria The Napper Czech Pilsner 13"
-    },
-    {
-      "pozice": 6,
       "pivovar": "MadCat",
       "nazev": "Drunk Reindeer",
       "stupen": "13",
@@ -64,7 +54,7 @@
       "raw": "MadCat Drunk Reindeer Amber Ale 13"
     },
     {
-      "pozice": 7,
+      "pozice": 6,
       "pivovar": "Napalmě",
       "nazev": "Cannabis",
       "stupen": "12",
@@ -74,7 +64,7 @@
       "raw": "Napalmě Cannabis Gose 12"
     },
     {
-      "pozice": 8,
+      "pozice": 7,
       "pivovar": "Beránek",
       "nazev": "Černá ovce",
       "stupen": "14",
@@ -84,17 +74,17 @@
       "raw": "Beránek Černá ovce Tmavý ležák 14"
     },
     {
-      "pozice": 9,
-      "pivovar": "Matuška",
-      "nazev": "Raptor",
-      "stupen": "15",
+      "pozice": 8,
+      "pivovar": "Zichovec",
+      "nazev": "Kartel Beedelup Australian",
+      "stupen": "14",
       "alkohol": "",
       "styl": "IPA",
       "dalsi": "",
-      "raw": "Matuška Raptor IPA 15"
+      "raw": "Zichovec Kartel Beedelup Australian IPA 14"
     },
     {
-      "pozice": 10,
+      "pozice": 9,
       "pivovar": "To Øl",
       "nazev": "( Dánsko ) Palm Fiction",
       "stupen": "15",
@@ -104,7 +94,7 @@
       "raw": "To Øl ( Dánsko ) Palm Fiction American IPA 15"
     },
     {
-      "pozice": 11,
+      "pozice": 10,
       "pivovar": "Sibeeria",
       "nazev": "The Sock Giver",
       "stupen": "16",
@@ -114,7 +104,7 @@
       "raw": "Sibeeria The Sock Giver Porter 16"
     },
     {
-      "pozice": 12,
+      "pozice": 11,
       "pivovar": "Blud",
       "nazev": "Snouflejk",
       "stupen": "18",

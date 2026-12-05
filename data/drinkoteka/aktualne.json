@@ -1,17 +1,17 @@
 {
   "zdroj": "https://drinkoteka.cz/",
-  "zmeneno": "2026-12-04 18:59",
+  "zmeneno": "2026-12-05 14:23",
   "metoda": "selektor",
   "piva": [
     {
       "pozice": 1,
-      "pivovar": "",
-      "nazev": "Cognac Barrel Aged Imperial Stout",
+      "pivovar": "NOMU",
+      "nazev": "brook",
       "stupen": "",
-      "alkohol": "13.5",
-      "styl": "",
+      "alkohol": "6.4",
+      "styl": "west coast ipa",
       "dalsi": "",
-      "raw": "Cognac Barrel Aged Imperial Stout | 13.5%"
+      "raw": "brook | west coast ipa · 6.4% | NOMU"
     },
     {
       "pozice": 2,

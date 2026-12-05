@@ -1,6 +1,6 @@
 {
   "zdroj": "https://www.galeriepiva.cz/",
-  "zmeneno": "2026-12-04 22:32",
+  "zmeneno": "2026-12-05 14:23",
   "metoda": "nadpis",
   "piva": [
     {
@@ -15,23 +15,23 @@
     },
     {
       "pozice": 2,
-      "pivovar": "ZICHOVEC",
-      "nazev": "Mosaic",
+      "pivovar": "MATUŠKA",
+      "nazev": "California",
       "stupen": "12",
-      "alkohol": "5.1",
-      "styl": "Single Hop Ale",
+      "alkohol": "5.2",
+      "styl": "APA (cascade)",
       "dalsi": "",
-      "raw": "ZICHOVEC – Mosaic 12°/5,1% Single Hop Ale"
+      "raw": "MATUŠKA – California 12°/5,2% APA (cascade)"
     },
     {
       "pozice": 3,
-      "pivovar": "NOZIB",
-      "nazev": "Hazy Rhapsody",
-      "stupen": "14",
-      "alkohol": "5.7",
-      "styl": "New Zealand Hazy IPA DDH (rhapzody)",
+      "pivovar": "CLOCK",
+      "nazev": "Tekutý Kapřík",
+      "stupen": "12",
+      "alkohol": "5.8",
+      "styl": "Brut IPA (simcoe, nelson sauvin)",
       "dalsi": "",
-      "raw": "NOZIB – Hazy Rhapsody 14°/5,7% New Zealand Hazy IPA DDH (rhapzody)"
+      "raw": "CLOCK – Tekutý Kapřík 12°/5,8% Brut IPA (simcoe, nelson sauvin)"
     },
     {
       "pozice": 4,
@@ -45,13 +45,13 @@
     },
     {
       "pozice": 5,
-      "pivovar": "NOZIB",
-      "nazev": "Winter Harvest",
-      "stupen": "13",
-      "alkohol": "5.5",
-      "styl": "Sour Ale s citronem, mangem a mochyní",
+      "pivovar": "FALKON",
+      "nazev": "Hruška",
+      "stupen": "14",
+      "alkohol": "6",
+      "styl": "Gose s tonka fazolemi a vanilkovou pastou",
       "dalsi": "",
-      "raw": "NOZIB – Winter Harvest 13°/5,5% Sour Ale s citronem, mangem a mochyní"
+      "raw": "FALKON – Hruška 14°/6% Gose s tonka fazolemi a vanilkovou pastou"
     }
   ]
 }

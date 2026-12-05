@@ -1,11 +1,9 @@
 {
   "zpusob_stazeni": "prohlizec",
-  "chyby_v_rade": 1,
-  "posledni_kontrola": "2026-12-04",
+  "chyby_v_rade": 0,
+  "posledni_kontrola": "2026-12-05",
   "metoda": "selektor",
   "pocet_piv": 9,
-  "posledni_zmena": "2026-11-23 15:42",
-  "posledni_chyba": "2026-12-04 23:02",
-  "upozorneno_necinnost": "2026-12-03 16:13",
-  "chyba": "Stránku se nepodařilo stáhnout: Page.content: Unable to retrieve content because the page is navigating and changing the content. (prohlizec)"
+  "posledni_zmena": "2026-12-05 14:23",
+  "posledni_chyba": "2026-12-04 23:02"
 }

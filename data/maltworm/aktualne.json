@@ -1,6 +1,6 @@
 {
   "zdroj": "https://maltworm.cz/dnes-na-cepu/",
-  "zmeneno": "2026-12-04 23:02",
+  "zmeneno": "2026-12-05 14:23",
   "metoda": "selektor",
   "piva": [
     {
@@ -125,13 +125,13 @@
     },
     {
       "pozice": 13,
-      "pivovar": "Stern",
-      "nazev": "Barleywine 2025 Whisky",
-      "stupen": "24",
-      "alkohol": "11.4",
-      "styl": "Barrel Aged Apple & Pear Barley Wine",
+      "pivovar": "Salama Brewing Company",
+      "nazev": "Shock And Horror",
+      "stupen": "18",
+      "alkohol": "8",
+      "styl": "Double NEIPA",
       "dalsi": "",
-      "raw": "Stern Barleywine 2025 Whisky | Barrel Aged Apple & Pear Barley Wine | 24° | 11,4% | Stern"
+      "raw": "Salama Shock And Horror | Double NEIPA | 18° | 8% | Salama Brewing Company"
     },
     {
       "pozice": 14,

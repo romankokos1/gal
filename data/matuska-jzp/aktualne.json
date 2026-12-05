@@ -1,6 +1,6 @@
 {
   "zdroj": "https://script.google.com/macros/s/AKfycbwjbw54JsFO2Vt_HA8qMqidmMJyxUVEwJyGm_aVaUxD1BQdGj9gWBogD4i3ZZL8ZxBo/exec",
-  "zmeneno": "2026-12-04 21:01",
+  "zmeneno": "2026-12-05 14:23",
   "metoda": "selektor",
   "piva": [
     {
@@ -16,12 +16,12 @@
     {
       "pozice": 2,
       "pivovar": "Matuška",
-      "nazev": "DŘEVO",
-      "stupen": "19",
-      "alkohol": "7.8",
-      "styl": "WOOD-AGED DOPPELBOCK",
+      "nazev": "ČERT",
+      "stupen": "11",
+      "alkohol": "4.9",
+      "styl": "STOUT",
       "dalsi": "",
-      "raw": "DŘEVO | WOOD-AGED DOPPELBOCK | 19° | 7,8 %"
+      "raw": "ČERT | STOUT | 11° | 4,9 %"
     },
     {
       "pozice": 3,
@@ -66,22 +66,22 @@
     {
       "pozice": 7,
       "pivovar": "Matuška",
-      "nazev": "ČERT",
-      "stupen": "14",
-      "alkohol": "5.8",
-      "styl": "BLACK ALE",
-      "dalsi": "",
-      "raw": "ČERT | BLACK ALE | 14° | 5,8 %"
-    },
-    {
-      "pozice": 8,
-      "pivovar": "Matuška",
       "nazev": "ANDĚL",
       "stupen": "13",
       "alkohol": "5.7",
       "styl": "BELGIAN BLONDE ALE",
       "dalsi": "",
       "raw": "ANDĚL | BELGIAN BLONDE ALE | 13° | 5,7 %"
+    },
+    {
+      "pozice": 8,
+      "pivovar": "Matuška",
+      "nazev": "DŘEVO",
+      "stupen": "19",
+      "alkohol": "7.8",
+      "styl": "WOOD-AGED DOPPELBOCK",
+      "dalsi": "",
+      "raw": "DŘEVO | WOOD-AGED DOPPELBOCK | 19° | 7,8 %"
     }
   ]
 }
