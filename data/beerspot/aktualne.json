@@ -1,17 +1,17 @@
 {
   "zdroj": "https://beerspotprague.cz/beer-list/",
-  "zmeneno": "2026-12-05 16:26",
+  "zmeneno": "2026-12-05 18:27",
   "metoda": "selektor",
   "piva": [
     {
       "pozice": 1,
-      "pivovar": "JungBerg",
-      "nazev": "300 Kurven",
+      "pivovar": "Kladno Kročehlavy",
+      "nazev": "Kladenské světlé",
       "stupen": "10",
-      "alkohol": "4.1",
-      "styl": "Pilsner - Czech",
+      "alkohol": "4.2",
+      "styl": "Lager - Světlé (Czech Pale)",
       "dalsi": "",
-      "raw": "300 Kurven 10° | Pilsner - Czech | 4.1% ABV | Pivovar JungBerg"
+      "raw": "Kladenské světlé 10° | Lager - Světlé (Czech Pale) | 4.2% ABV | Pivovar Kladno Kročehlavy"
     },
     {
       "pozice": 2,
@@ -25,13 +25,13 @@
     },
     {
       "pozice": 3,
-      "pivovar": "Pivečka",
-      "nazev": "Rauchbier",
+      "pivovar": "Sibeeria",
+      "nazev": "One Festival",
       "stupen": "",
-      "alkohol": "5.5",
-      "styl": "Rauchbier",
+      "alkohol": "5.3",
+      "styl": "Pilsner - Other",
       "dalsi": "",
-      "raw": "Rauchbier | Rauchbier | 5.5% ABV | Pivovar Pivečka"
+      "raw": "One Festival | Pilsner - Other | 5.3% ABV | Sibeeria Brewery"
     },
     {
       "pozice": 4,
@@ -55,23 +55,23 @@
     },
     {
       "pozice": 6,
-      "pivovar": "Mazák",
-      "nazev": "Wolves in the Taproom 12",
-      "stupen": "",
-      "alkohol": "5",
-      "styl": "IPA - Black",
+      "pivovar": "Garp",
+      "nazev": "GARP 300 - Session IPL",
+      "stupen": "10",
+      "alkohol": "",
+      "styl": "Lager - IPL (India Pale Lager)",
       "dalsi": "",
-      "raw": "Wolves in the Taproom 12 | IPA - Black | 5% ABV | Pivovar Mazák"
+      "raw": "10° GARP 300 - Session IPL | Lager - IPL (India Pale Lager) | Pivovar Garp"
     },
     {
       "pozice": 7,
-      "pivovar": "Clock",
-      "nazev": "No Idols! West Coast IPA",
-      "stupen": "14",
-      "alkohol": "6.1",
+      "pivovar": "Chroust",
+      "nazev": "Štědrá Westka",
+      "stupen": "",
+      "alkohol": "6",
       "styl": "IPA - American",
       "dalsi": "",
-      "raw": "No Idols! 14° West Coast IPA | IPA - American | 6.1% ABV | Pivovar Clock"
+      "raw": "Štědrá Westka | IPA - American | 6% ABV | Chroust"
     },
     {
       "pozice": 8,

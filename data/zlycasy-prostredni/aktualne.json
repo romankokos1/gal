@@ -1,17 +1,17 @@
 {
   "zdroj": "https://zlycasy.eu/section:prostredni-bar",
-  "zmeneno": "2026-12-03 16:13",
+  "zmeneno": "2026-12-05 18:27",
   "metoda": "selektor",
   "piva": [
     {
       "pozice": 1,
-      "pivovar": "Bad Flash",
-      "nazev": "Lost Chance",
-      "stupen": "14",
-      "alkohol": "6",
-      "styl": "India Pale Ale",
+      "pivovar": "Lomnice",
+      "nazev": "Sour Cherry Gose",
+      "stupen": "12",
+      "alkohol": "",
+      "styl": "Ovocný kyseláč s přídavkem sole",
       "dalsi": "",
-      "raw": "Bad Flash Lost Chance 14° | India Pale Ale | 6%"
+      "raw": "Lomnice Sour Cherry Gose 12° | Ovocný kyseláč s přídavkem sole | 0,3l"
     },
     {
       "pozice": 2,
@@ -55,26 +55,6 @@
     },
     {
       "pozice": 6,
-      "pivovar": "Bad Flash",
-      "nazev": "Summer Sadness",
-      "stupen": "10",
-      "alkohol": "",
-      "styl": "Pale Ale",
-      "dalsi": "",
-      "raw": "Bad Flash Summer Sadness 10° | Pale Ale"
-    },
-    {
-      "pozice": 7,
-      "pivovar": "Bad Flash",
-      "nazev": "Torpid Mind Imperial Stout",
-      "stupen": "24",
-      "alkohol": "",
-      "styl": "",
-      "dalsi": "",
-      "raw": "Bad Flash Torpid Mind 24° Imperial Stout | 0,3l"
-    },
-    {
-      "pozice": 8,
       "pivovar": "Budvar",
       "nazev": "Tmavý ležák",
       "stupen": "12",
@@ -84,7 +64,7 @@
       "raw": "Budvar Tmavý ležák 12°"
     },
     {
-      "pozice": 9,
+      "pozice": 7,
       "pivovar": "Budvar",
       "nazev": "33 ležák",
       "stupen": "11",
@@ -94,7 +74,7 @@
       "raw": "Budvar 33 ležák 11° | Světlý ležák"
     },
     {
-      "pozice": 10,
+      "pozice": 8,
       "pivovar": "Bad Flash",
       "nazev": "Staročeská Stupická",
       "stupen": "12",
@@ -104,17 +84,17 @@
       "raw": "Bad Flash Staročeská Stupická 12° | světlý ležák"
     },
     {
-      "pozice": 11,
+      "pozice": 9,
       "pivovar": "Griess",
-      "nazev": "Keller Bier",
-      "stupen": "12",
+      "nazev": "Kellerbock",
+      "stupen": "17",
       "alkohol": "",
-      "styl": "Světlý nefiltrovaný ležák",
+      "styl": "",
       "dalsi": "",
-      "raw": "Griess Keller Bier 12° | Světlý nefiltrovaný ležák"
+      "raw": "Griess Kellerbock 17°"
     },
     {
-      "pozice": 12,
+      "pozice": 10,
       "pivovar": "Raven",
       "nazev": "Mandarin Sour",
       "stupen": "9",

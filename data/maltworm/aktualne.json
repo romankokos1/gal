@@ -1,6 +1,6 @@
 {
   "zdroj": "https://maltworm.cz/dnes-na-cepu/",
-  "zmeneno": "2026-12-05 14:23",
+  "zmeneno": "2026-12-05 18:27",
   "metoda": "selektor",
   "piva": [
     {
@@ -15,13 +15,13 @@
     },
     {
       "pozice": 2,
-      "pivovar": "Obora",
-      "nazev": "Fresh Hop Srpěna",
-      "stupen": "11",
-      "alkohol": "4.5",
-      "styl": "Fresh Hop Pale Lager",
+      "pivovar": "Topolský",
+      "nazev": "Topolské výčepní",
+      "stupen": "10",
+      "alkohol": "4.2",
+      "styl": "Pale Lager",
       "dalsi": "",
-      "raw": "Obora Fresh Hop Srpěna | Fresh Hop Pale Lager | 11° | 4,5% | Obora"
+      "raw": "Topolské výčepní | Pale Lager | 10° | 4,2% | Topolský"
     },
     {
       "pozice": 3,
@@ -35,13 +35,13 @@
     },
     {
       "pozice": 4,
-      "pivovar": "Sibeeria",
-      "nazev": "Liquid Luck",
-      "stupen": "11",
-      "alkohol": "4.3",
-      "styl": "American Pale Ale",
+      "pivovar": "Clock",
+      "nazev": "Tekutý kapřík (2026)",
+      "stupen": "12",
+      "alkohol": "5.8",
+      "styl": "Extra Brut IPA",
       "dalsi": "",
-      "raw": "Sibeeria Liquid Luck | American Pale Ale | 11° | 4,3% | Sibeeria"
+      "raw": "Clock Tekutý kapřík (2026) | Extra Brut IPA | 12° | 5,8% | Clock"
     },
     {
       "pozice": 5,

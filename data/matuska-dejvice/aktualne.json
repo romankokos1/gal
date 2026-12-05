@@ -1,6 +1,6 @@
 {
   "zdroj": "https://script.google.com/macros/s/AKfycbxr-NJuTt9ujr3HV01EbTPsczwLapK1ej_BzNaODyn9Jotj3iE_LzBcKvrsjbzV0kI/exec",
-  "zmeneno": "2026-12-05 16:26",
+  "zmeneno": "2026-12-05 18:27",
   "metoda": "selektor",
   "piva": [
     {
@@ -92,16 +92,6 @@
       "styl": "LAGER",
       "dalsi": "",
       "raw": "MIKULÁŠ | LAGER | 14° | 5,8 %"
-    },
-    {
-      "pozice": 10,
-      "pivovar": "Matuška",
-      "nazev": "AUTOMAT OG IV.",
-      "stupen": "14",
-      "alkohol": "",
-      "styl": "COLD IPA",
-      "dalsi": "",
-      "raw": "AUTOMAT OG IV. | COLD IPA | 14° | 0.059"
     }
   ]
 }

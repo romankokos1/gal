@@ -1,6 +1,6 @@
 {
   "zdroj": "https://www.beertime.pub/",
-  "zmeneno": "2026-12-04 21:01",
+  "zmeneno": "2026-12-05 18:27",
   "metoda": "selektor",
   "piva": [
     {
@@ -56,12 +56,12 @@
     {
       "pozice": 6,
       "pivovar": "MATUŠKA",
-      "nazev": "Mikuláš",
-      "stupen": "14",
-      "alkohol": "5.8",
-      "styl": "Polotmavý ležák",
+      "nazev": "Čert",
+      "stupen": "11",
+      "alkohol": "4.9",
+      "styl": "Light Dry Stout",
       "dalsi": "",
-      "raw": "MATUŠKA | Mikuláš | Polotmavý ležák 14°, Alc. 5,8%"
+      "raw": "MATUŠKA | Čert | Light Dry Stout 11°, Alc. 4,9%"
     },
     {
       "pozice": 7,

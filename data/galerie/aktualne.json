@@ -1,6 +1,6 @@
 {
   "zdroj": "https://www.galeriepiva.cz/",
-  "zmeneno": "2026-12-05 14:23",
+  "zmeneno": "2026-12-05 18:27",
   "metoda": "nadpis",
   "piva": [
     {
@@ -25,23 +25,23 @@
     },
     {
       "pozice": 3,
-      "pivovar": "CLOCK",
-      "nazev": "Tekutý Kapřík",
-      "stupen": "12",
-      "alkohol": "5.8",
-      "styl": "Brut IPA (simcoe, nelson sauvin)",
+      "pivovar": "SIBEERIA",
+      "nazev": "The Disappearer",
+      "stupen": "17",
+      "alkohol": "7.3",
+      "styl": "NEIPA (nelson sauvin, krush cyo, simcoe)",
       "dalsi": "",
-      "raw": "CLOCK – Tekutý Kapřík 12°/5,8% Brut IPA (simcoe, nelson sauvin)"
+      "raw": "SIBEERIA – The Disappearer 17°/7,3% NEIPA (nelson sauvin, krush cyo, simcoe)"
     },
     {
       "pozice": 4,
-      "pivovar": "NOZIB",
-      "nazev": "Your Dad’s",
-      "stupen": "14",
-      "alkohol": "6.4",
-      "styl": "IPA (amarillo, chinook)",
+      "pivovar": "MAZÁK",
+      "nazev": "Vanoční stout",
+      "stupen": "16",
+      "alkohol": "6.7",
+      "styl": "Stout s kakaem a vanilkou (sorachi ace, agnus)",
       "dalsi": "",
-      "raw": "NOZIB – Your Dad’s 14°/6,4% IPA (amarillo, chinook)"
+      "raw": "MAZÁK – Vanoční stout 16°/6,7% Stout s kakaem a vanilkou (sorachi ace, agnus)"
     },
     {
       "pozice": 5,

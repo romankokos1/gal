@@ -1,6 +1,6 @@
 {
   "zdroj": "https://beerknir.cz/",
-  "zmeneno": "2026-12-05 16:26",
+  "zmeneno": "2026-12-05 18:27",
   "metoda": "selektor",
   "piva": [
     {
@@ -35,13 +35,13 @@
     },
     {
       "pozice": 4,
-      "pivovar": "Chroust",
-      "nazev": "Glogg",
-      "stupen": "14",
-      "alkohol": "5.5",
-      "styl": "Sour s brusinkou, višní a skořicí",
+      "pivovar": "Zichovec",
+      "nazev": "Germknödel",
+      "stupen": "17",
+      "alkohol": "7",
+      "styl": "Bock se švestkami, mákem a vanilkou",
       "dalsi": "",
-      "raw": "Glogg 14° | Sour s brusinkou, višní a skořicí | 14° | 5.5% | Pivovar Chroust"
+      "raw": "Germknödel 17° | Bock se švestkami, mákem a vanilkou | 17° | 7% | Pivovar Zichovec"
     },
     {
       "pozice": 5,

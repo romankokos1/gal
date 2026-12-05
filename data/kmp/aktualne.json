@@ -1,6 +1,6 @@
 {
   "zdroj": "https://www.klubmalychpivovaru.cz/",
-  "zmeneno": "2026-12-04 23:02",
+  "zmeneno": "2026-12-05 18:27",
   "metoda": "selektor",
   "piva": [
     {
@@ -85,6 +85,16 @@
     },
     {
       "pozice": 9,
+      "pivovar": "",
+      "nazev": "Potmehúd",
+      "stupen": "16",
+      "alkohol": "7.6",
+      "styl": "Weizenbock",
+      "dalsi": "",
+      "raw": "Potmehúd, Weizenbock, 16° sv. nef., 7, 6% vol. Alc., 13 IBU"
+    },
+    {
+      "pozice": 10,
       "pivovar": "Volt",
       "nazev": "Jiskra",
       "stupen": "11",
