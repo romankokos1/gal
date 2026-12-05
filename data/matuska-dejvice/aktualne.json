@@ -1,6 +1,6 @@
 {
   "zdroj": "https://script.google.com/macros/s/AKfycbxr-NJuTt9ujr3HV01EbTPsczwLapK1ej_BzNaODyn9Jotj3iE_LzBcKvrsjbzV0kI/exec",
-  "zmeneno": "2026-12-04 21:01",
+  "zmeneno": "2026-12-05 16:26",
   "metoda": "selektor",
   "piva": [
     {
@@ -36,12 +36,12 @@
     {
       "pozice": 4,
       "pivovar": "Matuška",
-      "nazev": "BYLINNÝ BLAŽENEC",
-      "stupen": "12",
-      "alkohol": "4.8",
-      "styl": "BOTANICAL GOSE",
+      "nazev": "ČERT",
+      "stupen": "11",
+      "alkohol": "4.9",
+      "styl": "STOUT",
       "dalsi": "",
-      "raw": "BYLINNÝ BLAŽENEC | BOTANICAL GOSE | 12° | 4,8 %"
+      "raw": "ČERT | STOUT | 11° | 4,9 %"
     },
     {
       "pozice": 5,
@@ -55,6 +55,26 @@
     },
     {
       "pozice": 6,
+      "pivovar": "Matuška",
+      "nazev": "BYLINNÝ BLAŽENEC",
+      "stupen": "12",
+      "alkohol": "4.8",
+      "styl": "BOTANICAL GOSE",
+      "dalsi": "",
+      "raw": "BYLINNÝ BLAŽENEC | BOTANICAL GOSE | 12° | 4,8 %"
+    },
+    {
+      "pozice": 7,
+      "pivovar": "Matuška",
+      "nazev": "ZLATÁ RAKETA",
+      "stupen": "17",
+      "alkohol": "7",
+      "styl": "INDIA PALE ALE",
+      "dalsi": "",
+      "raw": "ZLATÁ RAKETA | INDIA PALE ALE | 17° | 7 %"
+    },
+    {
+      "pozice": 8,
       "pivovar": "CLOCK",
       "nazev": "KRYSTUS",
       "stupen": "7",
@@ -64,34 +84,14 @@
       "raw": "CLOCK- KRYSTUS | ALC. FREE IPA | 7° | 0,5 %"
     },
     {
-      "pozice": 7,
-      "pivovar": "Matuška",
-      "nazev": "APOLLO GALAXY",
-      "stupen": "13",
-      "alkohol": "5.5",
-      "styl": "PALE ALE",
-      "dalsi": "",
-      "raw": "APOLLO GALAXY | PALE ALE | 13° | 5,5 %"
-    },
-    {
-      "pozice": 8,
-      "pivovar": "Matuška",
-      "nazev": "ČERT",
-      "stupen": "11",
-      "alkohol": "4.9",
-      "styl": "STOUT",
-      "dalsi": "",
-      "raw": "ČERT | STOUT | 11° | 4,9 %"
-    },
-    {
       "pozice": 9,
       "pivovar": "Matuška",
-      "nazev": "ZLATÁ RAKETA",
-      "stupen": "17",
-      "alkohol": "7",
-      "styl": "INDIA PALE ALE",
+      "nazev": "MIKULÁŠ",
+      "stupen": "14",
+      "alkohol": "5.8",
+      "styl": "LAGER",
       "dalsi": "",
-      "raw": "ZLATÁ RAKETA | INDIA PALE ALE | 17° | 7 %"
+      "raw": "MIKULÁŠ | LAGER | 14° | 5,8 %"
     },
     {
       "pozice": 10,

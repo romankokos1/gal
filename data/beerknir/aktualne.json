@@ -1,6 +1,6 @@
 {
   "zdroj": "https://beerknir.cz/",
-  "zmeneno": "2026-12-03 06:04",
+  "zmeneno": "2026-12-05 16:26",
   "metoda": "selektor",
   "piva": [
     {
@@ -45,13 +45,13 @@
     },
     {
       "pozice": 5,
-      "pivovar": "Černý Potoka",
-      "nazev": "Cloud Scanner",
+      "pivovar": "TamTam",
+      "nazev": "Ever Dream",
       "stupen": "15",
-      "alkohol": "6.5",
-      "styl": "NEIPA s chmely Motueka / Nelson",
+      "alkohol": "6.9",
+      "styl": "DDH Hazy IPA",
       "dalsi": "",
-      "raw": "Cloud Scanner 15° | NEIPA s chmely Motueka / Nelson | 15° | 6.5% | Pivovar Černý Potoka"
+      "raw": "Ever Dream 15° | DDH Hazy IPA | 15° | 6.9% | Pivovar TamTam"
     },
     {
       "pozice": 6,

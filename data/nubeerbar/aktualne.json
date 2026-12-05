@@ -1,6 +1,6 @@
 {
   "zdroj": "https://nubeerbar.cz/online-menu",
-  "zmeneno": "2026-12-04 12:52",
+  "zmeneno": "2026-12-05 16:26",
   "metoda": "selektor",
   "piva": [
     {
@@ -45,13 +45,13 @@
     },
     {
       "pozice": 5,
-      "pivovar": "HENDRYCH",
-      "nazev": "H APA",
+      "pivovar": "BLUD",
+      "nazev": "WET HOP AJPÍEJ",
       "stupen": "12",
-      "alkohol": "5.5",
+      "alkohol": "5.2",
       "styl": "APA",
       "dalsi": "",
-      "raw": "HENDRYCH H12° APA | APA | 5.5%"
+      "raw": "BLUD WET HOP AJPÍEJ 12° | APA | 5.2%"
     },
     {
       "pozice": 6,
@@ -65,13 +65,13 @@
     },
     {
       "pozice": 7,
-      "pivovar": "CHROUST",
-      "nazev": "ŠTĚDRÁ IPA",
-      "stupen": "11",
-      "alkohol": "4.3",
-      "styl": "SESSION IPA",
+      "pivovar": "CVIKOV",
+      "nazev": "POLOTMAVÁ",
+      "stupen": "13",
+      "alkohol": "5.7",
+      "styl": "SEMI-DARK LAGER",
       "dalsi": "",
-      "raw": "CHROUST ŠTĚDRÁ IPA 11° | SESSION IPA | 4.3%"
+      "raw": "CVIKOV POLOTMAVÁ 13° | SEMI-DARK LAGER | 5.7%"
     },
     {
       "pozice": 8,
@@ -105,13 +105,13 @@
     },
     {
       "pozice": 11,
-      "pivovar": "MAZAK",
-      "nazev": "STYRIAN DRAGON",
-      "stupen": "13",
-      "alkohol": "5.4",
-      "styl": "SINGLE HOP ALE",
+      "pivovar": "RAVEN",
+      "nazev": "GRINCH SHAKE",
+      "stupen": "16",
+      "alkohol": "6",
+      "styl": "GREEN MILKSHAKE CHRISTMAS IPA",
       "dalsi": "",
-      "raw": "MAZAK STYRIAN DRAGON 13° | SINGLE HOP ALE | 5.4%"
+      "raw": "RAVEN GRINCH SHAKE 16° | GREEN MILKSHAKE CHRISTMAS IPA | 6%"
     }
   ]
 }
