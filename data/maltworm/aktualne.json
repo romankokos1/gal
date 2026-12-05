@@ -1,6 +1,6 @@
 {
   "zdroj": "https://maltworm.cz/dnes-na-cepu/",
-  "zmeneno": "2026-12-05 18:27",
+  "zmeneno": "2026-12-05 20:28",
   "metoda": "selektor",
   "piva": [
     {
@@ -25,13 +25,13 @@
     },
     {
       "pozice": 3,
-      "pivovar": "Heller",
-      "nazev": "Aecht Schlenkerla Märzen",
-      "stupen": "13.5",
-      "alkohol": "5.1",
-      "styl": "Rauchmärzen",
+      "pivovar": "The Barn Beer Co.",
+      "nazev": "Švarcík",
+      "stupen": "12",
+      "alkohol": "4.5",
+      "styl": "Schwarzbier",
       "dalsi": "",
-      "raw": "Aecht Schlenkerla Märzen | Rauchmärzen | 13.5° | 5,1% | Heller"
+      "raw": "Barn Švarcík | Schwarzbier | 12° | 4,5% | The Barn Beer Co."
     },
     {
       "pozice": 4,
@@ -45,13 +45,13 @@
     },
     {
       "pozice": 5,
-      "pivovar": "Mazák",
-      "nazev": "Dáreček (2026)",
-      "stupen": "12",
-      "alkohol": "5.2",
+      "pivovar": "Chroust",
+      "nazev": "Štědrá IPA (2026)",
+      "stupen": "11",
+      "alkohol": "4.3",
       "styl": "New England Pale Ale",
       "dalsi": "",
-      "raw": "Mazák Dáreček (2026) | New England Pale Ale | 12° | 5,2% | Mazák"
+      "raw": "Chroust Štědrá IPA (2026) | New England Pale Ale | 11° | 4,3% | Chroust"
     },
     {
       "pozice": 6,
@@ -85,13 +85,13 @@
     },
     {
       "pozice": 9,
-      "pivovar": "Haksna",
-      "nazev": "Dirty Little Secret",
-      "stupen": "14",
-      "alkohol": "5.7",
-      "styl": "Flavoured Sour Ale",
+      "pivovar": "Rodinný pivovar Zichovec",
+      "nazev": "Anything Gose: Dark Fruits",
+      "stupen": "16",
+      "alkohol": "7",
+      "styl": "Flavoured Gose",
       "dalsi": "",
-      "raw": "Haksna Dirty Little Secret | Flavoured Sour Ale | 14° | 5,7% | Haksna"
+      "raw": "Zichovec Anything Gose: Dark Fruits | Flavoured Gose | 16° | 7% | Rodinný pivovar Zichovec"
     },
     {
       "pozice": 10,

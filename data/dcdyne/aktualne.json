@@ -1,6 +1,6 @@
 {
   "zdroj": "https://dcdyne.com/",
-  "zmeneno": "2026-12-03 22:20",
+  "zmeneno": "2026-12-05 20:28",
   "metoda": "selektor",
   "piva": [
     {
@@ -25,13 +25,13 @@
     },
     {
       "pozice": 3,
-      "pivovar": "Únětice",
-      "nazev": "Xpa",
-      "stupen": "12",
+      "pivovar": "Čestmír",
+      "nazev": "New Zealand Neipa",
+      "stupen": "14",
       "alkohol": "",
-      "styl": "IPA",
+      "styl": "",
       "dalsi": "",
-      "raw": "Xpa 12° IPA (Únětice)"
+      "raw": "New Zealand Neipa 14° (Čestmír)"
     },
     {
       "pozice": 4,
