@@ -1,6 +1,6 @@
 {
   "zdroj": "https://maltworm.cz/dnes-na-cepu/",
-  "zmeneno": "2026-12-05 20:28",
+  "zmeneno": "2026-12-05 22:31",
   "metoda": "selektor",
   "piva": [
     {
@@ -55,13 +55,13 @@
     },
     {
       "pozice": 6,
-      "pivovar": "Brewnicorn",
-      "nazev": "Neonslider",
-      "stupen": "14",
-      "alkohol": "5.9",
+      "pivovar": "Mazák",
+      "nazev": "Vánoční IPA",
+      "stupen": "15",
+      "alkohol": "6.5",
       "styl": "American IPA",
       "dalsi": "",
-      "raw": "Brewnicorn Neonslider | American IPA | 14° | 5,9% | Brewnicorn"
+      "raw": "Mazák Vánoční IPA | American IPA | 15° | 6,5% | Mazák"
     },
     {
       "pozice": 7,

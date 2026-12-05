@@ -1,6 +1,6 @@
 {
   "zdroj": "https://www.beertime.pub/",
-  "zmeneno": "2026-12-05 18:27",
+  "zmeneno": "2026-12-05 22:31",
   "metoda": "selektor",
   "piva": [
     {
@@ -76,22 +76,22 @@
     {
       "pozice": 8,
       "pivovar": "MAZÁK",
-      "nazev": "Sabro",
-      "stupen": "14",
-      "alkohol": "6",
-      "styl": "Modern I.P.A.",
+      "nazev": "Vánoční Punch",
+      "stupen": "12",
+      "alkohol": "6.2",
+      "styl": "Vánoční Gose",
       "dalsi": "",
-      "raw": "MAZÁK | Sabro | Modern I.P.A. 14°, Alc. 6%"
+      "raw": "MAZÁK | Vánoční Punch | Vánoční Gose 12°, Alc. 6,2%"
     },
     {
       "pozice": 9,
-      "pivovar": "ČESTMÍR",
-      "nazev": "Ratamahatta",
-      "stupen": "16",
-      "alkohol": "7",
-      "styl": "American I.P.A.",
+      "pivovar": "THRILLS",
+      "nazev": "Freezin",
+      "stupen": "12",
+      "alkohol": "5.2",
+      "styl": "Cold I.P.A.",
       "dalsi": "",
-      "raw": "ČESTMÍR | Ratamahatta | American I.P.A. 16°, Alc. 7%, IBU 49"
+      "raw": "THRILLS | Freezin | Cold I.P.A. 12°, Alc. 5,2%"
     },
     {
       "pozice": 10,

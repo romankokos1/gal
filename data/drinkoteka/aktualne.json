@@ -1,6 +1,6 @@
 {
   "zdroj": "https://drinkoteka.cz/",
-  "zmeneno": "2026-12-05 20:28",
+  "zmeneno": "2026-12-05 22:31",
   "metoda": "selektor",
   "piva": [
     {
@@ -96,12 +96,12 @@
     {
       "pozice": 10,
       "pivovar": "Wild Creatures",
-      "nazev": "Femme Fanale 2024",
+      "nazev": "Velvet Evolution 2024",
       "stupen": "",
-      "alkohol": "6.4",
+      "alkohol": "6.5",
       "styl": "Wild Ale",
       "dalsi": "",
-      "raw": "Femme Fanale 2024 | Wild Ale · 6.4% | Wild Creatures"
+      "raw": "Velvet Evolution 2024 | Wild Ale · 6.5% | Wild Creatures"
     }
   ]
 }
