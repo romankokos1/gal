@@ -1,6 +1,6 @@
 {
   "zdroj": "https://beerknir.cz/",
-  "zmeneno": "2026-12-05 18:27",
+  "zmeneno": "2026-12-06 16:35",
   "metoda": "selektor",
   "piva": [
     {
@@ -55,13 +55,13 @@
     },
     {
       "pozice": 6,
-      "pivovar": "Zichovec",
-      "nazev": "Too Cold to Handle",
+      "pivovar": "Raven",
+      "nazev": "Chill Factor",
       "stupen": "14",
-      "alkohol": "6.5",
+      "alkohol": "6.4",
       "styl": "Cold IPA",
       "dalsi": "",
-      "raw": "Too Cold to Handle 14° | Cold IPA | 14° | 6.5% | Pivovar Zichovec"
+      "raw": "Chill Factor 14° | Cold IPA | 14° | 6.4% | Pivovar Raven"
     }
   ]
 }
