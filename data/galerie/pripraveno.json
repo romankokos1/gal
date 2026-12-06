@@ -1,5 +1,13 @@
 [
   {
+    "pivovar": "CLOCK",
+    "nazev": "Hex",
+    "stupen": "11",
+    "alkohol": "4.7",
+    "styl": "Modern Pale Ale (galaxy, nelson, dolcita)",
+    "raw": "CLOCK – Hex 11°/4,7%/35IBU Modern Pale Ale (galaxy, nelson, dolcita)"
+  },
+  {
     "pivovar": "SKJUBRU",
     "nazev": "Orange Yourself",
     "stupen": "11",
