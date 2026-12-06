@@ -1,11 +1,35 @@
 [
   {
+    "pivovar": "PACOV",
+    "nazev": "Divočina",
+    "stupen": "12",
+    "alkohol": "4.8",
+    "styl": "světlý ležák",
+    "raw": "PACOV – Divočina 12°/4,8%/41IBU světlý ležák"
+  },
+  {
     "pivovar": "CLOCK",
     "nazev": "Hex",
     "stupen": "11",
     "alkohol": "4.7",
     "styl": "Modern Pale Ale (galaxy, nelson, dolcita)",
-    "raw": "CLOCK – Hex 11°/4,7%/35IBU Modern Pale Ale (galaxy, nelson, dolcita)"
+    "raw": "CLOCK – Hex 11°/4,7%/35IBU Modern Pale Ale (galaxy, nelson, dolcita) //NEXT// SKJUBRU – Traffic Jam 12°/5,2% session NEIPA (rhapzody, krush, citra)"
+  },
+  {
+    "pivovar": "CLOCK",
+    "nazev": "Zlatý Prasátko",
+    "stupen": "15",
+    "alkohol": "",
+    "styl": "6,2ˇ%/ NEIPA (mosaic, citra)",
+    "raw": "CLOCK – Zlatý Prasátko 15°/6,2ˇ%/35IBU NEIPA (mosaic, citra)"
+  },
+  {
+    "pivovar": "MAZÁK",
+    "nazev": "Uzený Bock Bez Kosti",
+    "stupen": "16",
+    "alkohol": "6.5",
+    "styl": "Red Rauchbier aka nakouřenec (spalter select, magnum)",
+    "raw": "MAZÁK – Uzený Bock Bez Kosti 16°/6,5%/28IBU Red Rauchbier aka nakouřenec (spalter select, magnum)"
   },
   {
     "pivovar": "SKJUBRU",
