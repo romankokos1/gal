@@ -1,17 +1,17 @@
 {
   "zdroj": "https://www.galeriepiva.cz/",
-  "zmeneno": "2026-12-06 14:33",
+  "zmeneno": "2026-12-06 18:06",
   "metoda": "nadpis",
   "piva": [
     {
       "pozice": 1,
-      "pivovar": "SKJUBRU",
-      "nazev": "Fresh Hop Lager",
+      "pivovar": "FALKON",
+      "nazev": "Krasohled",
       "stupen": "12",
-      "alkohol": "5.1",
-      "styl": "světlý ležák",
-      "dalsi": "FALKON – Krasohled 12°/4,9%/35IBU světlý ležák (bio premiant, saaz comfort)",
-      "raw": "SKJUBRU – Fresh Hop Lager 12°/5,1% světlý ležák //NEXT// FALKON – Krasohled 12°/4,9%/35IBU světlý ležák (bio premiant, saaz comfort)"
+      "alkohol": "4.9",
+      "styl": "světlý ležák (bio premiant, saaz comfort)",
+      "dalsi": "",
+      "raw": "FALKON – Krasohled 12°/4,9%/35IBU světlý ležák (bio premiant, saaz comfort)"
     },
     {
       "pozice": 2,
