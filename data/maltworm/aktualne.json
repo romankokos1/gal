@@ -1,6 +1,6 @@
 {
   "zdroj": "https://maltworm.cz/dnes-na-cepu/",
-  "zmeneno": "2026-12-06 16:35",
+  "zmeneno": "2026-12-06 18:37",
   "metoda": "selektor",
   "piva": [
     {
@@ -25,13 +25,13 @@
     },
     {
       "pozice": 3,
-      "pivovar": "Chroust",
-      "nazev": "Štědrá IPA (2026)",
-      "stupen": "11",
-      "alkohol": "4.3",
-      "styl": "New England Pale Ale",
+      "pivovar": "Pivečka",
+      "nazev": "Vánoční Cold IPA",
+      "stupen": "13",
+      "alkohol": "5.5",
+      "styl": "Cold IPA",
       "dalsi": "",
-      "raw": "Chroust Štědrá IPA (2026) | New England Pale Ale | 11° | 4,3% | Chroust"
+      "raw": "Pivečka Vánoční Cold IPA | Cold IPA | 13° | 5,5% | Pivečka"
     },
     {
       "pozice": 4,
@@ -55,16 +55,6 @@
     },
     {
       "pozice": 6,
-      "pivovar": "Clock",
-      "nazev": "Blackcurrant Sour",
-      "stupen": "12",
-      "alkohol": "5.1",
-      "styl": "Blackcurrant Sour Ale",
-      "dalsi": "",
-      "raw": "Clock Blackcurrant Sour | Blackcurrant Sour Ale | 12° | 5,1% | Clock"
-    },
-    {
-      "pozice": 7,
       "pivovar": "Rodinný pivovar Zichovec",
       "nazev": "Anything Gose: Dark Fruits",
       "stupen": "16",
@@ -74,7 +64,7 @@
       "raw": "Zichovec Anything Gose: Dark Fruits | Flavoured Gose | 16° | 7% | Rodinný pivovar Zichovec"
     },
     {
-      "pozice": 8,
+      "pozice": 7,
       "pivovar": "Cobolis/volt",
       "nazev": "Vodič",
       "stupen": "",
@@ -84,7 +74,7 @@
       "raw": "Cobolis & Volt Vodič | Alcohol Free American Pale Ale | ° | 0,5% | Cobolis/volt"
     },
     {
-      "pozice": 9,
+      "pozice": 8,
       "pivovar": "Sibeeria",
       "nazev": "Triple Milkshake IPA",
       "stupen": "20",
@@ -94,7 +84,7 @@
       "raw": "Sibeeria Triple Milkshake IPA | Milkshake IPA | 20° | 8% | Sibeeria"
     },
     {
-      "pozice": 10,
+      "pozice": 9,
       "pivovar": "Salama Brewing Company",
       "nazev": "Shock And Horror",
       "stupen": "18",
@@ -104,7 +94,7 @@
       "raw": "Salama Shock And Horror | Double NEIPA | 18° | 8% | Salama Brewing Company"
     },
     {
-      "pozice": 11,
+      "pozice": 10,
       "pivovar": "Van Honsebrouck",
       "nazev": "Kasteel Rouge",
       "stupen": "18",
@@ -114,7 +104,7 @@
       "raw": "Van Honsebrouck Kasteel Rouge | Belgian Strong Dark Ale/Kriek | 18° | 8% | Van Honsebrouck"
     },
     {
-      "pozice": 12,
+      "pozice": 11,
       "pivovar": "Johannes Cyder",
       "nazev": "Demi Sec",
       "stupen": "",
