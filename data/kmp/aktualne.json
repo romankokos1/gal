@@ -1,6 +1,6 @@
 {
   "zdroj": "https://www.klubmalychpivovaru.cz/",
-  "zmeneno": "2026-12-05 18:27",
+  "zmeneno": "2026-12-06 14:33",
   "metoda": "selektor",
   "piva": [
     {
@@ -11,7 +11,7 @@
       "alkohol": "4.8",
       "styl": "světlý ležák",
       "dalsi": "",
-      "raw": "KMP Ležák #73, světlý ležák, 12° sv. nef., 4, 8% vol. Alc, 35 IBU"
+      "raw": "KMP Ležák #73, světlý ležák, 12° sv. nef., 4,8% vol. Alc, 35 IBU"
     },
     {
       "pozice": 2,
@@ -21,7 +21,7 @@
       "alkohol": "4.6",
       "styl": "světlý ležák",
       "dalsi": "",
-      "raw": "Zichovec - Krahulík, světlý ležák, 11° sv. nef., 4, 6% vol. Alc, 40 IBU"
+      "raw": "Zichovec - Krahulík, světlý ležák, 11° sv. nef., 4,6% vol. Alc, 40 IBU"
     },
     {
       "pozice": 3,
@@ -31,7 +31,7 @@
       "alkohol": "4.5",
       "styl": "kyseláč s ananasem, kokosem a limetkou",
       "dalsi": "",
-      "raw": "The Barn - Gosebumps Piña Colada, kyseláč s ananasem, kokosem a limetkou, 12° sv. nef., 4, 5% vol. Alc, 10 IBU"
+      "raw": "The Barn - Gosebumps Piña Colada, kyseláč s ananasem, kokosem a limetkou, 12° sv. nef., 4,5% vol. Alc, 10 IBU"
     },
     {
       "pozice": 4,
@@ -61,7 +61,7 @@
       "alkohol": "5.2",
       "styl": "Cryo Fresh New England Pale Ale, 13°",
       "dalsi": "",
-      "raw": "The Barn Beer - Love's Christmas Krush, Cryo Fresh New England Pale Ale, 12° sv. nef., 13° sv. nef., 5, 2% vol. Alc, 30 IBU"
+      "raw": "The Barn Beer - Love's Christmas Krush, Cryo Fresh New England Pale Ale, 12° sv. nef., 13° sv. nef., 5,2% vol. Alc, 30 IBU"
     },
     {
       "pozice": 7,
@@ -71,7 +71,7 @@
       "alkohol": "8.2",
       "styl": "Double IPA",
       "dalsi": "",
-      "raw": "Uiltje Brewing Co. - Dr. Raptor, Double IPA, 22° sv., 8, 2% vol. Alc"
+      "raw": "Uiltje Brewing Co. - Dr. Raptor, Double IPA, 22° sv., 8,2% vol. Alc"
     },
     {
       "pozice": 8,
@@ -81,7 +81,7 @@
       "alkohol": "4.3",
       "styl": "American Pale Ale",
       "dalsi": "",
-      "raw": "Sibeeria - Liquid Luck, American Pale Ale, 11° sv. nef., 4, 3% vol. Alc"
+      "raw": "Sibeeria - Liquid Luck, American Pale Ale, 11° sv. nef., 4,3% vol. Alc"
     },
     {
       "pozice": 9,
@@ -91,7 +91,7 @@
       "alkohol": "7.6",
       "styl": "Weizenbock",
       "dalsi": "",
-      "raw": "Potmehúd, Weizenbock, 16° sv. nef., 7, 6% vol. Alc., 13 IBU"
+      "raw": "Potmehúd, Weizenbock, 16° sv. nef., 7,6% vol. Alc., 13 IBU"
     },
     {
       "pozice": 10,
@@ -101,7 +101,7 @@
       "alkohol": "4.3",
       "styl": "světlý ležák",
       "dalsi": "",
-      "raw": "Volt - Jiskra, světlý ležák, 11° sv. nef., 4, 3% vol. Alc, 28 IBU"
+      "raw": "Volt - Jiskra, světlý ležák, 11° sv. nef., 4,3% vol. Alc, 28 IBU"
     }
   ]
 }

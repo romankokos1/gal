@@ -1,17 +1,17 @@
 {
   "zdroj": "https://www.galeriepiva.cz/",
-  "zmeneno": "2026-12-05 18:27",
+  "zmeneno": "2026-12-06 14:33",
   "metoda": "nadpis",
   "piva": [
     {
       "pozice": 1,
-      "pivovar": "ZÁHORA",
-      "nazev": "Saaz",
-      "stupen": "11",
-      "alkohol": "4.4",
+      "pivovar": "SKJUBRU",
+      "nazev": "Fresh Hop Lager",
+      "stupen": "12",
+      "alkohol": "5.1",
       "styl": "světlý ležák",
-      "dalsi": "",
-      "raw": "ZÁHORA – Saaz 11°/4,4% světlý ležák"
+      "dalsi": "FALKON – Krasohled 12°/4,9%/35IBU světlý ležák (bio premiant, saaz comfort)",
+      "raw": "SKJUBRU – Fresh Hop Lager 12°/5,1% světlý ležák //NEXT// FALKON – Krasohled 12°/4,9%/35IBU světlý ležák (bio premiant, saaz comfort)"
     },
     {
       "pozice": 2,
@@ -50,8 +50,8 @@
       "stupen": "14",
       "alkohol": "6",
       "styl": "Gose s tonka fazolemi a vanilkovou pastou",
-      "dalsi": "",
-      "raw": "FALKON – Hruška 14°/6% Gose s tonka fazolemi a vanilkovou pastou"
+      "dalsi": "SKJUBRU – Orange Yourself 11°/4,5% kyseláč s pomerančem a kávou",
+      "raw": "FALKON – Hruška 14°/6% Gose s tonka fazolemi a vanilkovou pastou //NEXT// SKJUBRU – Orange Yourself 11°/4,5% kyseláč s pomerančem a kávou"
     }
   ]
 }

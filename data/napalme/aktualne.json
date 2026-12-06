@@ -1,6 +1,6 @@
 {
   "zdroj": "https://www.facebook.com/barnapalme/",
-  "zmeneno": "2026-12-05 13:22",
+  "zmeneno": "2026-12-06 13:36",
   "metoda": "rucne",
   "piva": [
     {
@@ -45,13 +45,13 @@
     },
     {
       "pozice": 5,
-      "pivovar": "MadCat",
-      "nazev": "Drunk Reindeer",
-      "stupen": "13",
+      "pivovar": "Ovipistán",
+      "nazev": "Kandidát",
+      "stupen": "12",
       "alkohol": "",
-      "styl": "Amber Ale",
+      "styl": "IPL",
       "dalsi": "",
-      "raw": "MadCat Drunk Reindeer Amber Ale 13"
+      "raw": "Ovipistán Kandidát IPL 12"
     },
     {
       "pozice": 6,
@@ -65,13 +65,13 @@
     },
     {
       "pozice": 7,
-      "pivovar": "Beránek",
-      "nazev": "Černá ovce",
-      "stupen": "14",
+      "pivovar": "MadCat",
+      "nazev": "Drunk Reindeer",
+      "stupen": "13",
       "alkohol": "",
-      "styl": "Tmavý ležák",
+      "styl": "Amber Ale",
       "dalsi": "",
-      "raw": "Beránek Černá ovce Tmavý ležák 14"
+      "raw": "MadCat Drunk Reindeer Amber Ale 13"
     },
     {
       "pozice": 8,
@@ -85,6 +85,16 @@
     },
     {
       "pozice": 9,
+      "pivovar": "Fenek",
+      "nazev": "Side Effect",
+      "stupen": "15",
+      "alkohol": "",
+      "styl": "NEIPA",
+      "dalsi": "",
+      "raw": "Fenek Side Effect NEIPA 15"
+    },
+    {
+      "pozice": 10,
       "pivovar": "To Øl",
       "nazev": "( Dánsko ) Palm Fiction",
       "stupen": "15",
@@ -94,7 +104,7 @@
       "raw": "To Øl ( Dánsko ) Palm Fiction American IPA 15"
     },
     {
-      "pozice": 10,
+      "pozice": 11,
       "pivovar": "Sibeeria",
       "nazev": "The Sock Giver",
       "stupen": "16",
@@ -102,16 +112,6 @@
       "styl": "Porter",
       "dalsi": "",
       "raw": "Sibeeria The Sock Giver Porter 16"
-    },
-    {
-      "pozice": 11,
-      "pivovar": "Blud",
-      "nazev": "Snouflejk",
-      "stupen": "18",
-      "alkohol": "",
-      "styl": "Double NEIPA",
-      "dalsi": "",
-      "raw": "Blud Snouflejk Double NEIPA 18"
     }
   ]
 }
