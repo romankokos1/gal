@@ -1,6 +1,6 @@
 {
   "zdroj": "https://script.google.com/macros/s/AKfycbxr-NJuTt9ujr3HV01EbTPsczwLapK1ej_BzNaODyn9Jotj3iE_LzBcKvrsjbzV0kI/exec",
-  "zmeneno": "2026-12-06 18:37",
+  "zmeneno": "2026-12-06 20:38",
   "metoda": "selektor",
   "piva": [
     {
@@ -16,12 +16,12 @@
     {
       "pozice": 2,
       "pivovar": "Matuška",
-      "nazev": "ANDĚL",
+      "nazev": "WET HOP",
       "stupen": "13",
-      "alkohol": "5.7",
-      "styl": "BELGIAN BLONDE ALE",
+      "alkohol": "5.5",
+      "styl": "LAGER",
       "dalsi": "",
-      "raw": "ANDĚL | BELGIAN BLONDE ALE | 13° | 5,7 %"
+      "raw": "WET HOP | LAGER | 13° | 5,5 %"
     },
     {
       "pozice": 3,
@@ -36,12 +36,12 @@
     {
       "pozice": 4,
       "pivovar": "Matuška",
-      "nazev": "WET HOP",
-      "stupen": "13",
-      "alkohol": "5.5",
-      "styl": "LAGER",
+      "nazev": "ČERT",
+      "stupen": "11",
+      "alkohol": "4.9",
+      "styl": "STOUT",
       "dalsi": "",
-      "raw": "WET HOP | LAGER | 13° | 5,5 %"
+      "raw": "ČERT | STOUT | 11° | 4,9 %"
     },
     {
       "pozice": 5,
@@ -56,12 +56,12 @@
     {
       "pozice": 6,
       "pivovar": "Matuška",
-      "nazev": "ČERT",
-      "stupen": "11",
-      "alkohol": "4.9",
-      "styl": "STOUT",
+      "nazev": "BYLINNÝ BLAŽENEC",
+      "stupen": "12",
+      "alkohol": "4.8",
+      "styl": "BOTANICAL GOSE",
       "dalsi": "",
-      "raw": "ČERT | STOUT | 11° | 4,9 %"
+      "raw": "BYLINNÝ BLAŽENEC | BOTANICAL GOSE | 12° | 4,8 %"
     },
     {
       "pozice": 7,
@@ -75,13 +75,13 @@
     },
     {
       "pozice": 8,
-      "pivovar": "Matuška",
-      "nazev": "BYLINNÝ BLAŽENEC",
-      "stupen": "12",
-      "alkohol": "4.8",
-      "styl": "BOTANICAL GOSE",
+      "pivovar": "CLOCK",
+      "nazev": "KRYSTUS",
+      "stupen": "7",
+      "alkohol": "0.5",
+      "styl": "ALC. FREE IPA",
       "dalsi": "",
-      "raw": "BYLINNÝ BLAŽENEC | BOTANICAL GOSE | 12° | 4,8 %"
+      "raw": "CLOCK- KRYSTUS | ALC. FREE IPA | 7° | 0,5 %"
     },
     {
       "pozice": 9,
@@ -95,13 +95,13 @@
     },
     {
       "pozice": 10,
-      "pivovar": "CLOCK",
-      "nazev": "KRYSTUS",
-      "stupen": "7",
-      "alkohol": "0.5",
-      "styl": "ALC. FREE IPA",
+      "pivovar": "Matuška",
+      "nazev": "FÉNIX",
+      "stupen": "24",
+      "alkohol": "8.5",
+      "styl": "IMPERIAl MILK STOUT",
       "dalsi": "",
-      "raw": "CLOCK- KRYSTUS | ALC. FREE IPA | 7° | 0,5 %"
+      "raw": "FÉNIX | IMPERIAl MILK STOUT | 24° | 8,5 %"
     }
   ]
 }
