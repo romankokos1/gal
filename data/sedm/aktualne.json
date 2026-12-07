@@ -1,6 +1,6 @@
 {
   "zdroj": "https://www.sedmstupnu.cz/",
-  "zmeneno": "2026-12-07 20:31",
+  "zmeneno": "2026-12-08 00:37",
   "metoda": "selektor",
   "piva": [
     {
@@ -15,13 +15,13 @@
     },
     {
       "pozice": 2,
-      "pivovar": "Čestmír",
-      "nazev": "Vánoční sour",
-      "stupen": "12",
-      "alkohol": "4.9",
-      "styl": "Sour",
+      "pivovar": "---",
+      "nazev": "---",
+      "stupen": "",
+      "alkohol": "",
+      "styl": "--- · --- % ABV ---°",
       "dalsi": "",
-      "raw": "Čestmír | Vánoční sour | Sour · 4,9 % ABV | 12°"
+      "raw": "--- | --- | --- · --- % ABV | ---°"
     },
     {
       "pozice": 3,
