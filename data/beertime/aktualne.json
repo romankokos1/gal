@@ -1,6 +1,6 @@
 {
   "zdroj": "https://www.beertime.pub/",
-  "zmeneno": "2026-12-07 16:27",
+  "zmeneno": "2026-12-07 20:31",
   "metoda": "selektor",
   "piva": [
     {
@@ -146,12 +146,12 @@
     {
       "pozice": 15,
       "pivovar": "OUD BEERSEL",
-      "nazev": "Krieken",
+      "nazev": "Earl Grey Tea",
       "stupen": "",
       "alkohol": "6.8",
-      "styl": "Lambic with Sour Cherries",
+      "styl": "Lambic Infused with Tea",
       "dalsi": "",
-      "raw": "OUD BEERSEL | Krieken | Lambic with Sour Cherries, Alc. 6,8%"
+      "raw": "OUD BEERSEL | Earl Grey Tea | Lambic Infused with Tea, Alc. 6,8%"
     }
   ]
 }

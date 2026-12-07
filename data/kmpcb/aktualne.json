@@ -1,6 +1,6 @@
 {
   "zdroj": "https://www.kmpcb.cz/",
-  "zmeneno": "2026-12-05 14:23",
+  "zmeneno": "2026-12-07 20:31",
   "metoda": "selektor",
   "piva": [
     {
@@ -25,13 +25,13 @@
     },
     {
       "pozice": 3,
-      "pivovar": "Strážská",
-      "nazev": "EMA",
+      "pivovar": "Jílovice",
+      "nazev": "ležák",
       "stupen": "11",
       "alkohol": "",
-      "styl": "",
+      "styl": "Ležák",
       "dalsi": "",
-      "raw": "Strážská EMA 11° sv.nef."
+      "raw": "Jílovice ležák 11° sv.nef."
     },
     {
       "pozice": 4,
@@ -45,13 +45,13 @@
     },
     {
       "pozice": 5,
-      "pivovar": "Č.Krumlov",
-      "nazev": "ležák",
+      "pivovar": "Studánky",
+      "nazev": "ŠPÁCA",
       "stupen": "12",
       "alkohol": "",
-      "styl": "Ležák",
+      "styl": "",
       "dalsi": "",
-      "raw": "Č.Krumlov ležák 12° sv.nef."
+      "raw": "Studánky ŠPÁCA 12° sv.nef."
     },
     {
       "pozice": 6,
@@ -65,6 +65,16 @@
     },
     {
       "pozice": 7,
+      "pivovar": "Č.Krumlov",
+      "nazev": "NAKUŘOVANÁ",
+      "stupen": "12",
+      "alkohol": "",
+      "styl": "",
+      "dalsi": "",
+      "raw": "Č.Krumlov NAKUŘOVANÁ 12° tm. nef."
+    },
+    {
+      "pozice": 8,
       "pivovar": "Postřižiny",
       "nazev": "Něžný BARBAR",
       "stupen": "13",
@@ -72,16 +82,6 @@
       "styl": "polotmavé",
       "dalsi": "",
       "raw": "Postřižiny Něžný BARBAR 13° polotmavé"
-    },
-    {
-      "pozice": 8,
-      "pivovar": "Zichovec",
-      "nazev": "Germknödel",
-      "stupen": "17",
-      "alkohol": "",
-      "styl": "BOCK (Švestky, Mák, Vanilka)",
-      "dalsi": "",
-      "raw": "Zichovec Germknödel 17° BOCK (Švestky, Mák, Vanilka)"
     },
     {
       "pozice": 9,
@@ -95,36 +95,26 @@
     },
     {
       "pozice": 10,
-      "pivovar": "Č.Potoka",
-      "nazev": "Plecháč 242",
-      "stupen": "11",
-      "alkohol": "",
-      "styl": "Session IPA",
-      "dalsi": "",
-      "raw": "Č.Potoka Plecháč 242 11° Session IPA"
-    },
-    {
-      "pozice": 11,
       "pivovar": "Kocour",
       "nazev": "SUMEČEK",
       "stupen": "11",
       "alkohol": "",
       "styl": "APA",
       "dalsi": "",
-      "raw": "-> Kocour SUMEČEK 11° APA"
+      "raw": "Kocour SUMEČEK 11° APA"
     },
     {
-      "pozice": 12,
-      "pivovar": "Zichovec",
-      "nazev": "Mosaic ALE",
+      "pozice": 11,
+      "pivovar": "Raven",
+      "nazev": "SKY APA",
       "stupen": "12",
       "alkohol": "",
       "styl": "",
       "dalsi": "",
-      "raw": "Zichovec Mosaic ALE 12°"
+      "raw": "Raven SKY APA 12°"
     },
     {
-      "pozice": 13,
+      "pozice": 12,
       "pivovar": "Brewnicorn",
       "nazev": "NEIONSLIDER",
       "stupen": "14",
@@ -134,7 +124,7 @@
       "raw": "Brewnicorn NEIONSLIDER 14° Cold IPA"
     },
     {
-      "pozice": 14,
+      "pozice": 13,
       "pivovar": "HoppyDog",
       "nazev": "NewDog",
       "stupen": "15",
@@ -144,7 +134,7 @@
       "raw": "HoppyDog NewDog 15° NEIPA (Galaxy/Sabro)"
     },
     {
-      "pozice": 15,
+      "pozice": 14,
       "pivovar": "Čestmír",
       "nazev": "SOUR ALE",
       "stupen": "12",
@@ -154,7 +144,7 @@
       "raw": "Čestmír SOUR ALE 12° (Pink Guava, Maracuja)"
     },
     {
-      "pozice": 16,
+      "pozice": 15,
       "pivovar": "Sibeeria/Teenage",
       "nazev": "Ensemble Pastry Sour ALE",
       "stupen": "",
@@ -164,7 +154,7 @@
       "raw": "Sibeeria/Teenage Ensemble Pastry Sour ALE 6%Alc. (Curry, Mango, Banana)"
     },
     {
-      "pozice": 17,
+      "pozice": 16,
       "pivovar": "FunkyFluid",
       "nazev": "Gelato: Guilty Pleasure",
       "stupen": "",
@@ -174,7 +164,7 @@
       "raw": "FunkyFluid Gelato: Guilty Pleasure 5,5%Alc. Pastry SOUR (PL)"
     },
     {
-      "pozice": 18,
+      "pozice": 17,
       "pivovar": "Delirium",
       "nazev": "RED",
       "stupen": "",
@@ -184,7 +174,7 @@
       "raw": "Delirium RED 8%Alc. (BELGIE - VIŠEŇ)"
     },
     {
-      "pozice": 19,
+      "pozice": 18,
       "pivovar": "Hákův",
       "nazev": "pivovar STOUT Šalvěj",
       "stupen": "14",
@@ -194,7 +184,7 @@
       "raw": "Hákův pivovar STOUT Šalvěj 14°"
     },
     {
-      "pozice": 20,
+      "pozice": 19,
       "pivovar": "Postřižiny",
       "nazev": "NYKOLA Grep",
       "stupen": "",

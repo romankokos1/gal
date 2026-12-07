@@ -1,6 +1,6 @@
 {
   "zdroj": "https://www.sedmstupnu.cz/",
-  "zmeneno": "2026-12-07 18:30",
+  "zmeneno": "2026-12-07 20:31",
   "metoda": "selektor",
   "piva": [
     {
@@ -55,13 +55,13 @@
     },
     {
       "pozice": 6,
-      "pivovar": "Čestmír",
-      "nazev": "Vánoční APA",
-      "stupen": "12",
-      "alkohol": "5",
-      "styl": "APA",
+      "pivovar": "Nozib",
+      "nazev": "Silent Night",
+      "stupen": "14",
+      "alkohol": "6",
+      "styl": "West Coast IPA",
       "dalsi": "",
-      "raw": "Čestmír | Vánoční APA | APA · 5 % ABV | 12°"
+      "raw": "Nozib | Silent Night | West Coast IPA · 6 % ABV | 14°"
     },
     {
       "pozice": 7,
