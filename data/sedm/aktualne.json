@@ -1,17 +1,17 @@
 {
   "zdroj": "https://www.sedmstupnu.cz/",
-  "zmeneno": "2026-12-04 21:01",
+  "zmeneno": "2026-12-07 18:30",
   "metoda": "selektor",
   "piva": [
     {
       "pozice": 1,
-      "pivovar": "Kamenice",
-      "nazev": "Kamenická",
-      "stupen": "10",
-      "alkohol": "4.2",
+      "pivovar": "Vik",
+      "nazev": "Start Me Up",
+      "stupen": "12",
+      "alkohol": "5",
       "styl": "Lager",
       "dalsi": "",
-      "raw": "Kamenice | Kamenická | Lager · 4,2 % ABV | 10°"
+      "raw": "Vik | Start Me Up | Lager · 5 % ABV | 12°"
     },
     {
       "pozice": 2,
@@ -26,12 +26,12 @@
     {
       "pozice": 3,
       "pivovar": "Pioneer",
-      "nazev": "Prskavka",
+      "nazev": "Lunapark",
       "stupen": "12",
       "alkohol": "5",
       "styl": "New Zealand Lager",
       "dalsi": "",
-      "raw": "Pioneer | Prskavka | New Zealand Lager · 5 % ABV | 12°"
+      "raw": "Pioneer | Lunapark | New Zealand Lager · 5 % ABV | 12°"
     },
     {
       "pozice": 4,
@@ -75,13 +75,13 @@
     },
     {
       "pozice": 8,
-      "pivovar": "---",
-      "nazev": "---",
-      "stupen": "",
-      "alkohol": "",
-      "styl": "--- · --- % ABV ---°",
+      "pivovar": "Castellum",
+      "nazev": "Řepa, Hruška, Balsamico",
+      "stupen": "11",
+      "alkohol": "4.7",
+      "styl": "Sour",
       "dalsi": "",
-      "raw": "--- | --- | --- · --- % ABV | ---°"
+      "raw": "Castellum | Řepa, Hruška, Balsamico | Sour · 4,7 % ABV | 11°"
     }
   ]
 }
