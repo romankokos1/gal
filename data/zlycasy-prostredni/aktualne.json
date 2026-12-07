@@ -1,90 +1,10 @@
 {
   "zdroj": "https://zlycasy.eu/section:prostredni-bar",
-  "zmeneno": "2026-12-05 18:27",
+  "zmeneno": "2026-12-07 16:27",
   "metoda": "selektor",
   "piva": [
     {
       "pozice": 1,
-      "pivovar": "Lomnice",
-      "nazev": "Sour Cherry Gose",
-      "stupen": "12",
-      "alkohol": "",
-      "styl": "Ovocný kyseláč s přídavkem sole",
-      "dalsi": "",
-      "raw": "Lomnice Sour Cherry Gose 12° | Ovocný kyseláč s přídavkem sole | 0,3l"
-    },
-    {
-      "pozice": 2,
-      "pivovar": "Bad Flash",
-      "nazev": "Mini Boss NEIPA",
-      "stupen": "9",
-      "alkohol": "",
-      "styl": "NEIPA",
-      "dalsi": "",
-      "raw": "Bad Flash Mini Boss NEIPA 9° | NEIPA | 0,4l"
-    },
-    {
-      "pozice": 3,
-      "pivovar": "Bad Flash",
-      "nazev": "Bikini Ale",
-      "stupen": "11",
-      "alkohol": "",
-      "styl": "Session Pale Ale",
-      "dalsi": "",
-      "raw": "Bad Flash Bikini Ale 11° | Session Pale Ale"
-    },
-    {
-      "pozice": 4,
-      "pivovar": "Kojetín",
-      "nazev": "Frajer Session IPA",
-      "stupen": "10",
-      "alkohol": "",
-      "styl": "4l",
-      "dalsi": "",
-      "raw": "Kojetín Frajer 10° Session IPA | 4l"
-    },
-    {
-      "pozice": 5,
-      "pivovar": "Zvíkovský",
-      "nazev": "Rarášek pšeničné",
-      "stupen": "11",
-      "alkohol": "",
-      "styl": "",
-      "dalsi": "",
-      "raw": "Zvíkovský Rarášek 11° pšeničné"
-    },
-    {
-      "pozice": 6,
-      "pivovar": "Budvar",
-      "nazev": "Tmavý ležák",
-      "stupen": "12",
-      "alkohol": "",
-      "styl": "",
-      "dalsi": "",
-      "raw": "Budvar Tmavý ležák 12°"
-    },
-    {
-      "pozice": 7,
-      "pivovar": "Budvar",
-      "nazev": "33 ležák",
-      "stupen": "11",
-      "alkohol": "",
-      "styl": "Světlý ležák",
-      "dalsi": "",
-      "raw": "Budvar 33 ležák 11° | Světlý ležák"
-    },
-    {
-      "pozice": 8,
-      "pivovar": "Bad Flash",
-      "nazev": "Staročeská Stupická",
-      "stupen": "12",
-      "alkohol": "",
-      "styl": "světlý ležák",
-      "dalsi": "",
-      "raw": "Bad Flash Staročeská Stupická 12° | světlý ležák"
-    },
-    {
-      "pozice": 9,
       "pivovar": "Griess",
       "nazev": "Kellerbock",
       "stupen": "17",
@@ -94,7 +14,47 @@
       "raw": "Griess Kellerbock 17°"
     },
     {
-      "pozice": 10,
+      "pozice": 2,
+      "pivovar": "Knoblach",
+      "nazev": "Keller Bier",
+      "stupen": "12",
+      "alkohol": "",
+      "styl": "světlý ležák",
+      "dalsi": "",
+      "raw": "Knoblach 12° Keller Bier | světlý ležák"
+    },
+    {
+      "pozice": 3,
+      "pivovar": "Lomnice",
+      "nazev": "Sour Cherry Gose",
+      "stupen": "12",
+      "alkohol": "",
+      "styl": "Ovocný kyseláč s přídavkem sole",
+      "dalsi": "",
+      "raw": "Lomnice Sour Cherry Gose 12° | Ovocný kyseláč s přídavkem sole | 0,3l"
+    },
+    {
+      "pozice": 4,
+      "pivovar": "Bad Flash",
+      "nazev": "Mini Boss NEIPA",
+      "stupen": "9",
+      "alkohol": "",
+      "styl": "NEIPA",
+      "dalsi": "",
+      "raw": "Bad Flash Mini Boss NEIPA 9° | NEIPA | 0,4l"
+    },
+    {
+      "pozice": 5,
+      "pivovar": "Bad Flash",
+      "nazev": "Bikini Ale",
+      "stupen": "11",
+      "alkohol": "",
+      "styl": "Session Pale Ale",
+      "dalsi": "",
+      "raw": "Bad Flash Bikini Ale 11° | Session Pale Ale"
+    },
+    {
+      "pozice": 6,
       "pivovar": "Raven",
       "nazev": "Mandarin Sour",
       "stupen": "9",
@@ -102,6 +62,66 @@
       "styl": "",
       "dalsi": "",
       "raw": "Raven Mandarin Sour 9° | 0,4l"
+    },
+    {
+      "pozice": 7,
+      "pivovar": "Zvíkovský",
+      "nazev": "Rarášek pšeničné",
+      "stupen": "11",
+      "alkohol": "",
+      "styl": "",
+      "dalsi": "",
+      "raw": "Zvíkovský Rarášek 11° pšeničné"
+    },
+    {
+      "pozice": 8,
+      "pivovar": "Bad Flash",
+      "nazev": "Summer Sadness",
+      "stupen": "10",
+      "alkohol": "",
+      "styl": "Pale Ale",
+      "dalsi": "",
+      "raw": "Bad Flash Summer Sadness 10° | Pale Ale"
+    },
+    {
+      "pozice": 9,
+      "pivovar": "Rebel",
+      "nazev": "Hořká Světlý ležák",
+      "stupen": "11",
+      "alkohol": "",
+      "styl": "",
+      "dalsi": "",
+      "raw": "Rebel Hořká 11° Světlý ležák"
+    },
+    {
+      "pozice": 10,
+      "pivovar": "Budvar",
+      "nazev": "Tmavý ležák",
+      "stupen": "12",
+      "alkohol": "",
+      "styl": "",
+      "dalsi": "",
+      "raw": "Budvar Tmavý ležák 12°"
+    },
+    {
+      "pozice": 11,
+      "pivovar": "Budvar",
+      "nazev": "33 ležák",
+      "stupen": "11",
+      "alkohol": "",
+      "styl": "Světlý ležák",
+      "dalsi": "",
+      "raw": "Budvar 33 ležák 11° | Světlý ležák"
+    },
+    {
+      "pozice": 12,
+      "pivovar": "Zvíkovská",
+      "nazev": "Zlatá Labuť",
+      "stupen": "11",
+      "alkohol": "",
+      "styl": "Světlý ležák",
+      "dalsi": "",
+      "raw": "Zvíkovská Zlatá Labuť 11° | Světlý ležák"
     }
   ]
 }

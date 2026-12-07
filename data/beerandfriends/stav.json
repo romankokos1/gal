@@ -1,10 +1,11 @@
 {
-  "chyby_v_rade": 0,
-  "posledni_chyba": "2026-10-27 14:52",
+  "chyby_v_rade": 1,
+  "posledni_chyba": "2026-12-07 16:27",
   "zpusob_stazeni": "prohlizec",
   "posledni_kontrola": "2026-12-07",
   "metoda": "selektor",
   "pocet_piv": 12,
   "posledni_zmena": "2026-11-26 18:59",
-  "upozorneno_necinnost": "2026-12-06 20:38"
+  "upozorneno_necinnost": "2026-12-06 20:38",
+  "chyba": "Stránku se nepodařilo stáhnout: 455 Client Error: Client Error for url: https://www.beerandfriends.eu/beer-and-friends (hlavicky); 455 Client Error: Client Error for url: https://www.beerandfriends.eu/beer-and-friends (hlavicky); prohlížeč dostal HTTP 401 (prohlizec)"
 }

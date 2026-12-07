@@ -1,6 +1,6 @@
 {
   "zdroj": "https://www.facebook.com/barnapalme/",
-  "zmeneno": "2026-12-06 13:36",
+  "zmeneno": "2026-12-07 11:53",
   "metoda": "rucne",
   "piva": [
     {
@@ -65,6 +65,16 @@
     },
     {
       "pozice": 7,
+      "pivovar": "Clock",
+      "nazev": "Vánoční ležák American Ambler",
+      "stupen": "13",
+      "alkohol": "",
+      "styl": "Lager",
+      "dalsi": "",
+      "raw": "Clock Vánoční ležák American Ambler Lager 13"
+    },
+    {
+      "pozice": 8,
       "pivovar": "MadCat",
       "nazev": "Drunk Reindeer",
       "stupen": "13",
@@ -74,7 +84,7 @@
       "raw": "MadCat Drunk Reindeer Amber Ale 13"
     },
     {
-      "pozice": 8,
+      "pozice": 9,
       "pivovar": "Zichovec",
       "nazev": "Kartel Beedelup Australian",
       "stupen": "14",
@@ -84,7 +94,7 @@
       "raw": "Zichovec Kartel Beedelup Australian IPA 14"
     },
     {
-      "pozice": 9,
+      "pozice": 10,
       "pivovar": "Fenek",
       "nazev": "Side Effect",
       "stupen": "15",
@@ -94,7 +104,7 @@
       "raw": "Fenek Side Effect NEIPA 15"
     },
     {
-      "pozice": 10,
+      "pozice": 11,
       "pivovar": "To Øl",
       "nazev": "( Dánsko ) Palm Fiction",
       "stupen": "15",
@@ -104,7 +114,7 @@
       "raw": "To Øl ( Dánsko ) Palm Fiction American IPA 15"
     },
     {
-      "pozice": 11,
+      "pozice": 12,
       "pivovar": "Sibeeria",
       "nazev": "The Sock Giver",
       "stupen": "16",
