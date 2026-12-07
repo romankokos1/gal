@@ -1,6 +1,6 @@
 {
   "zdroj": "https://www.beertime.pub/",
-  "zmeneno": "2026-12-07 20:31",
+  "zmeneno": "2026-12-07 22:33",
   "metoda": "selektor",
   "piva": [
     {
@@ -125,13 +125,13 @@
     },
     {
       "pozice": 13,
-      "pivovar": "VIK",
-      "nazev": "Full Nelson",
-      "stupen": "15",
-      "alkohol": "6.6",
-      "styl": "Dry N.E.I.P.A.",
+      "pivovar": "BARN",
+      "nazev": "Love‘s Christmas Krush",
+      "stupen": "13",
+      "alkohol": "5.2",
+      "styl": "Cryo Fresh N.E.P.A.",
       "dalsi": "",
-      "raw": "VIK | Full Nelson | Dry N.E.I.P.A. 15°, Alc. 6,6%, IBU 35"
+      "raw": "BARN | Love‘s Christmas Krush | Cryo Fresh N.E.P.A. 13°, Alc. 5,2%, IBU 30"
     },
     {
       "pozice": 14,

@@ -1,6 +1,6 @@
 {
   "zdroj": "https://www.klubmalychpivovaru.cz/",
-  "zmeneno": "2026-12-06 16:35",
+  "zmeneno": "2026-12-07 22:33",
   "metoda": "selektor",
   "piva": [
     {
@@ -95,13 +95,13 @@
     },
     {
       "pozice": 10,
-      "pivovar": "Volt",
-      "nazev": "Jiskra",
+      "pivovar": "Hubertus Kácov",
+      "nazev": "Medium",
       "stupen": "11",
-      "alkohol": "4.3",
+      "alkohol": "4.4",
       "styl": "světlý ležák",
       "dalsi": "",
-      "raw": "Volt - Jiskra, světlý ležák, 11° sv. nef., 4, 3% vol. Alc, 28 IBU"
+      "raw": "Hubertus Kácov - Medium, světlý ležák, 11° sv. nef., 4, 4% vol. Alc, 31 IBU"
     }
   ]
 }
