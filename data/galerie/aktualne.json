@@ -1,6 +1,6 @@
 {
   "zdroj": "https://www.galeriepiva.cz/",
-  "zmeneno": "2026-12-08 14:42",
+  "zmeneno": "2026-12-08 18:14",
   "metoda": "nadpis",
   "piva": [
     {
@@ -15,13 +15,13 @@
     },
     {
       "pozice": 2,
-      "pivovar": "CLOCK",
-      "nazev": "Hex",
-      "stupen": "11",
-      "alkohol": "4.7",
-      "styl": "Modern Pale Ale (galaxy, nelson, dolcita)",
-      "dalsi": "SKJUBRU – Traffic Jam 12°/5,2% session NEIPA (rhapzody, krush, citra)",
-      "raw": "CLOCK – Hex 11°/4,7%/35IBU Modern Pale Ale (galaxy, nelson, dolcita) //NEXT// SKJUBRU – Traffic Jam 12°/5,2% session NEIPA (rhapzody, krush, citra)"
+      "pivovar": "SKJUBRU",
+      "nazev": "Traffic Jam",
+      "stupen": "12",
+      "alkohol": "5.2",
+      "styl": "session NEIPA (rhapzody, krush, citra)",
+      "dalsi": "",
+      "raw": "SKJUBRU – Traffic Jam 12°/5,2% session NEIPA (rhapzody, krush, citra)"
     },
     {
       "pozice": 3,

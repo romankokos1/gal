@@ -1,6 +1,6 @@
 {
   "zdroj": "https://www.sedmstupnu.cz/",
-  "zmeneno": "2026-12-08 00:37",
+  "zmeneno": "2026-12-08 18:14",
   "metoda": "selektor",
   "piva": [
     {
@@ -15,13 +15,13 @@
     },
     {
       "pozice": 2,
-      "pivovar": "---",
-      "nazev": "---",
-      "stupen": "",
-      "alkohol": "",
-      "styl": "--- · --- % ABV ---°",
+      "pivovar": "Chroust",
+      "nazev": "Ice Tea Sour",
+      "stupen": "11",
+      "alkohol": "4.5",
+      "styl": "Sour",
       "dalsi": "",
-      "raw": "--- | --- | --- · --- % ABV | ---°"
+      "raw": "Chroust | Ice Tea Sour | Sour · 4,5 % ABV | 11°"
     },
     {
       "pozice": 3,
@@ -35,13 +35,13 @@
     },
     {
       "pozice": 4,
-      "pivovar": "Blud",
-      "nazev": "Černota",
-      "stupen": "11",
-      "alkohol": "4.6",
-      "styl": "Irish Dry Stout",
+      "pivovar": "Nozib",
+      "nazev": "Casablanca",
+      "stupen": "10",
+      "alkohol": "4.7",
+      "styl": "New Zealand Pale Ale",
       "dalsi": "",
-      "raw": "Blud | Černota | Irish Dry Stout · 4,6 % ABV | 11°"
+      "raw": "Nozib | Casablanca | New Zealand Pale Ale · 4,7 % ABV | 10°"
     },
     {
       "pozice": 5,

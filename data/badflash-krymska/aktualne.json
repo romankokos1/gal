@@ -1,6 +1,6 @@
 {
   "zdroj": "https://badflash-krymska.cz/section:pivni-listek",
-  "zmeneno": "2026-12-03 20:18",
+  "zmeneno": "2026-12-08 18:14",
   "metoda": "selektor",
   "piva": [
     {
@@ -16,22 +16,22 @@
     {
       "pozice": 2,
       "pivovar": "BAD FLASH",
-      "nazev": "LOST CHANCE",
-      "stupen": "14",
+      "nazev": "CASCADE",
+      "stupen": "12",
       "alkohol": "",
-      "styl": "",
+      "styl": "APA",
       "dalsi": "",
-      "raw": "BAD FLASH LOST CHANCE 14°"
+      "raw": "BAD FLASH CASCADE 12° | APA"
     },
     {
       "pozice": 3,
       "pivovar": "BAD FLASH",
-      "nazev": "SUMMER SADNESS",
-      "stupen": "10",
-      "alkohol": "4",
-      "styl": "session IPA",
+      "nazev": "ROCK CAFÉ",
+      "stupen": "11",
+      "alkohol": "",
+      "styl": "",
       "dalsi": "",
-      "raw": "BAD FLASH SUMMER SADNESS 10' | session IPA | 4%"
+      "raw": "BAD FLASH ROCK CAFÉ 11'"
     },
     {
       "pozice": 4,
