@@ -1,6 +1,6 @@
 {
   "zdroj": "https://maltworm.cz/dnes-na-cepu/",
-  "zmeneno": "2026-12-08 12:09",
+  "zmeneno": "2026-12-09 00:21",
   "metoda": "selektor",
   "piva": [
     {
@@ -15,13 +15,13 @@
     },
     {
       "pozice": 2,
-      "pivovar": "Pivečka",
-      "nazev": "Rousínovská 10",
+      "pivovar": "Clock",
+      "nazev": "Hektor",
       "stupen": "10",
       "alkohol": "4",
       "styl": "Pale Lager",
       "dalsi": "",
-      "raw": "Pivečka Rousínovská 10 | Pale Lager | 10° | 4% | Pivečka"
+      "raw": "Clock Hektor | Pale Lager | 10° | 4% | Clock"
     },
     {
       "pozice": 3,
