@@ -1,6 +1,6 @@
 {
   "zdroj": "https://www.klubmalychpivovaru.cz/",
-  "zmeneno": "2026-12-08 08:05",
+  "zmeneno": "2026-12-08 14:11",
   "metoda": "selektor",
   "piva": [
     {
@@ -15,13 +15,13 @@
     },
     {
       "pozice": 2,
-      "pivovar": "Zichovec",
-      "nazev": "Krahulík",
+      "pivovar": "",
+      "nazev": "Pivovarský dvůr Zvíkov",
       "stupen": "11",
-      "alkohol": "4.6",
+      "alkohol": "4.9",
       "styl": "světlý ležák",
       "dalsi": "",
-      "raw": "Zichovec - Krahulík, světlý ležák, 11° sv. nef., 4, 6% vol. Alc, 40 IBU"
+      "raw": "Pivovarský dvůr Zvíkov, světlý ležák, 11° sv. nef., 4, 9% vol. Alc"
     },
     {
       "pozice": 3,
@@ -46,12 +46,12 @@
     {
       "pozice": 5,
       "pivovar": "",
-      "nazev": "Dampfbierbrauerei Zwiesel",
-      "stupen": "11",
-      "alkohol": "5",
-      "styl": "Dampfbier, polo.",
+      "nazev": "Radouš",
+      "stupen": "12",
+      "alkohol": "4.9",
+      "styl": "Irish Dry Stout",
       "dalsi": "",
-      "raw": "Dampfbierbrauerei Zwiesel, Dampfbier, 11° polo., 5% vol. Alc"
+      "raw": "Radouš, Irish Dry Stout, 12° tm. nef., 4, 9% vol. Alc, 40 IBU"
     },
     {
       "pozice": 6,
