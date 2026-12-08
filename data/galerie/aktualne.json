@@ -1,6 +1,6 @@
 {
   "zdroj": "https://www.galeriepiva.cz/",
-  "zmeneno": "2026-12-08 18:14",
+  "zmeneno": "2026-12-08 18:46",
   "metoda": "nadpis",
   "piva": [
     {
@@ -36,12 +36,12 @@
     {
       "pozice": 4,
       "pivovar": "MAZÁK",
-      "nazev": "Vanoční stout",
+      "nazev": "Uzený Bock Bez Kosti",
       "stupen": "16",
-      "alkohol": "6.7",
-      "styl": "Stout s kakaem a vanilkou (sorachi ace, agnus)",
-      "dalsi": "MAZÁK – Uzený Bock Bez Kosti 16°/6,5%/28IBU Red Rauchbier aka nakouřenec (spalter select, magnum)",
-      "raw": "MAZÁK – Vanoční stout 16°/6,7% Stout s kakaem a vanilkou (sorachi ace, agnus) //NEXT// MAZÁK – Uzený Bock Bez Kosti 16°/6,5%/28IBU Red Rauchbier aka nakouřenec (spalter select, magnum)"
+      "alkohol": "6.5",
+      "styl": "Red Rauchbier aka nakouřenec (spalter select, magnum)",
+      "dalsi": "",
+      "raw": "MAZÁK – Uzený Bock Bez Kosti 16°/6,5%/28IBU Red Rauchbier aka nakouřenec (spalter select, magnum)"
     },
     {
       "pozice": 5,
