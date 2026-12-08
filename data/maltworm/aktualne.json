@@ -1,6 +1,6 @@
 {
   "zdroj": "https://maltworm.cz/dnes-na-cepu/",
-  "zmeneno": "2026-12-07 22:33",
+  "zmeneno": "2026-12-08 12:09",
   "metoda": "selektor",
   "piva": [
     {
@@ -75,53 +75,53 @@
     },
     {
       "pozice": 8,
-      "pivovar": "Pivečka",
-      "nazev": "Lime & Mint Sour Ale",
-      "stupen": "11",
-      "alkohol": "4.7",
-      "styl": "Lime & Mint Sour Ale",
+      "pivovar": "JBM Brew Lab",
+      "nazev": "The Ballad Of Me And My Friends",
+      "stupen": "12",
+      "alkohol": "4.9",
+      "styl": "Apple, Blueberry & Nuts Sour Ale",
       "dalsi": "",
-      "raw": "Pivečka Lime & Mint Sour Ale | Lime & Mint Sour Ale | 11° | 4,7% | Pivečka"
+      "raw": "JBM The Ballad Of Me And My Friends | Apple, Blueberry & Nuts Sour Ale | 12° | 4,9% | JBM Brew Lab"
     },
     {
       "pozice": 9,
-      "pivovar": "Rodinný pivovar Zichovec",
-      "nazev": "Anything Gose: Dark Fruits",
-      "stupen": "16",
-      "alkohol": "7",
-      "styl": "Flavoured Gose",
+      "pivovar": "JBM Brew Lab",
+      "nazev": "Witch BOC Brew",
+      "stupen": "12",
+      "alkohol": "4.9",
+      "styl": "Mango, Maracuja, Ananas & Chilli Sour Ale",
       "dalsi": "",
-      "raw": "Zichovec Anything Gose: Dark Fruits | Flavoured Gose | 16° | 7% | Rodinný pivovar Zichovec"
+      "raw": "JBM Witch BOC Brew | Mango, Maracuja, Ananas & Chilli Sour Ale | 12° | 4,9% | JBM Brew Lab"
     },
     {
       "pozice": 10,
-      "pivovar": "Cobolis/volt",
-      "nazev": "Vodič",
-      "stupen": "",
-      "alkohol": "0.5",
-      "styl": "Alcohol Free American Pale Ale",
+      "pivovar": "JBM Brew Lab/AnOttter One",
+      "nazev": "Sourcery: Mule",
+      "stupen": "13",
+      "alkohol": "5.3",
+      "styl": "Lime & Ginger Sour Ale",
       "dalsi": "",
-      "raw": "Cobolis & Volt Vodič | Alcohol Free American Pale Ale | ° | 0,5% | Cobolis/volt"
+      "raw": "JBM Sourcery: Mule | Lime & Ginger Sour Ale | 13° | 5,3% | JBM Brew Lab/AnOttter One"
     },
     {
       "pozice": 11,
-      "pivovar": "Rojc",
-      "nazev": "Svařák",
-      "stupen": "12",
-      "alkohol": "5.5",
-      "styl": "Flavoured American Pale Ale",
+      "pivovar": "JBM Brew Lab/AnOttter One",
+      "nazev": "LabOttery #3",
+      "stupen": "11",
+      "alkohol": "4.5",
+      "styl": "Mango, Banana, Maracuja & Coconut Sour Ale",
       "dalsi": "",
-      "raw": "Rojc Svařák | Flavoured American Pale Ale | 12° | 5,5% | Rojc"
+      "raw": "JBM LabOttery #3 | Mango, Banana, Maracuja & Coconut Sour Ale | 11° | 4,5% | JBM Brew Lab/AnOttter One"
     },
     {
       "pozice": 12,
-      "pivovar": "Sibeeria",
-      "nazev": "Triple Milkshake IPA",
-      "stupen": "20",
-      "alkohol": "8",
-      "styl": "Milkshake IPA",
+      "pivovar": "JBM Brew Lab/AnOttter One",
+      "nazev": "Grey Days",
+      "stupen": "14",
+      "alkohol": "6",
+      "styl": "Flavoured Dubbel",
       "dalsi": "",
-      "raw": "Sibeeria Triple Milkshake IPA | Milkshake IPA | 20° | 8% | Sibeeria"
+      "raw": "JBM Grey Days | Flavoured Dubbel | 14° | 6% | JBM Brew Lab/AnOttter One"
     },
     {
       "pozice": 13,

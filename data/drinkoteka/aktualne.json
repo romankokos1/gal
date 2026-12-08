@@ -1,6 +1,6 @@
 {
   "zdroj": "https://drinkoteka.cz/",
-  "zmeneno": "2026-12-05 22:31",
+  "zmeneno": "2026-12-08 12:09",
   "metoda": "selektor",
   "piva": [
     {
@@ -102,6 +102,16 @@
       "styl": "Wild Ale",
       "dalsi": "",
       "raw": "Velvet Evolution 2024 | Wild Ale · 6.5% | Wild Creatures"
+    },
+    {
+      "pozice": 11,
+      "pivovar": "Verdant",
+      "nazev": "When Myth And Science Agree",
+      "stupen": "",
+      "alkohol": "5.2",
+      "styl": "Pale Ale - New England",
+      "dalsi": "",
+      "raw": "When Myth And Science Agree | Pale Ale - New England · 5.2% | Verdant Brewing Co"
     }
   ]
 }
