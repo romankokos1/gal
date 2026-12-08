@@ -1,6 +1,6 @@
 {
   "zdroj": "https://www.facebook.com/barnapalme/",
-  "zmeneno": "2026-12-07 11:53",
+  "zmeneno": "2026-12-08 13:03",
   "metoda": "rucne",
   "piva": [
     {
@@ -26,25 +26,15 @@
     {
       "pozice": 3,
       "pivovar": "SQBRU",
-      "nazev": "Orange Yourself",
+      "nazev": "APA 810",
       "stupen": "11",
       "alkohol": "",
-      "styl": "Sour Ale",
+      "styl": "",
       "dalsi": "",
-      "raw": "SQBRU Orange Yourself Sour Ale 11"
+      "raw": "SQBRU APA 810  11"
     },
     {
       "pozice": 4,
-      "pivovar": "Napalmě",
-      "nazev": "Krém Béčko bezlepkový NZ Cream",
-      "stupen": "11",
-      "alkohol": "",
-      "styl": "Ale",
-      "dalsi": "",
-      "raw": "Napalmě Krém Béčko bezlepkový NZ Cream Ale 11"
-    },
-    {
-      "pozice": 5,
       "pivovar": "Ovipistán",
       "nazev": "Kandidát",
       "stupen": "12",
@@ -54,7 +44,7 @@
       "raw": "Ovipistán Kandidát IPL 12"
     },
     {
-      "pozice": 6,
+      "pozice": 5,
       "pivovar": "Napalmě",
       "nazev": "Cannabis",
       "stupen": "12",
@@ -64,7 +54,7 @@
       "raw": "Napalmě Cannabis Gose 12"
     },
     {
-      "pozice": 7,
+      "pozice": 6,
       "pivovar": "Clock",
       "nazev": "Vánoční ležák American Ambler",
       "stupen": "13",
@@ -74,7 +64,7 @@
       "raw": "Clock Vánoční ležák American Ambler Lager 13"
     },
     {
-      "pozice": 8,
+      "pozice": 7,
       "pivovar": "MadCat",
       "nazev": "Drunk Reindeer",
       "stupen": "13",
@@ -82,6 +72,16 @@
       "styl": "Amber Ale",
       "dalsi": "",
       "raw": "MadCat Drunk Reindeer Amber Ale 13"
+    },
+    {
+      "pozice": 8,
+      "pivovar": "Chroust",
+      "nazev": "Glögg",
+      "stupen": "14",
+      "alkohol": "",
+      "styl": "Sour",
+      "dalsi": "",
+      "raw": "Chroust Glögg Sour 14"
     },
     {
       "pozice": 9,
