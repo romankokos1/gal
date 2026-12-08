@@ -1,17 +1,17 @@
 {
   "zdroj": "https://www.galeriepiva.cz/",
-  "zmeneno": "2026-12-06 23:12",
+  "zmeneno": "2026-12-08 14:42",
   "metoda": "nadpis",
   "piva": [
     {
       "pozice": 1,
-      "pivovar": "FALKON",
-      "nazev": "Krasohled",
+      "pivovar": "PACOV",
+      "nazev": "Divočina",
       "stupen": "12",
-      "alkohol": "4.9",
-      "styl": "světlý ležák (bio premiant, saaz comfort)",
-      "dalsi": "PACOV – Divočina 12°/4,8%/41IBU světlý ležák",
-      "raw": "FALKON – Krasohled 12°/4,9%/35IBU světlý ležák (bio premiant, saaz comfort) //NEXT// PACOV – Divočina 12°/4,8%/41IBU světlý ležák"
+      "alkohol": "4.8",
+      "styl": "světlý ležák",
+      "dalsi": "",
+      "raw": "PACOV – Divočina 12°/4,8%/41IBU světlý ležák"
     },
     {
       "pozice": 2,
@@ -25,13 +25,13 @@
     },
     {
       "pozice": 3,
-      "pivovar": "SIBEERIA",
-      "nazev": "The Disappearer",
-      "stupen": "17",
-      "alkohol": "7.3",
-      "styl": "NEIPA (nelson sauvin, krush cyo, simcoe)",
-      "dalsi": "CLOCK – Zlatý Prasátko 15°/6,2ˇ%/35IBU NEIPA (mosaic, citra)",
-      "raw": "SIBEERIA – The Disappearer 17°/7,3% NEIPA (nelson sauvin, krush cyo, simcoe) //NEXT// CLOCK – Zlatý Prasátko 15°/6,2ˇ%/35IBU NEIPA (mosaic, citra)"
+      "pivovar": "CLOCK",
+      "nazev": "Zlatý Prasátko",
+      "stupen": "15",
+      "alkohol": "",
+      "styl": "6,2ˇ%/ NEIPA (mosaic, citra)",
+      "dalsi": "",
+      "raw": "CLOCK – Zlatý Prasátko 15°/6,2ˇ%/35IBU NEIPA (mosaic, citra)"
     },
     {
       "pozice": 4,
