@@ -1,6 +1,6 @@
 {
   "zdroj": "https://drinkoteka.cz/",
-  "zmeneno": "2026-12-08 16:13",
+  "zmeneno": "2026-12-08 20:17",
   "metoda": "selektor",
   "piva": [
     {
@@ -16,16 +16,6 @@
     {
       "pozice": 2,
       "pivovar": "",
-      "nazev": "Cherry Ice Cream Stout",
-      "stupen": "",
-      "alkohol": "7.5",
-      "styl": "",
-      "dalsi": "",
-      "raw": "Cherry Ice Cream Stout | 7.5%"
-    },
-    {
-      "pozice": 3,
-      "pivovar": "",
       "nazev": "Spicy Mango X Pineapple",
       "stupen": "",
       "alkohol": "4.5",
@@ -34,7 +24,7 @@
       "raw": "Spicy Mango X Pineapple | Fruited Gose · 4.5%"
     },
     {
-      "pozice": 4,
+      "pozice": 3,
       "pivovar": "",
       "nazev": "Cherry X Mango X Banana",
       "stupen": "",
@@ -44,7 +34,7 @@
       "raw": "Cherry X Mango X Banana | Smoothie Sour · 4.5%"
     },
     {
-      "pozice": 5,
+      "pozice": 4,
       "pivovar": "NOZIB",
       "nazev": "HAZY RHAPZODY",
       "stupen": "",
@@ -54,7 +44,7 @@
       "raw": "HAZY RHAPZODY | New Zealand IPA · 5.7% | NOZIB"
     },
     {
-      "pozice": 6,
+      "pozice": 5,
       "pivovar": "",
       "nazev": "Hand-Selected Cryo Citra X Cryo Mosaic",
       "stupen": "",
@@ -64,7 +54,7 @@
       "raw": "Hand-Selected Cryo Citra X Cryo Mosaic | New England IPA · 6.5%"
     },
     {
-      "pozice": 7,
+      "pozice": 6,
       "pivovar": "Verdant",
       "nazev": "When Myth And Science Agree",
       "stupen": "",
@@ -74,7 +64,7 @@
       "raw": "When Myth And Science Agree | Hazy IPA · 5.2% | Verdant"
     },
     {
-      "pozice": 8,
+      "pozice": 7,
       "pivovar": "",
       "nazev": "Pilsner",
       "stupen": "",
@@ -84,7 +74,7 @@
       "raw": "Pilsner | 5.0%"
     },
     {
-      "pozice": 9,
+      "pozice": 8,
       "pivovar": "",
       "nazev": "Bourbon Barrel Aged Stout",
       "stupen": "",
@@ -94,7 +84,7 @@
       "raw": "Bourbon Barrel Aged Stout | 13.5%"
     },
     {
-      "pozice": 10,
+      "pozice": 9,
       "pivovar": "Wild Creatures",
       "nazev": "Velvet Evolution 2024",
       "stupen": "",

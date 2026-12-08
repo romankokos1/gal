@@ -1,6 +1,6 @@
 {
   "zdroj": "https://nubeerbar.cz/online-menu",
-  "zmeneno": "2026-12-05 16:26",
+  "zmeneno": "2026-12-08 20:17",
   "metoda": "selektor",
   "piva": [
     {
@@ -16,12 +16,12 @@
     {
       "pozice": 2,
       "pivovar": "ZICHOVEC",
-      "nazev": "TOO COLD TO HANDLE",
+      "nazev": "TWO GIRLS ONE TRIP",
       "stupen": "15",
       "alkohol": "6.5",
-      "styl": "COLD IPA",
+      "styl": "HAZY IPA",
       "dalsi": "",
-      "raw": "ZICHOVEC TOO COLD TO HANDLE 15° | COLD IPA | 6.5%"
+      "raw": "ZICHOVEC TWO GIRLS ONE TRIP 15° | HAZY IPA | 6.5%"
     },
     {
       "pozice": 3,
