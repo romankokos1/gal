@@ -1,6 +1,6 @@
 {
   "zdroj": "https://drinkoteka.cz/",
-  "zmeneno": "2026-12-08 14:11",
+  "zmeneno": "2026-12-08 16:13",
   "metoda": "selektor",
   "piva": [
     {
@@ -65,13 +65,13 @@
     },
     {
       "pozice": 7,
-      "pivovar": "",
-      "nazev": "Hand-Selected Eggers Hops",
+      "pivovar": "Verdant",
+      "nazev": "When Myth And Science Agree",
       "stupen": "",
-      "alkohol": "8.0",
-      "styl": "Double New England",
+      "alkohol": "5.2",
+      "styl": "Hazy IPA",
       "dalsi": "",
-      "raw": "Hand-Selected Eggers Hops | Double New England · 8.0%"
+      "raw": "When Myth And Science Agree | Hazy IPA · 5.2% | Verdant"
     },
     {
       "pozice": 8,
@@ -102,16 +102,6 @@
       "styl": "Wild Ale",
       "dalsi": "",
       "raw": "Velvet Evolution 2024 | Wild Ale · 6.5% | Wild Creatures"
-    },
-    {
-      "pozice": 11,
-      "pivovar": "Verdant",
-      "nazev": "When Myth And Science Agree",
-      "stupen": "",
-      "alkohol": "5.2",
-      "styl": "Hazy IPA",
-      "dalsi": "",
-      "raw": "When Myth And Science Agree | Hazy IPA · 5.2% | Verdant"
     }
   ]
 }
