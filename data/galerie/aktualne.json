@@ -1,17 +1,17 @@
 {
   "zdroj": "https://www.galeriepiva.cz/",
-  "zmeneno": "2026-12-08 20:48",
+  "zmeneno": "2026-12-08 22:19",
   "metoda": "nadpis",
   "piva": [
     {
       "pozice": 1,
-      "pivovar": "PACOV",
-      "nazev": "Divočina",
-      "stupen": "12",
-      "alkohol": "4.8",
-      "styl": "světlý ležák",
-      "dalsi": "SIBEERIA – The Napper 13°/5,6% světlý ležák (saaz, saaz shine)",
-      "raw": "PACOV – Divočina 12°/4,8%/41IBU světlý ležák //NEXT// SIBEERIA – The Napper 13°/5,6% světlý ležák (saaz, saaz shine)"
+      "pivovar": "SIBEERIA",
+      "nazev": "The Napper",
+      "stupen": "13",
+      "alkohol": "5.6",
+      "styl": "světlý ležák (saaz, saaz shine)",
+      "dalsi": "",
+      "raw": "SIBEERIA – The Napper 13°/5,6% světlý ležák (saaz, saaz shine)"
     },
     {
       "pozice": 2,
