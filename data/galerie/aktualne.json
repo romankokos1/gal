@@ -1,6 +1,6 @@
 {
   "zdroj": "https://www.galeriepiva.cz/",
-  "zmeneno": "2026-12-08 19:47",
+  "zmeneno": "2026-12-08 20:48",
   "metoda": "nadpis",
   "piva": [
     {
@@ -30,8 +30,8 @@
       "stupen": "15",
       "alkohol": "",
       "styl": "6,2ˇ%/ NEIPA (mosaic, citra)",
-      "dalsi": "",
-      "raw": "CLOCK – Zlatý Prasátko 15°/6,2ˇ%/35IBU NEIPA (mosaic, citra)"
+      "dalsi": "CHROUST – Hesoyam 14°/6% Cold IPA (eclipse, krush, mosaic)",
+      "raw": "CLOCK – Zlatý Prasátko 15°/6,2ˇ%/35IBU NEIPA (mosaic, citra) //NEXT// CHROUST – Hesoyam 14°/6% Cold IPA (eclipse, krush, mosaic)"
     },
     {
       "pozice": 4,
@@ -50,8 +50,8 @@
       "stupen": "11",
       "alkohol": "4.5",
       "styl": "kyseláč s pomerančem a kávou",
-      "dalsi": "",
-      "raw": "SKJUBRU – Orange Yourself 11°/4,5% kyseláč s pomerančem a kávou"
+      "dalsi": "ZICHOVEC – Like A Štrůdl 13°/5,6% kyseláč s jablkem, skořicí a Rózinkou !LAKTÓZA!",
+      "raw": "SKJUBRU – Orange Yourself 11°/4,5% kyseláč s pomerančem a kávou //NEXT// ZICHOVEC – Like A Štrůdl 13°/5,6% kyseláč s jablkem, skořicí a Rózinkou !LAKTÓZA!"
     }
   ]
 }
