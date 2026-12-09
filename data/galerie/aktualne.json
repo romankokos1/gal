@@ -1,6 +1,6 @@
 {
   "zdroj": "https://www.galeriepiva.cz/",
-  "zmeneno": "2026-12-09 19:29",
+  "zmeneno": "2026-12-09 22:31",
   "metoda": "podle-obsahu",
   "piva": [
     {
@@ -25,13 +25,13 @@
     },
     {
       "pozice": 3,
-      "pivovar": "CLOCK",
-      "nazev": "Zlatý Prasátko",
-      "stupen": "15",
-      "alkohol": "",
-      "styl": "6,2ˇ%/ NEIPA (mosaic, citra)",
-      "dalsi": "CHROUST – Hesoyam 14°/6% Cold IPA (eclipse, krush, mosaic)",
-      "raw": "CLOCK – Zlatý Prasátko 15°/6,2ˇ%/35IBU NEIPA (mosaic, citra) //NEXT// CHROUST – Hesoyam 14°/6% Cold IPA (eclipse, krush, mosaic)"
+      "pivovar": "CHROUST",
+      "nazev": "Hesoyam",
+      "stupen": "14",
+      "alkohol": "6",
+      "styl": "Cold IPA (eclipse, krush, mosaic)",
+      "dalsi": "",
+      "raw": "CHROUST – Hesoyam 14°/6% Cold IPA (eclipse, krush, mosaic)"
     },
     {
       "pozice": 4,
