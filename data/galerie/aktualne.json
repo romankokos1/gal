@@ -1,7 +1,7 @@
 {
   "zdroj": "https://www.galeriepiva.cz/",
-  "zmeneno": "2026-12-09 22:31",
-  "metoda": "podle-obsahu",
+  "zmeneno": "2026-12-09 23:01",
+  "metoda": "nadpis",
   "piva": [
     {
       "pozice": 1,
@@ -15,13 +15,13 @@
     },
     {
       "pozice": 2,
-      "pivovar": "SKJUBRU",
-      "nazev": "Traffic Jam",
-      "stupen": "12",
-      "alkohol": "5.2",
-      "styl": "session NEIPA (rhapzody, krush, citra)",
-      "dalsi": "HOPPYDOG – Aussie 11°/4,7% Hazy APA (enigma, eclipse) //NEXT// MAZÁK – Dáreček 2026 12°/5,2% Modern DDH Pale Ale (strata, taiheke, eris)",
-      "raw": "SKJUBRU – Traffic Jam 12°/5,2% session NEIPA (rhapzody, krush, citra) //NEXT// HOPPYDOG – Aussie 11°/4,7% Hazy APA (enigma, eclipse) //NEXT// MAZÁK – Dáreček 2026 12°/5,2% Modern DDH Pale Ale (strata, taiheke, eris)"
+      "pivovar": "HOPPYDOG",
+      "nazev": "Aussie",
+      "stupen": "11",
+      "alkohol": "4.7",
+      "styl": "Hazy APA (enigma, eclipse)",
+      "dalsi": "MAZÁK – Dáreček 2026 12°/5,2% Modern DDH Pale Ale (strata, taiheke, eris)",
+      "raw": "HOPPYDOG – Aussie 11°/4,7% Hazy APA (enigma, eclipse) //NEXT// MAZÁK – Dáreček 2026 12°/5,2% Modern DDH Pale Ale (strata, taiheke, eris)"
     },
     {
       "pozice": 3,
