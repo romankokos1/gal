@@ -1,10 +1,10 @@
 {
   "zpusob_stazeni": "prohlizec",
-  "chyby_v_rade": 16,
+  "chyby_v_rade": 17,
   "posledni_kontrola": "2026-12-07",
   "metoda": "selektor",
   "pocet_piv": 6,
   "posledni_zmena": "2026-12-06 16:35",
-  "posledni_chyba": "2026-12-09 18:56",
-  "chyba": "Stránku se nepodařilo stáhnout: Page.content: Unable to retrieve content because the page is navigating and changing the content. (prohlizec)"
+  "posledni_chyba": "2026-12-09 20:59",
+  "chyba": "Stránku se nepodařilo stáhnout: prohlížeč dostal HTTP 401 (prohlizec)"
 }

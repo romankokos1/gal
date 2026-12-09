@@ -1,6 +1,6 @@
 {
   "zdroj": "https://www.sedmstupnu.cz/",
-  "zmeneno": "2026-12-08 18:14",
+  "zmeneno": "2026-12-09 20:59",
   "metoda": "selektor",
   "piva": [
     {
@@ -65,13 +65,13 @@
     },
     {
       "pozice": 7,
-      "pivovar": "Blud",
-      "nazev": "Snouflejk",
-      "stupen": "18",
-      "alkohol": "7.7",
-      "styl": "Double neipa",
+      "pivovar": "Frankies",
+      "nazev": "Sněhulák",
+      "stupen": "14",
+      "alkohol": "6",
+      "styl": "NEIPA",
       "dalsi": "",
-      "raw": "Blud | Snouflejk | Double neipa · 7,7 % ABV | 18°"
+      "raw": "Frankies | Sněhulák | NEIPA · 6 % ABV | 14°"
     },
     {
       "pozice": 8,
