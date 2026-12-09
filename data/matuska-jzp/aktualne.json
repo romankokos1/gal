@@ -1,6 +1,6 @@
 {
   "zdroj": "https://script.google.com/macros/s/AKfycbwjbw54JsFO2Vt_HA8qMqidmMJyxUVEwJyGm_aVaUxD1BQdGj9gWBogD4i3ZZL8ZxBo/exec",
-  "zmeneno": "2026-12-07 20:31",
+  "zmeneno": "2026-12-09 18:56",
   "metoda": "selektor",
   "piva": [
     {
@@ -35,13 +35,13 @@
     },
     {
       "pozice": 4,
-      "pivovar": "BOARD",
-      "nazev": "JÍZDA Z PIVA",
-      "stupen": "11",
-      "alkohol": "4.5",
-      "styl": "GOSE",
+      "pivovar": "VIK",
+      "nazev": "SOURPRISE!",
+      "stupen": "6",
+      "alkohol": "0.5",
+      "styl": "ALC. FREE SOUR ALE",
       "dalsi": "",
-      "raw": "BOARD: JÍZDA Z PIVA | GOSE | 11° | 4,5 %"
+      "raw": "VIK - SOURPRISE! | ALC. FREE SOUR ALE | 6° | 0,5 %"
     },
     {
       "pozice": 5,
@@ -55,13 +55,13 @@
     },
     {
       "pozice": 6,
-      "pivovar": "Matuška",
-      "nazev": "ADVENTNÍ FENIX # 2 FERRERO",
-      "stupen": "24",
-      "alkohol": "8.5",
-      "styl": "INFUSED IMPERIAL STOUT",
+      "pivovar": "BOARD",
+      "nazev": "JÍZDA Z PIVA",
+      "stupen": "11",
+      "alkohol": "4.5",
+      "styl": "GOSE",
       "dalsi": "",
-      "raw": "ADVENTNÍ FENIX # 2 FERRERO | INFUSED IMPERIAL STOUT | 24° | 8,5 %"
+      "raw": "BOARD: JÍZDA Z PIVA | GOSE | 11° | 4,5 %"
     },
     {
       "pozice": 7,

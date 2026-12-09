@@ -1,6 +1,6 @@
 {
   "zdroj": "https://nubeerbar.cz/online-menu",
-  "zmeneno": "2026-12-08 20:17",
+  "zmeneno": "2026-12-09 18:56",
   "metoda": "selektor",
   "piva": [
     {
@@ -55,13 +55,13 @@
     },
     {
       "pozice": 6,
-      "pivovar": "CLOCK",
-      "nazev": "NO IDLOS! WEST COAST IPA",
-      "stupen": "14",
-      "alkohol": "6.1",
-      "styl": "WEST COAST IPA",
+      "pivovar": "AGENT",
+      "nazev": "NEW YEAR MILKSHAKE IPA",
+      "stupen": "15",
+      "alkohol": "6.2",
+      "styl": "MILKSHAKE IPA",
       "dalsi": "",
-      "raw": "CLOCK NO IDLOS! WEST COAST IPA 14° | WEST COAST IPA | 6.1%"
+      "raw": "AGENT NEW YEAR MILKSHAKE IPA 15° | MILKSHAKE IPA | 6.2%"
     },
     {
       "pozice": 7,
@@ -75,13 +75,13 @@
     },
     {
       "pozice": 8,
-      "pivovar": "MORDYŘ",
-      "nazev": "NEIPA",
-      "stupen": "14",
-      "alkohol": "6.3",
-      "styl": "NEIPA",
+      "pivovar": "MAZAK",
+      "nazev": "TEMNÁ VIŠEŇ",
+      "stupen": "13",
+      "alkohol": "5.7",
+      "styl": "CHERRY SOUR",
       "dalsi": "",
-      "raw": "MORDYŘ NEIPA 14° | NEIPA | 6.3%"
+      "raw": "MAZAK TEMNÁ VIŠEŇ 13° | CHERRY SOUR | 5.7%"
     },
     {
       "pozice": 9,

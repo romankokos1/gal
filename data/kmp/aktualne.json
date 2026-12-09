@@ -1,6 +1,6 @@
 {
   "zdroj": "https://www.klubmalychpivovaru.cz/",
-  "zmeneno": "2026-12-08 14:11",
+  "zmeneno": "2026-12-09 18:56",
   "metoda": "selektor",
   "piva": [
     {
@@ -15,13 +15,13 @@
     },
     {
       "pozice": 2,
-      "pivovar": "",
-      "nazev": "Pivovarský dvůr Zvíkov",
+      "pivovar": "Mazák",
+      "nazev": "Extra hořká 11",
       "stupen": "11",
-      "alkohol": "4.9",
+      "alkohol": "4.3",
       "styl": "světlý ležák",
       "dalsi": "",
-      "raw": "Pivovarský dvůr Zvíkov, světlý ležák, 11° sv. nef., 4, 9% vol. Alc"
+      "raw": "Mazák - Extra hořká 11, světlý ležák, 11° sv. nef., 4, 3% vol. Alc, 44 IBU"
     },
     {
       "pozice": 3,
@@ -55,23 +55,23 @@
     },
     {
       "pozice": 6,
-      "pivovar": "The Barn Beer",
-      "nazev": "Love's Christmas Krush",
-      "stupen": "12",
-      "alkohol": "5.2",
-      "styl": "Cryo Fresh New England Pale Ale, 13°",
+      "pivovar": "Zhůřák",
+      "nazev": "Amarouny",
+      "stupen": "14",
+      "alkohol": "6.2",
+      "styl": "Hazy Kveik IPA",
       "dalsi": "",
-      "raw": "The Barn Beer - Love's Christmas Krush, Cryo Fresh New England Pale Ale, 12° sv. nef., 13° sv. nef., 5, 2% vol. Alc, 30 IBU"
+      "raw": "Zhůřák - Amarouny, Hazy Kveik IPA, 14° sv. nef., 6, 2% vol. Alc, 50 IBU"
     },
     {
       "pozice": 7,
-      "pivovar": "Uiltje Brewing Co.",
-      "nazev": "Dr. Raptor",
-      "stupen": "22",
-      "alkohol": "8.2",
-      "styl": "Double IPA",
+      "pivovar": "Brewdog (UK)",
+      "nazev": "Elvis Juice",
+      "stupen": "15",
+      "alkohol": "6.5",
+      "styl": "Grapefruit Infused IPA",
       "dalsi": "",
-      "raw": "Uiltje Brewing Co. - Dr. Raptor, Double IPA, 22° sv., 8, 2% vol. Alc"
+      "raw": "Brewdog (UK) - Elvis Juice, Grapefruit Infused IPA, 15° sv., 6, 5% vol. Alc"
     },
     {
       "pozice": 8,
@@ -85,13 +85,13 @@
     },
     {
       "pozice": 9,
-      "pivovar": "",
-      "nazev": "Potmehúd",
-      "stupen": "16",
-      "alkohol": "7.6",
-      "styl": "Weizenbock",
+      "pivovar": "Pivovarský dvůr Zvíkov",
+      "nazev": "Zvíkovský Rarášek",
+      "stupen": "11",
+      "alkohol": "4.9",
+      "styl": "pšeničné",
       "dalsi": "",
-      "raw": "Potmehúd, Weizenbock, 16° sv. nef., 7, 6% vol. Alc., 13 IBU"
+      "raw": "Pivovarský dvůr Zvíkov - Zvíkovský Rarášek, pšeničné, 11° sv. nef., 4, 9% vol. Alc"
     },
     {
       "pozice": 10,

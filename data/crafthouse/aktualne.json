@@ -1,6 +1,6 @@
 {
   "zdroj": "https://www.crafthouse.cz/en/",
-  "zmeneno": "2026-12-05 22:31",
+  "zmeneno": "2026-12-09 18:56",
   "metoda": "selektor",
   "piva": [
     {
@@ -165,13 +165,13 @@
     },
     {
       "pozice": 17,
-      "pivovar": "Brewnicorn",
-      "nazev": "Predátor",
+      "pivovar": "Mazák",
+      "nazev": "Rainbow of Death",
       "stupen": "",
-      "alkohol": "6.7",
+      "alkohol": "6.5",
       "styl": "IPA - American",
       "dalsi": "",
-      "raw": "Predátor | IPA - American | 6.7% ABV | Brewnicorn / CZ"
+      "raw": "Rainbow of Death | IPA - American | 6.5% ABV | Pivovar Mazák / CZ"
     },
     {
       "pozice": 18,

@@ -1,7 +1,7 @@
 {
   "zdroj": "https://www.galeriepiva.cz/",
-  "zmeneno": "2026-12-08 22:19",
-  "metoda": "nadpis",
+  "zmeneno": "2026-12-09 18:56",
+  "metoda": "podle-obsahu",
   "piva": [
     {
       "pozice": 1,
@@ -9,9 +9,9 @@
       "nazev": "The Napper",
       "stupen": "13",
       "alkohol": "5.6",
-      "styl": "světlý ležák (saaz, saaz shine)",
+      "styl": "světlý silný ležák (saaz, saaz shine)",
       "dalsi": "",
-      "raw": "SIBEERIA – The Napper 13°/5,6% světlý ležák (saaz, saaz shine)"
+      "raw": "SIBEERIA – The Napper 13°/5,6% světlý silný ležák (saaz, saaz shine)"
     },
     {
       "pozice": 2,
@@ -20,8 +20,8 @@
       "stupen": "12",
       "alkohol": "5.2",
       "styl": "session NEIPA (rhapzody, krush, citra)",
-      "dalsi": "",
-      "raw": "SKJUBRU – Traffic Jam 12°/5,2% session NEIPA (rhapzody, krush, citra)"
+      "dalsi": "HOPPYDOG – Aussie 11°/4,7% Hazy APA (enigma, eclipse) //NEXT// MAZÁK – Dáreček 2026 12°/5,2% Modern DDH Pale Ale (strata, taiheke, eris)",
+      "raw": "SKJUBRU – Traffic Jam 12°/5,2% session NEIPA (rhapzody, krush, citra) //NEXT// HOPPYDOG – Aussie 11°/4,7% Hazy APA (enigma, eclipse) //NEXT// MAZÁK – Dáreček 2026 12°/5,2% Modern DDH Pale Ale (strata, taiheke, eris)"
     },
     {
       "pozice": 3,
