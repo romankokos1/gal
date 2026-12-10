@@ -1,6 +1,6 @@
 {
   "zdroj": "https://nubeerbar.cz/online-menu",
-  "zmeneno": "2026-12-09 18:56",
+  "zmeneno": "2026-12-10 08:39",
   "metoda": "selektor",
   "piva": [
     {
@@ -85,13 +85,13 @@
     },
     {
       "pozice": 9,
-      "pivovar": "RAVEN",
-      "nazev": "MERRY HAZY CHRISTMAS",
-      "stupen": "15",
-      "alkohol": "7",
-      "styl": "NEIPA",
+      "pivovar": "PERMON",
+      "nazev": "WINTER ALE",
+      "stupen": "13",
+      "alkohol": "5.5",
+      "styl": "APA",
       "dalsi": "",
-      "raw": "RAVEN MERRY HAZY CHRISTMAS 15° | NEIPA | 7%"
+      "raw": "PERMON WINTER ALE 13° | APA | 5.5%"
     },
     {
       "pozice": 10,

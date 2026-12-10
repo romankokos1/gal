@@ -1,6 +1,6 @@
 {
   "zdroj": "https://maltworm.cz/dnes-na-cepu/",
-  "zmeneno": "2026-12-09 18:56",
+  "zmeneno": "2026-12-10 08:39",
   "metoda": "selektor",
   "piva": [
     {
@@ -35,16 +35,6 @@
     },
     {
       "pozice": 4,
-      "pivovar": "Čestmír",
-      "nazev": "Harakore",
-      "stupen": "12",
-      "alkohol": "5",
-      "styl": "American Pale Ale",
-      "dalsi": "",
-      "raw": "Čestmír Harakore | American Pale Ale | 12° | 5% | Čestmír"
-    },
-    {
-      "pozice": 5,
       "pivovar": "Twinberg",
       "nazev": "Fríďa",
       "stupen": "11",
@@ -54,7 +44,7 @@
       "raw": "Twinberg Fríďa | New England Pale Ale | 11° | 4,8% | Twinberg"
     },
     {
-      "pozice": 6,
+      "pozice": 5,
       "pivovar": "Pivečka",
       "nazev": "Cascade IPA",
       "stupen": "15",
@@ -64,7 +54,7 @@
       "raw": "Pivečka Cascade IPA | American IPA | 15° | 6,3% | Pivečka"
     },
     {
-      "pozice": 7,
+      "pozice": 6,
       "pivovar": "Brewnicorn",
       "nazev": "Hop´n´Drift",
       "stupen": "17",
@@ -74,7 +64,7 @@
       "raw": "Brewnicorn Hop´n´Drift | New England IPA | 17° | 7,1% | Brewnicorn"
     },
     {
-      "pozice": 8,
+      "pozice": 7,
       "pivovar": "JBM Brew Lab",
       "nazev": "The Ballad Of Me And My Friends",
       "stupen": "12",
@@ -84,7 +74,7 @@
       "raw": "JBM The Ballad Of Me And My Friends | Apple, Blueberry & Nuts Sour Ale | 12° | 4,9% | JBM Brew Lab"
     },
     {
-      "pozice": 9,
+      "pozice": 8,
       "pivovar": "JBM Brew Lab",
       "nazev": "Witch BOC Brew",
       "stupen": "12",
@@ -94,7 +84,7 @@
       "raw": "JBM Witch BOC Brew | Mango, Maracuja, Ananas & Chilli Sour Ale | 12° | 4,9% | JBM Brew Lab"
     },
     {
-      "pozice": 10,
+      "pozice": 9,
       "pivovar": "Cobolis/volt",
       "nazev": "Vodič",
       "stupen": "",
@@ -104,7 +94,7 @@
       "raw": "Cobolis & Volt Vodič | Alcohol Free American Pale Ale | ° | 0,5% | Cobolis/volt"
     },
     {
-      "pozice": 11,
+      "pozice": 10,
       "pivovar": "Rojc",
       "nazev": "Svařák",
       "stupen": "12",
@@ -114,7 +104,7 @@
       "raw": "Rojc Svařák | Flavoured American Pale Ale | 12° | 5,5% | Rojc"
     },
     {
-      "pozice": 12,
+      "pozice": 11,
       "pivovar": "Sibeeria",
       "nazev": "Triple Milkshake IPA",
       "stupen": "20",
@@ -124,7 +114,7 @@
       "raw": "Sibeeria Triple Milkshake IPA | Milkshake IPA | 20° | 8% | Sibeeria"
     },
     {
-      "pozice": 13,
+      "pozice": 12,
       "pivovar": "Salama Brewing Company",
       "nazev": "Shock And Horror",
       "stupen": "18",
@@ -134,7 +124,7 @@
       "raw": "Salama Shock And Horror | Double NEIPA | 18° | 8% | Salama Brewing Company"
     },
     {
-      "pozice": 14,
+      "pozice": 13,
       "pivovar": "Van Honsebrouck",
       "nazev": "Kasteel Rouge",
       "stupen": "18",
@@ -144,7 +134,7 @@
       "raw": "Van Honsebrouck Kasteel Rouge | Belgian Strong Dark Ale/Kriek | 18° | 8% | Van Honsebrouck"
     },
     {
-      "pozice": 15,
+      "pozice": 14,
       "pivovar": "Johannes Cyder",
       "nazev": "Demi Sec",
       "stupen": "",
