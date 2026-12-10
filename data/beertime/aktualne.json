@@ -1,6 +1,6 @@
 {
   "zdroj": "https://www.beertime.pub/",
-  "zmeneno": "2026-12-08 20:17",
+  "zmeneno": "2026-12-10 18:48",
   "metoda": "selektor",
   "piva": [
     {
@@ -15,13 +15,13 @@
     },
     {
       "pozice": 2,
-      "pivovar": "KROČEHLAVY",
-      "nazev": "Kladenské Světlé",
-      "stupen": "10",
-      "alkohol": "4.2",
+      "pivovar": "BŘEZÍ KOZA",
+      "nazev": "Original",
+      "stupen": "11.7",
+      "alkohol": "4.6",
       "styl": "Světlý ležák",
       "dalsi": "",
-      "raw": "KROČEHLAVY | Kladenské Světlé | Světlý ležák 10°, Alc. 4,2%, IBU 31"
+      "raw": "BŘEZÍ KOZA | Original | Světlý ležák 11,7°, Alc. 4,6%, IBU 35"
     },
     {
       "pozice": 3,

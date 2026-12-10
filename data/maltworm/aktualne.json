@@ -1,6 +1,6 @@
 {
   "zdroj": "https://maltworm.cz/dnes-na-cepu/",
-  "zmeneno": "2026-12-10 16:47",
+  "zmeneno": "2026-12-10 18:48",
   "metoda": "selektor",
   "piva": [
     {
@@ -15,13 +15,13 @@
     },
     {
       "pozice": 2,
-      "pivovar": "Clock",
-      "nazev": "Hektor",
-      "stupen": "10",
-      "alkohol": "4",
-      "styl": "Pale Lager",
+      "pivovar": "Chroust",
+      "nazev": "Světlé",
+      "stupen": "11",
+      "alkohol": "5.1",
+      "styl": "Czech Pale Lager",
       "dalsi": "",
-      "raw": "Clock Hektor | Pale Lager | 10° | 4% | Clock"
+      "raw": "Chroust Světlé | Czech Pale Lager | 11° | 5,1% | Chroust"
     },
     {
       "pozice": 3,
@@ -45,13 +45,13 @@
     },
     {
       "pozice": 5,
-      "pivovar": "Twinberg",
-      "nazev": "Fríďa",
-      "stupen": "11",
-      "alkohol": "4.8",
+      "pivovar": "Haksna",
+      "nazev": "Hazy Harvest",
+      "stupen": "12",
+      "alkohol": "5.2",
       "styl": "New England Pale Ale",
       "dalsi": "",
-      "raw": "Twinberg Fríďa | New England Pale Ale | 11° | 4,8% | Twinberg"
+      "raw": "Haksna Hazy Harvest | New England Pale Ale | 12° | 5,2% | Haksna"
     },
     {
       "pozice": 6,
@@ -75,23 +75,23 @@
     },
     {
       "pozice": 8,
-      "pivovar": "JBM Brew Lab",
-      "nazev": "The Ballad Of Me And My Friends",
-      "stupen": "12",
-      "alkohol": "4.9",
-      "styl": "Apple, Blueberry & Nuts Sour Ale",
+      "pivovar": "JBM Brew Lab/AnOttter One",
+      "nazev": "Sourcery: Mule",
+      "stupen": "13",
+      "alkohol": "5.3",
+      "styl": "Lime & Ginger Sour Ale",
       "dalsi": "",
-      "raw": "JBM The Ballad Of Me And My Friends | Apple, Blueberry & Nuts Sour Ale | 12° | 4,9% | JBM Brew Lab"
+      "raw": "JBM Sourcery: Mule | Lime & Ginger Sour Ale | 13° | 5,3% | JBM Brew Lab/AnOttter One"
     },
     {
       "pozice": 9,
-      "pivovar": "JBM Brew Lab",
-      "nazev": "Witch BOC Brew",
-      "stupen": "12",
-      "alkohol": "4.9",
-      "styl": "Mango, Maracuja, Ananas & Chilli Sour Ale",
+      "pivovar": "JBM Brew Lab/AnOttter One",
+      "nazev": "LabOttery #3",
+      "stupen": "11",
+      "alkohol": "4.5",
+      "styl": "Mango, Banana, Maracuja & Coconut Sour Ale",
       "dalsi": "",
-      "raw": "JBM Witch BOC Brew | Mango, Maracuja, Ananas & Chilli Sour Ale | 12° | 4,9% | JBM Brew Lab"
+      "raw": "JBM LabOttery #3 | Mango, Banana, Maracuja & Coconut Sour Ale | 11° | 4,5% | JBM Brew Lab/AnOttter One"
     },
     {
       "pozice": 10,

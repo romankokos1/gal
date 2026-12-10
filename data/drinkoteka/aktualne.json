@@ -1,6 +1,6 @@
 {
   "zdroj": "https://drinkoteka.cz/",
-  "zmeneno": "2026-12-09 18:56",
+  "zmeneno": "2026-12-10 18:48",
   "metoda": "selektor",
   "piva": [
     {
@@ -66,12 +66,12 @@
     {
       "pozice": 7,
       "pivovar": "Verdant",
-      "nazev": "When Myth And Science Agree",
+      "nazev": "When Myth & Science Agree",
       "stupen": "",
       "alkohol": "5.2",
-      "styl": "Hazy IPA",
+      "styl": "NEIPA",
       "dalsi": "",
-      "raw": "When Myth And Science Agree | Hazy IPA · 5.2% | Verdant"
+      "raw": "When Myth & Science Agree | NEIPA · 5.2% | Verdant"
     },
     {
       "pozice": 8,

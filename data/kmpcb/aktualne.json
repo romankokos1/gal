@@ -1,6 +1,6 @@
 {
   "zdroj": "https://www.kmpcb.cz/",
-  "zmeneno": "2026-12-09 18:56",
+  "zmeneno": "2026-12-10 18:48",
   "metoda": "selektor",
   "piva": [
     {
@@ -25,6 +25,16 @@
     },
     {
       "pozice": 3,
+      "pivovar": "Hulvát",
+      "nazev": "ležák",
+      "stupen": "11",
+      "alkohol": "",
+      "styl": "Ležák",
+      "dalsi": "",
+      "raw": "-> Hulvát ležák 11° sv.nef."
+    },
+    {
+      "pozice": 4,
       "pivovar": "Jílovice",
       "nazev": "ležák",
       "stupen": "11",
@@ -34,7 +44,7 @@
       "raw": "Jílovice ležák 11° sv.nef."
     },
     {
-      "pozice": 4,
+      "pozice": 5,
       "pivovar": "Habakuk",
       "nazev": "IPL",
       "stupen": "11",
@@ -44,7 +54,7 @@
       "raw": "Habakuk IPL 11° sv.nef. (Comet, Mosaic)"
     },
     {
-      "pozice": 5,
+      "pozice": 6,
       "pivovar": "Studánky",
       "nazev": "ŠPÁCA",
       "stupen": "12",
@@ -54,16 +64,6 @@
       "raw": "Studánky ŠPÁCA 12° sv.nef."
     },
     {
-      "pozice": 6,
-      "pivovar": "Pioneer",
-      "nazev": "PRSKAVKA",
-      "stupen": "12",
-      "alkohol": "",
-      "styl": "NZ",
-      "dalsi": "",
-      "raw": "Pioneer PRSKAVKA 12° NZ sv.nef."
-    },
-    {
       "pozice": 7,
       "pivovar": "Kynšperský ZAJÍC",
       "nazev": "Kynšperský ZAJÍC 12°",
@@ -71,7 +71,7 @@
       "alkohol": "",
       "styl": "",
       "dalsi": "",
-      "raw": "-> Kynšperský ZAJÍC 12° sv.nef."
+      "raw": "Kynšperský ZAJÍC 12° sv.nef."
     },
     {
       "pozice": 8,
@@ -155,16 +155,26 @@
     },
     {
       "pozice": 16,
-      "pivovar": "Čestmír",
-      "nazev": "SOUR ALE",
-      "stupen": "12",
+      "pivovar": "Č.Potoka",
+      "nazev": "Cloud Scanner",
+      "stupen": "15",
       "alkohol": "",
-      "styl": "(Pink Guava, Maracuja)",
+      "styl": "",
       "dalsi": "",
-      "raw": "Čestmír SOUR ALE 12° (Pink Guava, Maracuja)"
+      "raw": "-> Č.Potoka Cloud Scanner 15°"
     },
     {
       "pozice": 17,
+      "pivovar": "Obora",
+      "nazev": "Philadelphia SOUR",
+      "stupen": "12",
+      "alkohol": "",
+      "styl": "(Malina)",
+      "dalsi": "",
+      "raw": "Obora Philadelphia SOUR 12° (Malina)"
+    },
+    {
+      "pozice": 18,
       "pivovar": "Sibeeria/Teenage",
       "nazev": "Ensemble Pastry Sour ALE",
       "stupen": "",
@@ -174,7 +184,7 @@
       "raw": "Sibeeria/Teenage Ensemble Pastry Sour ALE 6%Alc. (Curry, Mango, Banana)"
     },
     {
-      "pozice": 18,
+      "pozice": 19,
       "pivovar": "FunkyFluid",
       "nazev": "Gelato: Guilty Pleasure",
       "stupen": "",
@@ -184,7 +194,7 @@
       "raw": "FunkyFluid Gelato: Guilty Pleasure 5,5%Alc. Pastry SOUR (PL)"
     },
     {
-      "pozice": 19,
+      "pozice": 20,
       "pivovar": "Delirium",
       "nazev": "RED",
       "stupen": "",
@@ -194,17 +204,17 @@
       "raw": "Delirium RED 8%Alc. (BELGIE - VIŠEŇ)"
     },
     {
-      "pozice": 20,
-      "pivovar": "Hákův",
-      "nazev": "pivovar STOUT Šalvěj",
-      "stupen": "14",
+      "pozice": 21,
+      "pivovar": "Mazák",
+      "nazev": "VÁNOČNÍ STOUT",
+      "stupen": "16",
       "alkohol": "",
       "styl": "",
       "dalsi": "",
-      "raw": "Hákův pivovar STOUT Šalvěj 14°"
+      "raw": "Mazák VÁNOČNÍ STOUT 16°"
     },
     {
-      "pozice": 21,
+      "pozice": 22,
       "pivovar": "Postřižiny",
       "nazev": "NYKOLA Grep",
       "stupen": "",
