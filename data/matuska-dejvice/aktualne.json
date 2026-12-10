@@ -1,6 +1,6 @@
 {
   "zdroj": "https://script.google.com/macros/s/AKfycbxr-NJuTt9ujr3HV01EbTPsczwLapK1ej_BzNaODyn9Jotj3iE_LzBcKvrsjbzV0kI/exec",
-  "zmeneno": "2026-12-09 18:56",
+  "zmeneno": "2026-12-10 14:44",
   "metoda": "selektor",
   "piva": [
     {
@@ -16,12 +16,12 @@
     {
       "pozice": 2,
       "pivovar": "Matuška",
-      "nazev": "WET HOP",
-      "stupen": "13",
-      "alkohol": "5.5",
-      "styl": "LAGER",
+      "nazev": "ŽEMLOVKA",
+      "stupen": "17",
+      "alkohol": "6.3",
+      "styl": "SOUR ALE",
       "dalsi": "",
-      "raw": "WET HOP | LAGER | 13° | 5,5 %"
+      "raw": "ŽEMLOVKA | SOUR ALE | 17° | 6,3 %"
     },
     {
       "pozice": 3,
@@ -36,12 +36,12 @@
     {
       "pozice": 4,
       "pivovar": "Matuška",
-      "nazev": "ŽEMLOVKA",
-      "stupen": "17",
-      "alkohol": "6.3",
-      "styl": "SOUR ALE",
+      "nazev": "FLORIDA",
+      "stupen": "10",
+      "alkohol": "4.2",
+      "styl": "PALE ALE",
       "dalsi": "",
-      "raw": "ŽEMLOVKA | SOUR ALE | 17° | 6,3 %"
+      "raw": "FLORIDA | PALE ALE | 10° | 4,2 %"
     },
     {
       "pozice": 5,
