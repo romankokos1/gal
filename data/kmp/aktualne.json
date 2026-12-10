@@ -1,6 +1,6 @@
 {
   "zdroj": "https://www.klubmalychpivovaru.cz/",
-  "zmeneno": "2026-12-10 10:41",
+  "zmeneno": "2026-12-10 20:50",
   "metoda": "selektor",
   "piva": [
     {
@@ -75,13 +75,13 @@
     },
     {
       "pozice": 8,
-      "pivovar": "Sibeeria",
-      "nazev": "Glynnis",
+      "pivovar": "MADCAT",
+      "nazev": "Cyber Cat",
       "stupen": "11",
-      "alkohol": "4.3",
-      "styl": "Gluten-free Session IPA",
+      "alkohol": "5",
+      "styl": "American Pale Ale",
       "dalsi": "",
-      "raw": "Sibeeria - Glynnis, Gluten-free Session IPA, 11° sv. nef., 4, 3% vol. Alc"
+      "raw": "MADCAT - Cyber Cat, American Pale Ale, 11° sv. nef., 5% vol. Alc"
     },
     {
       "pozice": 9,

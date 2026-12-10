@@ -1,6 +1,6 @@
 {
   "zdroj": "https://drinkoteka.cz/",
-  "zmeneno": "2026-12-10 18:48",
+  "zmeneno": "2026-12-10 20:50",
   "metoda": "selektor",
   "piva": [
     {
@@ -76,16 +76,6 @@
     {
       "pozice": 8,
       "pivovar": "",
-      "nazev": "Pilsner",
-      "stupen": "",
-      "alkohol": "5.0",
-      "styl": "",
-      "dalsi": "",
-      "raw": "Pilsner | 5.0%"
-    },
-    {
-      "pozice": 9,
-      "pivovar": "",
       "nazev": "Bourbon Barrel Aged Stout",
       "stupen": "",
       "alkohol": "13.5",
@@ -94,7 +84,7 @@
       "raw": "Bourbon Barrel Aged Stout | 13.5%"
     },
     {
-      "pozice": 10,
+      "pozice": 9,
       "pivovar": "Wild Creatures",
       "nazev": "Cuvee 2023",
       "stupen": "",

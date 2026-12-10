@@ -1,6 +1,6 @@
 {
   "zdroj": "https://www.sedmstupnu.cz/",
-  "zmeneno": "2026-12-09 20:59",
+  "zmeneno": "2026-12-10 20:50",
   "metoda": "selektor",
   "piva": [
     {
@@ -25,13 +25,13 @@
     },
     {
       "pozice": 3,
-      "pivovar": "Pioneer",
-      "nazev": "Lunapark",
+      "pivovar": "Vik",
+      "nazev": "Cloudy Session",
       "stupen": "12",
-      "alkohol": "5",
-      "styl": "New Zealand Lager",
+      "alkohol": "4.8",
+      "styl": "Hazy Pale Ale",
       "dalsi": "",
-      "raw": "Pioneer | Lunapark | New Zealand Lager · 5 % ABV | 12°"
+      "raw": "Vik | Cloudy Session | Hazy Pale Ale · 4,8 % ABV | 12°"
     },
     {
       "pozice": 4,
