@@ -1,6 +1,6 @@
 {
   "zdroj": "https://www.klubmalychpivovaru.cz/",
-  "zmeneno": "2026-12-09 18:56",
+  "zmeneno": "2026-12-10 10:41",
   "metoda": "selektor",
   "piva": [
     {
@@ -76,12 +76,12 @@
     {
       "pozice": 8,
       "pivovar": "Sibeeria",
-      "nazev": "Liquid Luck",
+      "nazev": "Glynnis",
       "stupen": "11",
       "alkohol": "4.3",
-      "styl": "American Pale Ale",
+      "styl": "Gluten-free Session IPA",
       "dalsi": "",
-      "raw": "Sibeeria - Liquid Luck, American Pale Ale, 11° sv. nef., 4, 3% vol. Alc"
+      "raw": "Sibeeria - Glynnis, Gluten-free Session IPA, 11° sv. nef., 4, 3% vol. Alc"
     },
     {
       "pozice": 9,

@@ -1,6 +1,6 @@
 {
   "zdroj": "https://beerspotprague.cz/beer-list/",
-  "zmeneno": "2026-12-05 18:27",
+  "zmeneno": "2026-12-10 10:41",
   "metoda": "selektor",
   "piva": [
     {
@@ -66,12 +66,12 @@
     {
       "pozice": 7,
       "pivovar": "Chroust",
-      "nazev": "Štědrá Westka",
+      "nazev": "Štědrá IPA (2025)",
       "stupen": "",
-      "alkohol": "6",
-      "styl": "IPA - American",
+      "alkohol": "4.3",
+      "styl": "IPA - Session",
       "dalsi": "",
-      "raw": "Štědrá Westka | IPA - American | 6% ABV | Chroust"
+      "raw": "Štědrá IPA (2025) | IPA - Session | 4.3% ABV | Chroust"
     },
     {
       "pozice": 8,
