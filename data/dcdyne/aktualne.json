@@ -1,6 +1,6 @@
 {
   "zdroj": "https://dcdyne.com/",
-  "zmeneno": "2026-12-08 00:37",
+  "zmeneno": "2026-12-10 22:53",
   "metoda": "selektor",
   "piva": [
     {
@@ -15,23 +15,23 @@
     },
     {
       "pozice": 2,
-      "pivovar": "Twinberg",
-      "nazev": "Černý rybíz + borůvka + malina SOUR",
+      "pivovar": "",
+      "nazev": "Mad Cat - angrešt sour",
       "stupen": "",
       "alkohol": "",
       "styl": "",
       "dalsi": "",
-      "raw": "Černý rybíz + borůvka + malina SOUR (Twinberg)"
+      "raw": "Mad Cat - angrešt sour"
     },
     {
       "pozice": 3,
-      "pivovar": "Vinohradský pivovar",
-      "nazev": "Hazy Galaxy Session IPA",
-      "stupen": "",
+      "pivovar": "Clock",
+      "nazev": "Tmavý ležák",
+      "stupen": "12",
       "alkohol": "",
       "styl": "",
       "dalsi": "",
-      "raw": "Hazy Galaxy Session IPA (Vinohradský pivovar)"
+      "raw": "Tmavý ležák 12° (Clock)"
     },
     {
       "pozice": 4,

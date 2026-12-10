@@ -1,6 +1,6 @@
 {
   "zdroj": "https://beerspotprague.cz/beer-list/",
-  "zmeneno": "2026-12-10 10:41",
+  "zmeneno": "2026-12-10 22:53",
   "metoda": "selektor",
   "piva": [
     {
@@ -25,13 +25,13 @@
     },
     {
       "pozice": 3,
-      "pivovar": "Sibeeria",
-      "nazev": "One Festival",
+      "pivovar": "Chroust",
+      "nazev": "You Shall Not Pils 2",
       "stupen": "",
-      "alkohol": "5.3",
-      "styl": "Pilsner - Other",
+      "alkohol": "5.2",
+      "styl": "Lager - Pale",
       "dalsi": "",
-      "raw": "One Festival | Pilsner - Other | 5.3% ABV | Sibeeria Brewery"
+      "raw": "You Shall Not Pils 2 | Lager - Pale | 5.2% ABV | Chroust"
     },
     {
       "pozice": 4,

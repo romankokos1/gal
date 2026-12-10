@@ -1,6 +1,6 @@
 {
   "zdroj": "https://www.sedmstupnu.cz/",
-  "zmeneno": "2026-12-10 20:50",
+  "zmeneno": "2026-12-10 22:53",
   "metoda": "selektor",
   "piva": [
     {
@@ -35,13 +35,13 @@
     },
     {
       "pozice": 4,
-      "pivovar": "Nozib",
-      "nazev": "Casablanca",
-      "stupen": "10",
-      "alkohol": "4.7",
-      "styl": "New Zealand Pale Ale",
+      "pivovar": "Mad Cat",
+      "nazev": "Mosaic a tak..",
+      "stupen": "12",
+      "alkohol": "5.2",
+      "styl": "APA",
       "dalsi": "",
-      "raw": "Nozib | Casablanca | New Zealand Pale Ale · 4,7 % ABV | 10°"
+      "raw": "Mad Cat | Mosaic a tak.. | APA · 5,2 % ABV | 12°"
     },
     {
       "pozice": 5,
@@ -55,13 +55,13 @@
     },
     {
       "pozice": 6,
-      "pivovar": "Nozib",
-      "nazev": "Silent Night",
-      "stupen": "14",
-      "alkohol": "6",
-      "styl": "West Coast IPA",
+      "pivovar": "Vik",
+      "nazev": "Down The Rabbit Hole",
+      "stupen": "31",
+      "alkohol": "11.1",
+      "styl": "Imperial Stout",
       "dalsi": "",
-      "raw": "Nozib | Silent Night | West Coast IPA · 6 % ABV | 14°"
+      "raw": "Vik | Down The Rabbit Hole | Imperial Stout · 11,1 % ABV | 31°"
     },
     {
       "pozice": 7,

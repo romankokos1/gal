@@ -1,6 +1,6 @@
 {
   "zdroj": "https://www.crafthouse.cz/en/",
-  "zmeneno": "2026-12-09 23:01",
+  "zmeneno": "2026-12-10 22:53",
   "metoda": "selektor",
   "piva": [
     {
@@ -135,13 +135,13 @@
     },
     {
       "pozice": 14,
-      "pivovar": "Obora",
-      "nazev": "Ale NE",
+      "pivovar": "nomu brew co.",
+      "nazev": "flow",
       "stupen": "",
-      "alkohol": "5",
+      "alkohol": "6.3",
       "styl": "IPA - New England / Hazy",
       "dalsi": "",
-      "raw": "Ale NE | IPA - New England / Hazy | 5% ABV | Pivovar Obora / CZ"
+      "raw": "flow | IPA - New England / Hazy | 6.3% ABV | nomu brew co. / CZ"
     },
     {
       "pozice": 15,
