@@ -1,17 +1,17 @@
 {
   "zdroj": "https://www.galeriepiva.cz/",
-  "zmeneno": "2026-12-11 21:57",
+  "zmeneno": "2026-12-11 22:29",
   "metoda": "nadpis",
   "piva": [
     {
       "pozice": 1,
-      "pivovar": "MAZÁK",
-      "nazev": "Bojanowitz",
-      "stupen": "12",
-      "alkohol": "5",
+      "pivovar": "",
+      "nazev": "MORDÝŘ",
+      "stupen": "11",
+      "alkohol": "4.6",
       "styl": "světlý ležák",
       "dalsi": "",
-      "raw": "MAZÁK – Bojanowitz 12°/5% světlý ležák"
+      "raw": "MORDÝŘ 11°/4,6% světlý ležák"
     },
     {
       "pozice": 2,
