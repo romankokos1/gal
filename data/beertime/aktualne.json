@@ -1,6 +1,6 @@
 {
   "zdroj": "https://www.beertime.pub/",
-  "zmeneno": "2026-12-10 18:48",
+  "zmeneno": "2026-12-11 21:57",
   "metoda": "selektor",
   "piva": [
     {
@@ -75,13 +75,13 @@
     },
     {
       "pozice": 8,
-      "pivovar": "MAZÁK",
-      "nazev": "Vánoční Punch",
-      "stupen": "12",
-      "alkohol": "6.2",
-      "styl": "Vánoční Gose",
+      "pivovar": "RAVEN",
+      "nazev": "Belgian Christmas",
+      "stupen": "21",
+      "alkohol": "9",
+      "styl": "Spiced Trippel",
       "dalsi": "",
-      "raw": "MAZÁK | Vánoční Punch | Vánoční Gose 12°, Alc. 6,2%"
+      "raw": "RAVEN | Belgian Christmas | Spiced Trippel 21°, Alc. 9%"
     },
     {
       "pozice": 9,

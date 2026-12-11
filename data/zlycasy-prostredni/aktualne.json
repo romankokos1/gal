@@ -1,6 +1,6 @@
 {
   "zdroj": "https://zlycasy.eu/section:prostredni-bar",
-  "zmeneno": "2026-12-09 18:56",
+  "zmeneno": "2026-12-11 21:57",
   "metoda": "selektor",
   "piva": [
     {
@@ -25,16 +25,6 @@
     },
     {
       "pozice": 3,
-      "pivovar": "Lomnice",
-      "nazev": "Sour Cherry Gose",
-      "stupen": "12",
-      "alkohol": "",
-      "styl": "Ovocný kyseláč s přídavkem sole",
-      "dalsi": "",
-      "raw": "Lomnice Sour Cherry Gose 12° | Ovocný kyseláč s přídavkem sole | 0,3l"
-    },
-    {
-      "pozice": 4,
       "pivovar": "Bad Flash",
       "nazev": "Mini Boss NEIPA",
       "stupen": "9",
@@ -44,7 +34,7 @@
       "raw": "Bad Flash Mini Boss NEIPA 9° | NEIPA | 0,4l"
     },
     {
-      "pozice": 5,
+      "pozice": 4,
       "pivovar": "Bad Flash",
       "nazev": "Bikini Ale",
       "stupen": "11",
@@ -54,7 +44,7 @@
       "raw": "Bad Flash Bikini Ale 11° | Session Pale Ale"
     },
     {
-      "pozice": 6,
+      "pozice": 5,
       "pivovar": "Permon",
       "nazev": "Tropical Fruit Sour",
       "stupen": "",
@@ -64,7 +54,7 @@
       "raw": "Permon Tropical Fruit Sour | Kettle sour ale | 0,3l"
     },
     {
-      "pozice": 7,
+      "pozice": 6,
       "pivovar": "Zvíkovský",
       "nazev": "Rarášek pšeničné",
       "stupen": "11",
@@ -74,7 +64,7 @@
       "raw": "Zvíkovský Rarášek 11° pšeničné"
     },
     {
-      "pozice": 8,
+      "pozice": 7,
       "pivovar": "Bad Flash",
       "nazev": "Summer Sadness",
       "stupen": "10",
@@ -84,7 +74,7 @@
       "raw": "Bad Flash Summer Sadness 10° | Pale Ale"
     },
     {
-      "pozice": 9,
+      "pozice": 8,
       "pivovar": "Rebel",
       "nazev": "Hořká Světlý ležák",
       "stupen": "11",
@@ -94,7 +84,7 @@
       "raw": "Rebel Hořká 11° Světlý ležák"
     },
     {
-      "pozice": 10,
+      "pozice": 9,
       "pivovar": "Budvar",
       "nazev": "Tmavý ležák",
       "stupen": "12",
@@ -104,7 +94,7 @@
       "raw": "Budvar Tmavý ležák 12°"
     },
     {
-      "pozice": 11,
+      "pozice": 10,
       "pivovar": "Budvar",
       "nazev": "33 ležák",
       "stupen": "11",
@@ -114,14 +104,24 @@
       "raw": "Budvar 33 ležák 11° | Světlý ležák"
     },
     {
-      "pozice": 12,
-      "pivovar": "Zvíkovská",
-      "nazev": "Zlatá Labuť",
-      "stupen": "11",
+      "pozice": 11,
+      "pivovar": "Bad Flash",
+      "nazev": "Staročeská Stupická",
+      "stupen": "12",
       "alkohol": "",
-      "styl": "Světlý ležák",
+      "styl": "světlý ležák",
       "dalsi": "",
-      "raw": "Zvíkovská Zlatá Labuť 11° | Světlý ležák"
+      "raw": "Bad Flash Staročeská Stupická 12° | světlý ležák"
+    },
+    {
+      "pozice": 12,
+      "pivovar": "Bad Flash",
+      "nazev": "Cascade APA",
+      "stupen": "12",
+      "alkohol": "",
+      "styl": "American Pale Ale",
+      "dalsi": "",
+      "raw": "Bad Flash Cascade APA 12° | American Pale Ale"
     }
   ]
 }

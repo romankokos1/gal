@@ -1,6 +1,6 @@
 {
   "zdroj": "https://maltworm.cz/dnes-na-cepu/",
-  "zmeneno": "2026-12-11 00:55",
+  "zmeneno": "2026-12-11 21:57",
   "metoda": "selektor",
   "piva": [
     {
@@ -15,33 +15,33 @@
     },
     {
       "pozice": 2,
-      "pivovar": "Chroust",
-      "nazev": "Světlé",
-      "stupen": "11",
-      "alkohol": "5.1",
+      "pivovar": "Kamenice nad Lipou",
+      "nazev": "Kamenická 10",
+      "stupen": "10.5",
+      "alkohol": "4.2",
       "styl": "Czech Pale Lager",
       "dalsi": "",
-      "raw": "Chroust Světlé | Czech Pale Lager | 11° | 5,1% | Chroust"
+      "raw": "Kamenická 10 | Czech Pale Lager | 10.5° | 4,2% | Kamenice nad Lipou"
     },
     {
       "pozice": 3,
-      "pivovar": "Sibeeria",
-      "nazev": "The Napper",
-      "stupen": "13",
-      "alkohol": "5.5",
-      "styl": "Czech Pale Lager",
+      "pivovar": "Bad Flash",
+      "nazev": "Citra IPL",
+      "stupen": "12",
+      "alkohol": "5",
+      "styl": "India Pale Lager",
       "dalsi": "",
-      "raw": "Sibeeria The Napper | Czech Pale Lager | 13° | 5,5% | Sibeeria"
+      "raw": "Bad Flash Citra IPL | India Pale Lager | 12° | 5% | Bad Flash"
     },
     {
       "pozice": 4,
-      "pivovar": "Matuška",
-      "nazev": "California",
-      "stupen": "12.5",
-      "alkohol": "5.1",
+      "pivovar": "Obora",
+      "nazev": "Sunny APA",
+      "stupen": "11.6",
+      "alkohol": "4.8",
       "styl": "American Pale Ale",
       "dalsi": "",
-      "raw": "Matuška California | American Pale Ale | 12.5° | 5,1% | Matuška"
+      "raw": "Obora Sunny APA | American Pale Ale | 11.6° | 4,8% | Obora"
     },
     {
       "pozice": 5,
@@ -95,13 +95,13 @@
     },
     {
       "pozice": 10,
-      "pivovar": "Cobolis/volt",
-      "nazev": "Vodič",
-      "stupen": "",
+      "pivovar": "Clock",
+      "nazev": "Krystus",
+      "stupen": "7",
       "alkohol": "0.5",
-      "styl": "Alcohol Free American Pale Ale",
+      "styl": "Non-Alcoholic New England IPA",
       "dalsi": "",
-      "raw": "Cobolis & Volt Vodič | Alcohol Free American Pale Ale | ° | 0,5% | Cobolis/volt"
+      "raw": "Clock Krystus | Non-Alcoholic New England IPA | 7° | 0,5% | Clock"
     },
     {
       "pozice": 11,
@@ -125,13 +125,13 @@
     },
     {
       "pozice": 13,
-      "pivovar": "Salama Brewing Company",
-      "nazev": "Shock And Horror",
-      "stupen": "18",
-      "alkohol": "8",
-      "styl": "Double NEIPA",
+      "pivovar": "Bad Flash",
+      "nazev": "Torpid Mind",
+      "stupen": "24",
+      "alkohol": "9.2",
+      "styl": "Imperial Stout",
       "dalsi": "",
-      "raw": "Salama Shock And Horror | Double NEIPA | 18° | 8% | Salama Brewing Company"
+      "raw": "Bad Flash Torpid Mind | Imperial Stout | 24° | 9,2% | Bad Flash"
     },
     {
       "pozice": 14,
@@ -152,6 +152,16 @@
       "styl": "Cider",
       "dalsi": "",
       "raw": "Johannes Cyder Demi Sec | Cider | ° | 7% | Johannes Cyder"
+    },
+    {
+      "pozice": 16,
+      "pivovar": "Bad Flash/Van Honsebrouck",
+      "nazev": "Namrdávák",
+      "stupen": "21",
+      "alkohol": "8.6",
+      "styl": "Imperial Stout/Kriek",
+      "dalsi": "",
+      "raw": "Bad Flash/Van Honsebrouck Namrdávák | Imperial Stout/Kriek | 21° | 8,6% | Bad Flash/Van Honsebrouck"
     }
   ]
 }

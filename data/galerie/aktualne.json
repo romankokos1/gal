@@ -1,37 +1,37 @@
 {
   "zdroj": "https://www.galeriepiva.cz/",
-  "zmeneno": "2026-12-10 19:20",
+  "zmeneno": "2026-12-11 21:57",
   "metoda": "nadpis",
   "piva": [
     {
       "pozice": 1,
-      "pivovar": "CHROUST",
-      "nazev": "Světlé",
-      "stupen": "11",
-      "alkohol": "5.1",
-      "styl": "světlý silný ležák",
+      "pivovar": "MAZÁK",
+      "nazev": "Bojanowitz",
+      "stupen": "12",
+      "alkohol": "5",
+      "styl": "světlý ležák",
       "dalsi": "",
-      "raw": "CHROUST – Světlé 11°/5,1% světlý silný ležák"
+      "raw": "MAZÁK – Bojanowitz 12°/5% světlý ležák"
     },
     {
       "pozice": 2,
-      "pivovar": "HOPPYDOG",
-      "nazev": "Aussie",
-      "stupen": "11",
-      "alkohol": "4.7",
-      "styl": "Hazy APA (enigma, eclipse)",
+      "pivovar": "ZICHOVEC",
+      "nazev": "Robin na Grepu",
+      "stupen": "12",
+      "alkohol": "5.1",
+      "styl": "APA infuzovaná grepem",
       "dalsi": "MAZÁK – Dáreček 2026 12°/5,2% Modern DDH Pale Ale (strata, taiheke, eris)",
-      "raw": "HOPPYDOG – Aussie 11°/4,7% Hazy APA (enigma, eclipse) //NEXT// MAZÁK – Dáreček 2026 12°/5,2% Modern DDH Pale Ale (strata, taiheke, eris)"
+      "raw": "ZICHOVEC – Robin na Grepu 12°/5,1% APA infuzovaná grepem //NEXT// MAZÁK – Dáreček 2026 12°/5,2% Modern DDH Pale Ale (strata, taiheke, eris)"
     },
     {
       "pozice": 3,
-      "pivovar": "CHROUST",
-      "nazev": "Hesoyam",
+      "pivovar": "PACOV & RAVEN",
+      "nazev": "Midwest IPA",
       "stupen": "14",
-      "alkohol": "6",
-      "styl": "Cold IPA (eclipse, krush, mosaic)",
+      "alkohol": "6.4",
+      "styl": "American IPA (dolcita, cascade, simcoe)",
       "dalsi": "",
-      "raw": "CHROUST – Hesoyam 14°/6% Cold IPA (eclipse, krush, mosaic)"
+      "raw": "PACOV & RAVEN – Midwest IPA 14°/6,4% American IPA (dolcita, cascade, simcoe)"
     },
     {
       "pozice": 4,
@@ -45,13 +45,13 @@
     },
     {
       "pozice": 5,
-      "pivovar": "ZICHOVEC",
-      "nazev": "Like A Štrůdl",
-      "stupen": "13",
-      "alkohol": "5.6",
-      "styl": "kyseláč s jablkem, skořicí a Rózinkou !LAKTÓZA!",
+      "pivovar": "ČESTMÍR",
+      "nazev": "Vanoční Sour",
+      "stupen": "12",
+      "alkohol": "5",
+      "styl": "kyseláč s pomerančema skořicí",
       "dalsi": "",
-      "raw": "ZICHOVEC – Like A Štrůdl 13°/5,6% kyseláč s jablkem, skořicí a Rózinkou !LAKTÓZA!"
+      "raw": "ČESTMÍR – Vanoční Sour 12°/5% kyseláč s pomerančema skořicí"
     }
   ]
 }

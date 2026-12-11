@@ -1,6 +1,6 @@
 {
   "zdroj": "https://drinkoteka.cz/",
-  "zmeneno": "2026-12-10 20:50",
+  "zmeneno": "2026-12-11 21:57",
   "metoda": "selektor",
   "piva": [
     {
@@ -16,52 +16,52 @@
     {
       "pozice": 2,
       "pivovar": "ZICHOVEC",
-      "nazev": "Too Cold To Handle 14",
+      "nazev": "Too Cold To Handle",
       "stupen": "",
       "alkohol": "6.5",
-      "styl": "IPA - Cold",
+      "styl": "Cold IPA",
       "dalsi": "",
-      "raw": "Too Cold To Handle 14 | IPA - Cold · 6.5% | ZICHOVEC"
+      "raw": "Too Cold To Handle | Cold IPA · 6.5% | ZICHOVEC"
     },
     {
       "pozice": 3,
-      "pivovar": "",
-      "nazev": "Spicy Mango X Pineapple",
+      "pivovar": "Ārpus",
+      "nazev": "Apricot X Mango Fruited Gose",
       "stupen": "",
       "alkohol": "4.5",
       "styl": "Fruited Gose",
       "dalsi": "",
-      "raw": "Spicy Mango X Pineapple | Fruited Gose · 4.5%"
+      "raw": "Apricot X Mango Fruited Gose | Fruited Gose · 4.5% | Ārpus"
     },
     {
       "pozice": 4,
-      "pivovar": "",
-      "nazev": "Cherry X Mango X Banana",
+      "pivovar": "Vault City",
+      "nazev": "Apple Maple Pecan",
       "stupen": "",
-      "alkohol": "4.5",
-      "styl": "Smoothie Sour",
+      "alkohol": "8.0",
+      "styl": "Imperial Pastry Sour",
       "dalsi": "",
-      "raw": "Cherry X Mango X Banana | Smoothie Sour · 4.5%"
+      "raw": "Apple Maple Pecan | Imperial Pastry Sour · 8.0% | Vault City"
     },
     {
       "pozice": 5,
       "pivovar": "NOZIB",
-      "nazev": "HAZY RHAPZODY",
+      "nazev": "SILENT NIGHT",
       "stupen": "",
-      "alkohol": "5.7",
-      "styl": "New Zealand IPA",
+      "alkohol": "6.0",
+      "styl": "West Coast IPA",
       "dalsi": "",
-      "raw": "HAZY RHAPZODY | New Zealand IPA · 5.7% | NOZIB"
+      "raw": "SILENT NIGHT | West Coast IPA · 6.0% | NOZIB"
     },
     {
       "pozice": 6,
-      "pivovar": "",
-      "nazev": "Hand-Selected Cryo Citra X Cryo Mosaic",
+      "pivovar": "Piggy",
+      "nazev": "Primitiv Haze",
       "stupen": "",
-      "alkohol": "6.5",
-      "styl": "New England IPA",
+      "alkohol": "6.0",
+      "styl": "Hazy IPA",
       "dalsi": "",
-      "raw": "Hand-Selected Cryo Citra X Cryo Mosaic | New England IPA · 6.5%"
+      "raw": "Primitiv Haze | Hazy IPA · 6.0% | Piggy"
     },
     {
       "pozice": 7,

@@ -1,6 +1,6 @@
 {
   "zdroj": "https://script.google.com/macros/s/AKfycbwjbw54JsFO2Vt_HA8qMqidmMJyxUVEwJyGm_aVaUxD1BQdGj9gWBogD4i3ZZL8ZxBo/exec",
-  "zmeneno": "2026-12-09 18:56",
+  "zmeneno": "2026-12-11 21:57",
   "metoda": "selektor",
   "piva": [
     {
@@ -15,13 +15,13 @@
     },
     {
       "pozice": 2,
-      "pivovar": "Matuška",
-      "nazev": "ČERT",
-      "stupen": "11",
-      "alkohol": "4.9",
-      "styl": "STOUT",
+      "pivovar": "CLOCK",
+      "nazev": "KRYSTUS",
+      "stupen": "7",
+      "alkohol": "0.5",
+      "styl": "ALCOHOL FREE IPA",
       "dalsi": "",
-      "raw": "ČERT | STOUT | 11° | 4,9 %"
+      "raw": "CLOCK - KRYSTUS | ALCOHOL FREE IPA | 7° | 0,5 %"
     },
     {
       "pozice": 3,
@@ -35,13 +35,13 @@
     },
     {
       "pozice": 4,
-      "pivovar": "VIK",
-      "nazev": "SOURPRISE!",
-      "stupen": "6",
-      "alkohol": "0.5",
-      "styl": "ALC. FREE SOUR ALE",
+      "pivovar": "Matuška",
+      "nazev": "ČERT",
+      "stupen": "11",
+      "alkohol": "4.9",
+      "styl": "STOUT",
       "dalsi": "",
-      "raw": "VIK - SOURPRISE! | ALC. FREE SOUR ALE | 6° | 0,5 %"
+      "raw": "ČERT | STOUT | 11° | 4,9 %"
     },
     {
       "pozice": 5,
@@ -55,13 +55,13 @@
     },
     {
       "pozice": 6,
-      "pivovar": "BOARD",
-      "nazev": "JÍZDA Z PIVA",
-      "stupen": "11",
-      "alkohol": "4.5",
-      "styl": "GOSE",
+      "pivovar": "Matuška",
+      "nazev": "ŽEMLOVKA",
+      "stupen": "17",
+      "alkohol": "6.3",
+      "styl": "PASTRY SOUR ALE",
       "dalsi": "",
-      "raw": "BOARD: JÍZDA Z PIVA | GOSE | 11° | 4,5 %"
+      "raw": "ŽEMLOVKA | PASTRY SOUR ALE | 17° | 6,3 %"
     },
     {
       "pozice": 7,

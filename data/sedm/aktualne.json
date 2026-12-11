@@ -1,27 +1,27 @@
 {
   "zdroj": "https://www.sedmstupnu.cz/",
-  "zmeneno": "2026-12-10 22:53",
+  "zmeneno": "2026-12-11 21:57",
   "metoda": "selektor",
   "piva": [
     {
       "pozice": 1,
-      "pivovar": "Vik",
-      "nazev": "Start Me Up",
-      "stupen": "12",
-      "alkohol": "5",
+      "pivovar": "Blud",
+      "nazev": "Lágr",
+      "stupen": "11",
+      "alkohol": "4.7",
       "styl": "Lager",
       "dalsi": "",
-      "raw": "Vik | Start Me Up | Lager · 5 % ABV | 12°"
+      "raw": "Blud | Lágr | Lager · 4,7 % ABV | 11°"
     },
     {
       "pozice": 2,
-      "pivovar": "Chroust",
-      "nazev": "Ice Tea Sour",
-      "stupen": "11",
-      "alkohol": "4.5",
+      "pivovar": "Nozib",
+      "nazev": "Winter Harvest",
+      "stupen": "13",
+      "alkohol": "5.5",
       "styl": "Sour",
       "dalsi": "",
-      "raw": "Chroust | Ice Tea Sour | Sour · 4,5 % ABV | 11°"
+      "raw": "Nozib | Winter Harvest | Sour · 5,5 % ABV | 13°"
     },
     {
       "pozice": 3,
@@ -75,13 +75,13 @@
     },
     {
       "pozice": 8,
-      "pivovar": "Castellum",
-      "nazev": "Řepa, Hruška, Balsamico",
-      "stupen": "11",
-      "alkohol": "4.7",
-      "styl": "Sour",
+      "pivovar": "Blud",
+      "nazev": "Crispy Džus",
+      "stupen": "14",
+      "alkohol": "6.3",
+      "styl": "West Coast IPA",
       "dalsi": "",
-      "raw": "Castellum | Řepa, Hruška, Balsamico | Sour · 4,7 % ABV | 11°"
+      "raw": "Blud | Crispy Džus | West Coast IPA · 6,3 % ABV | 14°"
     }
   ]
 }
