@@ -1,6 +1,6 @@
 {
   "zdroj": "https://beerspotprague.cz/beer-list/",
-  "zmeneno": "2026-12-12 12:10",
+  "zmeneno": "2026-12-12 18:16",
   "metoda": "selektor",
   "piva": [
     {
@@ -15,13 +15,13 @@
     },
     {
       "pozice": 2,
-      "pivovar": "Vinohradský pivovar",
-      "nazev": "Jantarová 13",
+      "pivovar": "Horymír",
+      "nazev": "Vánoční Ležák 12",
       "stupen": "",
-      "alkohol": "4.9",
-      "styl": "Lager - Polotmavé (Czech Amber)",
+      "alkohol": "4.3",
+      "styl": "Light Lager",
       "dalsi": "",
-      "raw": "Jantarová 13 | Lager - Polotmavé (Czech Amber) | 4.9% ABV | Vinohradský pivovar"
+      "raw": "Vánoční Ležák 12 | Light Lager | 4.3% ABV | Horymír"
     },
     {
       "pozice": 3,

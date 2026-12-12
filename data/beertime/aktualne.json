@@ -1,6 +1,6 @@
 {
   "zdroj": "https://www.beertime.pub/",
-  "zmeneno": "2026-12-12 16:14",
+  "zmeneno": "2026-12-12 18:16",
   "metoda": "selektor",
   "piva": [
     {
@@ -125,13 +125,13 @@
     },
     {
       "pozice": 13,
-      "pivovar": "BARN",
+      "pivovar": "THE BARN BEER",
       "nazev": "Love‘s Christmas Krush",
       "stupen": "13",
       "alkohol": "5.2",
       "styl": "Cryo Fresh N.E.P.A.",
       "dalsi": "",
-      "raw": "BARN | Love‘s Christmas Krush | Cryo Fresh N.E.P.A. 13°, Alc. 5,2%, IBU 30"
+      "raw": "THE BARN BEER | Love‘s Christmas Krush | Cryo Fresh N.E.P.A. 13°, Alc. 5,2%, IBU 30"
     },
     {
       "pozice": 14,
