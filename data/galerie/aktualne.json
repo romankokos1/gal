@@ -1,6 +1,6 @@
 {
   "zdroj": "https://www.galeriepiva.cz/",
-  "zmeneno": "2026-12-12 17:16",
+  "zmeneno": "2026-12-12 19:18",
   "metoda": "nadpis",
   "piva": [
     {
@@ -35,13 +35,13 @@
     },
     {
       "pozice": 4,
-      "pivovar": "SIBEERIA",
-      "nazev": "The Sock Giver",
-      "stupen": "16",
-      "alkohol": "6",
-      "styl": "Porter",
+      "pivovar": "CHROUST",
+      "nazev": "Anežka",
+      "stupen": "22",
+      "alkohol": "10.1",
+      "styl": "Triple NEIPA",
       "dalsi": "",
-      "raw": "SIBEERIA – The Sock Giver 16°/6% Porter"
+      "raw": "CHROUST – Anežka 22°/10,1% Triple NEIPA"
     },
     {
       "pozice": 5,
