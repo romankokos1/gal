@@ -1,6 +1,6 @@
 {
   "zdroj": "https://www.galeriepiva.cz/",
-  "zmeneno": "2026-12-12 13:42",
+  "zmeneno": "2026-12-12 17:16",
   "metoda": "nadpis",
   "piva": [
     {
@@ -25,13 +25,13 @@
     },
     {
       "pozice": 3,
-      "pivovar": "PACOV & RAVEN",
-      "nazev": "Midwest IPA",
+      "pivovar": "ZICHOVEC",
+      "nazev": "To cold to handle",
       "stupen": "14",
-      "alkohol": "6.4",
-      "styl": "American IPA (dolcita, cascade, simcoe)",
+      "alkohol": "6.5",
+      "styl": "Cold IPA",
       "dalsi": "",
-      "raw": "PACOV & RAVEN – Midwest IPA 14°/6,4% American IPA (dolcita, cascade, simcoe)"
+      "raw": "ZICHOVEC – To cold to handle 14°/6,5% Cold IPA"
     },
     {
       "pozice": 4,
