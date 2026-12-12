@@ -1,6 +1,6 @@
 {
   "zdroj": "https://www.crafthouse.cz/en/",
-  "zmeneno": "2026-12-12 18:16",
+  "zmeneno": "2026-12-12 20:18",
   "metoda": "selektor",
   "piva": [
     {
@@ -45,6 +45,26 @@
     },
     {
       "pozice": 5,
+      "pivovar": "The Barn Beer Co.",
+      "nazev": "Gosebump's Winter Wonderland",
+      "stupen": "",
+      "alkohol": "6.3",
+      "styl": "Sour - Smoothie / Pastry",
+      "dalsi": "",
+      "raw": "Gosebump's Winter Wonderland | Sour - Smoothie / Pastry | 6.3% ABV | The Barn Beer Co. / CZ"
+    },
+    {
+      "pozice": 6,
+      "pivovar": "SomPivo",
+      "nazev": "Kyiv Mule",
+      "stupen": "",
+      "alkohol": "7",
+      "styl": "Sour - Other Gose",
+      "dalsi": "",
+      "raw": "Kyiv Mule | Sour - Other Gose | 7% ABV | SomPivo / SK"
+    },
+    {
+      "pozice": 7,
       "pivovar": "Volt",
       "nazev": "Senzor",
       "stupen": "",
@@ -54,7 +74,7 @@
       "raw": "Senzor | IPA - Cold | 6.2% ABV | Pivovar Volt / CZ"
     },
     {
-      "pozice": 6,
+      "pozice": 8,
       "pivovar": "Clock",
       "nazev": "Twist",
       "stupen": "",
@@ -64,17 +84,27 @@
       "raw": "Twist | IPA - Red | 5.8% ABV | Pivovar Clock / CZ"
     },
     {
-      "pozice": 7,
-      "pivovar": "Potmehúd",
-      "nazev": "Hop Frontier",
+      "pozice": 9,
+      "pivovar": "Vik",
+      "nazev": "Cloudy Session",
       "stupen": "",
-      "alkohol": "6.5",
-      "styl": "IPA - American",
+      "alkohol": "4.8",
+      "styl": "Pale Ale - New England / Hazy",
       "dalsi": "",
-      "raw": "Hop Frontier | IPA - American | 6.5% ABV | Pivovar Potmehúd / CZ"
+      "raw": "Cloudy Session | Pale Ale - New England / Hazy | 4.8% ABV | Pivovar Vik / CZ"
     },
     {
-      "pozice": 8,
+      "pozice": 10,
+      "pivovar": "Chroust",
+      "nazev": "HESOYAM",
+      "stupen": "",
+      "alkohol": "6",
+      "styl": "IPA - Cold",
+      "dalsi": "",
+      "raw": "HESOYAM | IPA - Cold | 6% ABV | Chroust / CZ"
+    },
+    {
+      "pozice": 11,
       "pivovar": "ZICHOVEC",
       "nazev": "Robin na Grepu 12",
       "stupen": "",
@@ -84,7 +114,7 @@
       "raw": "Robin na Grepu 12 | Pale Ale - American | 5.1% ABV | Pivovar ZICHOVEC / CZ"
     },
     {
-      "pozice": 9,
+      "pozice": 12,
       "pivovar": "Čestmír",
       "nazev": "IPA Stereo Lab (Krush/Mosaic)",
       "stupen": "13",
@@ -94,7 +124,17 @@
       "raw": "IPA 13° Stereo Lab (Krush/Mosaic) | IPA - Other | 5.5% ABV | Pivovar Čestmír / CZ"
     },
     {
-      "pozice": 10,
+      "pozice": 13,
+      "pivovar": "Potmehúd",
+      "nazev": "Weizenbock",
+      "stupen": "",
+      "alkohol": "7.3",
+      "styl": "Bock - Weizenbock",
+      "dalsi": "",
+      "raw": "Weizenbock | Bock - Weizenbock | 7.3% ABV | Pivovar Potmehúd /"
+    },
+    {
+      "pozice": 14,
       "pivovar": "nomu brew co.",
       "nazev": "flow",
       "stupen": "",
@@ -104,7 +144,7 @@
       "raw": "flow | IPA - New England / Hazy | 6.3% ABV | nomu brew co. / CZ"
     },
     {
-      "pozice": 11,
+      "pozice": 15,
       "pivovar": "ZICHOVEC",
       "nazev": "Nectar of Happiness 17",
       "stupen": "",
@@ -114,7 +154,7 @@
       "raw": "Nectar of Happiness 17 | IPA - New England / Hazy | 7% ABV | Pivovar ZICHOVEC / CZ"
     },
     {
-      "pozice": 12,
+      "pozice": 16,
       "pivovar": "Sibeeria",
       "nazev": "Smoke Lady",
       "stupen": "",
@@ -124,7 +164,7 @@
       "raw": "Smoke Lady | Rauchbier | 5.5% ABV | Sibeeria Brewery / CZ"
     },
     {
-      "pozice": 13,
+      "pozice": 17,
       "pivovar": "Mazák",
       "nazev": "Rainbow of Death",
       "stupen": "",
@@ -134,7 +174,7 @@
       "raw": "Rainbow of Death | IPA - American | 6.5% ABV | Pivovar Mazák / CZ"
     },
     {
-      "pozice": 14,
+      "pozice": 18,
       "pivovar": "Brewnicorn",
       "nazev": "U Krbu",
       "stupen": "",
@@ -144,7 +184,7 @@
       "raw": "U Krbu | Red Ale - Imperial / Double | 8% ABV | Brewnicorn / CZ"
     },
     {
-      "pozice": 15,
+      "pozice": 19,
       "pivovar": "Volt",
       "nazev": "Blackout",
       "stupen": "",
@@ -154,7 +194,7 @@
       "raw": "Blackout | Stout - Irish Dry | 6.5% ABV | Pivovar Volt / CZ"
     },
     {
-      "pozice": 16,
+      "pozice": 20,
       "pivovar": "Raven",
       "nazev": "Belgian Xmas",
       "stupen": "",
@@ -164,7 +204,7 @@
       "raw": "Belgian Xmas | Belgian Tripel | 9% ABV | Pivovar Raven / CZ"
     },
     {
-      "pozice": 17,
+      "pozice": 21,
       "pivovar": "Brouwerij De Brabandere",
       "nazev": "Petrus Red",
       "stupen": "",
@@ -174,7 +214,7 @@
       "raw": "Petrus Red | Fruit Beer | 8.5% ABV | Brouwerij De Brabandere / BE"
     },
     {
-      "pozice": 18,
+      "pozice": 22,
       "pivovar": "Cobolis",
       "nazev": "Meč Světla",
       "stupen": "24",
