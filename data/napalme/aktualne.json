@@ -1,6 +1,6 @@
 {
   "zdroj": "https://www.facebook.com/barnapalme/",
-  "zmeneno": "2026-12-08 13:03",
+  "zmeneno": "2026-12-11 12:13",
   "metoda": "rucne",
   "piva": [
     {
@@ -25,26 +25,46 @@
     },
     {
       "pozice": 3,
-      "pivovar": "SQBRU",
-      "nazev": "APA 810",
-      "stupen": "11",
+      "pivovar": "Nozib",
+      "nazev": "Casablanca",
+      "stupen": "10",
       "alkohol": "",
-      "styl": "",
+      "styl": "New Zealand Pale Ale",
       "dalsi": "",
-      "raw": "SQBRU APA 810  11"
+      "raw": "Nozib Casablanca New Zealand Pale Ale 10"
     },
     {
       "pozice": 4,
-      "pivovar": "Ovipistán",
-      "nazev": "Kandidát",
-      "stupen": "12",
+      "pivovar": "Napalmě",
+      "nazev": "Krém Béčko bezlepkový NZ Cream Ale11",
+      "stupen": "",
       "alkohol": "",
-      "styl": "IPL",
+      "styl": "",
       "dalsi": "",
-      "raw": "Ovipistán Kandidát IPL 12"
+      "raw": "Napalmě Krém Béčko bezlepkový NZ Cream Ale11"
     },
     {
       "pozice": 5,
+      "pivovar": "Ovipistán",
+      "nazev": "Premiér",
+      "stupen": "11",
+      "alkohol": "",
+      "styl": "světlý ležák",
+      "dalsi": "",
+      "raw": "Ovipistán Premiér světlý ležák 11"
+    },
+    {
+      "pozice": 6,
+      "pivovar": "Mazák",
+      "nazev": "Ekuanok",
+      "stupen": "11",
+      "alkohol": "",
+      "styl": "IPL",
+      "dalsi": "",
+      "raw": "Mazák Ekuanok IPL 11"
+    },
+    {
+      "pozice": 7,
       "pivovar": "Napalmě",
       "nazev": "Cannabis",
       "stupen": "12",
@@ -54,34 +74,14 @@
       "raw": "Napalmě Cannabis Gose 12"
     },
     {
-      "pozice": 6,
-      "pivovar": "Clock",
-      "nazev": "Vánoční ležák American Ambler",
-      "stupen": "13",
-      "alkohol": "",
-      "styl": "Lager",
-      "dalsi": "",
-      "raw": "Clock Vánoční ležák American Ambler Lager 13"
-    },
-    {
-      "pozice": 7,
-      "pivovar": "MadCat",
-      "nazev": "Drunk Reindeer",
-      "stupen": "13",
-      "alkohol": "",
-      "styl": "Amber Ale",
-      "dalsi": "",
-      "raw": "MadCat Drunk Reindeer Amber Ale 13"
-    },
-    {
       "pozice": 8,
-      "pivovar": "Chroust",
-      "nazev": "Glögg",
+      "pivovar": "Falkon",
+      "nazev": "Hruška",
       "stupen": "14",
       "alkohol": "",
-      "styl": "Sour",
+      "styl": "Gose",
       "dalsi": "",
-      "raw": "Chroust Glögg Sour 14"
+      "raw": "Falkon Hruška Gose 14"
     },
     {
       "pozice": 9,
@@ -95,23 +95,23 @@
     },
     {
       "pozice": 10,
-      "pivovar": "Fenek",
-      "nazev": "Side Effect",
-      "stupen": "15",
-      "alkohol": "",
-      "styl": "NEIPA",
-      "dalsi": "",
-      "raw": "Fenek Side Effect NEIPA 15"
-    },
-    {
-      "pozice": 11,
       "pivovar": "To Øl",
-      "nazev": "( Dánsko ) Palm Fiction",
+      "nazev": "( Dánsko) Palm Fiction",
       "stupen": "15",
       "alkohol": "",
       "styl": "American IPA",
       "dalsi": "",
-      "raw": "To Øl ( Dánsko ) Palm Fiction American IPA 15"
+      "raw": "To Øl ( Dánsko) Palm Fiction American IPA 15"
+    },
+    {
+      "pozice": 11,
+      "pivovar": "Černý potoka",
+      "nazev": "Cloud Scanner",
+      "stupen": "15",
+      "alkohol": "",
+      "styl": "NEIPA",
+      "dalsi": "",
+      "raw": "Černý potoka Cloud Scanner NEIPA 15"
     },
     {
       "pozice": 12,

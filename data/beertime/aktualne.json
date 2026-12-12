@@ -1,6 +1,6 @@
 {
   "zdroj": "https://www.beertime.pub/",
-  "zmeneno": "2026-12-11 21:57",
+  "zmeneno": "2026-12-12 12:10",
   "metoda": "selektor",
   "piva": [
     {
@@ -95,13 +95,13 @@
     },
     {
       "pozice": 10,
-      "pivovar": "MADCAT",
-      "nazev": "Cherry Poppyns",
-      "stupen": "13",
-      "alkohol": "4.5",
-      "styl": "Višňový Sour Ale",
+      "pivovar": "CHROUST",
+      "nazev": "Glögg",
+      "stupen": "14",
+      "alkohol": "5.5",
+      "styl": "Spiced Fruit Sour",
       "dalsi": "",
-      "raw": "MADCAT | Cherry Poppyns | Višňový Sour Ale 13°, Alc. 4,5%"
+      "raw": "CHROUST | Glögg | Spiced Fruit Sour 14°, Alc. 5,5%"
     },
     {
       "pozice": 11,

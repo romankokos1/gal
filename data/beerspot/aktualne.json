@@ -1,17 +1,17 @@
 {
   "zdroj": "https://beerspotprague.cz/beer-list/",
-  "zmeneno": "2026-12-10 22:53",
+  "zmeneno": "2026-12-12 12:10",
   "metoda": "selektor",
   "piva": [
     {
       "pozice": 1,
-      "pivovar": "Kladno Kročehlavy",
-      "nazev": "Kladenské světlé",
+      "pivovar": "JungBerg",
+      "nazev": "300 Kurven",
       "stupen": "10",
-      "alkohol": "4.2",
-      "styl": "Lager - Světlé (Czech Pale)",
+      "alkohol": "4.1",
+      "styl": "Pilsner - Czech",
       "dalsi": "",
-      "raw": "Kladenské světlé 10° | Lager - Světlé (Czech Pale) | 4.2% ABV | Pivovar Kladno Kročehlavy"
+      "raw": "300 Kurven 10° | Pilsner - Czech | 4.1% ABV | Pivovar JungBerg"
     },
     {
       "pozice": 2,

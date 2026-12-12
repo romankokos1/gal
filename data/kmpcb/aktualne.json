@@ -1,6 +1,6 @@
 {
   "zdroj": "https://www.kmpcb.cz/",
-  "zmeneno": "2026-12-11 21:57",
+  "zmeneno": "2026-12-12 12:10",
   "metoda": "selektor",
   "piva": [
     {
@@ -75,36 +75,26 @@
     },
     {
       "pozice": 8,
-      "pivovar": "Postřižiny",
-      "nazev": "Něžný BARBAR",
+      "pivovar": "Studánky",
+      "nazev": "JIŘINA",
       "stupen": "13",
       "alkohol": "",
-      "styl": "polotmavé",
+      "styl": "",
       "dalsi": "",
-      "raw": "Postřižiny Něžný BARBAR 13° polotmavé"
+      "raw": "Studánky JIŘINA 13° polotm.nef."
     },
     {
       "pozice": 9,
-      "pivovar": "Maisel's",
-      "nazev": "Weisse",
-      "stupen": "12",
-      "alkohol": "",
-      "styl": "pšeničné",
-      "dalsi": "",
-      "raw": "Maisel's Weisse 12° pšeničné"
-    },
-    {
-      "pozice": 10,
       "pivovar": "Cobolis",
       "nazev": "Bavorský inkvizitor XIII",
       "stupen": "13",
       "alkohol": "",
       "styl": "pšeničné",
       "dalsi": "",
-      "raw": "-> Cobolis Bavorský inkvizitor XIII 13° pšeničné"
+      "raw": "Cobolis Bavorský inkvizitor XIII 13° pšeničné"
     },
     {
-      "pozice": 11,
+      "pozice": 10,
       "pivovar": "Kocour",
       "nazev": "SUMEČEK",
       "stupen": "11",
@@ -114,7 +104,7 @@
       "raw": "Kocour SUMEČEK 11° APA"
     },
     {
-      "pozice": 12,
+      "pozice": 11,
       "pivovar": "Raven",
       "nazev": "SKY APA",
       "stupen": "12",
@@ -124,27 +114,27 @@
       "raw": "Raven SKY APA 12°"
     },
     {
-      "pozice": 13,
-      "pivovar": "Brewnicorn",
-      "nazev": "NEIONSLIDER",
-      "stupen": "14",
+      "pozice": 12,
+      "pivovar": "Sibeeria",
+      "nazev": "The Regifter",
+      "stupen": "12",
       "alkohol": "",
-      "styl": "Cold IPA",
+      "styl": "Session IPA",
       "dalsi": "",
-      "raw": "Brewnicorn NEIONSLIDER 14° Cold IPA"
+      "raw": "Sibeeria The Regifter 12° Session IPA"
     },
     {
-      "pozice": 14,
+      "pozice": 13,
       "pivovar": "Č.Potoka",
-      "nazev": "Cloud Scanner",
+      "nazev": "Cloud Scanner NEIPA",
       "stupen": "15",
       "alkohol": "",
       "styl": "(Azacca/Motueka)",
       "dalsi": "",
-      "raw": "Č.Potoka Cloud Scanner 15° (Azacca/Motueka)"
+      "raw": "Č.Potoka Cloud Scanner NEIPA 15° (Azacca/Motueka)"
     },
     {
-      "pozice": 15,
+      "pozice": 14,
       "pivovar": "Obora",
       "nazev": "Philadelphia SOUR",
       "stupen": "12",
@@ -154,7 +144,7 @@
       "raw": "Obora Philadelphia SOUR 12° (Malina)"
     },
     {
-      "pozice": 16,
+      "pozice": 15,
       "pivovar": "Sibeeria/Teenage",
       "nazev": "Ensemble Pastry Sour ALE",
       "stupen": "",
@@ -164,7 +154,7 @@
       "raw": "Sibeeria/Teenage Ensemble Pastry Sour ALE 6%Alc. (Curry, Mango, Banana)"
     },
     {
-      "pozice": 17,
+      "pozice": 16,
       "pivovar": "FunkyFluid",
       "nazev": "Gelato: Guilty Pleasure",
       "stupen": "",
@@ -174,7 +164,7 @@
       "raw": "FunkyFluid Gelato: Guilty Pleasure 5,5%Alc. Pastry SOUR (PL)"
     },
     {
-      "pozice": 18,
+      "pozice": 17,
       "pivovar": "Delirium",
       "nazev": "RED",
       "stupen": "",
@@ -184,7 +174,7 @@
       "raw": "Delirium RED 8%Alc. (BELGIE - VIŠEŇ)"
     },
     {
-      "pozice": 19,
+      "pozice": 18,
       "pivovar": "Mazák",
       "nazev": "VÁNOČNÍ STOUT",
       "stupen": "16",
@@ -194,7 +184,7 @@
       "raw": "Mazák VÁNOČNÍ STOUT 16°"
     },
     {
-      "pozice": 20,
+      "pozice": 19,
       "pivovar": "Postřižiny",
       "nazev": "NYKOLA Grep",
       "stupen": "",
