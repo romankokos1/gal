@@ -1,6 +1,6 @@
 {
   "zdroj": "https://drinkoteka.cz/",
-  "zmeneno": "2026-12-11 21:57",
+  "zmeneno": "2026-12-12 14:12",
   "metoda": "selektor",
   "piva": [
     {
@@ -25,13 +25,13 @@
     },
     {
       "pozice": 3,
-      "pivovar": "Ārpus",
-      "nazev": "Apricot X Mango Fruited Gose",
+      "pivovar": "",
+      "nazev": "Tropical Ice Cream",
       "stupen": "",
       "alkohol": "4.5",
-      "styl": "Fruited Gose",
+      "styl": "Smoothie Sour",
       "dalsi": "",
-      "raw": "Apricot X Mango Fruited Gose | Fruited Gose · 4.5% | Ārpus"
+      "raw": "Tropical Ice Cream | Smoothie Sour · 4.5%"
     },
     {
       "pozice": 4,

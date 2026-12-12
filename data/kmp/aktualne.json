@@ -1,6 +1,6 @@
 {
   "zdroj": "https://www.klubmalychpivovaru.cz/",
-  "zmeneno": "2026-12-11 21:57",
+  "zmeneno": "2026-12-12 14:12",
   "metoda": "selektor",
   "piva": [
     {
@@ -55,13 +55,13 @@
     },
     {
       "pozice": 6,
-      "pivovar": "Zhůřák",
-      "nazev": "Amarouny",
-      "stupen": "14",
-      "alkohol": "6.2",
-      "styl": "Hazy Kveik IPA",
+      "pivovar": "",
+      "nazev": "Joe's Garage",
+      "stupen": "11",
+      "alkohol": "4.1",
+      "styl": "Best Bitter",
       "dalsi": "",
-      "raw": "Zhůřák - Amarouny, Hazy Kveik IPA, 14° sv. nef., 6, 2% vol. Alc, 50 IBU"
+      "raw": "Joe's Garage, Best Bitter, 11° sv. nef., 4, 1% vol. Alc"
     },
     {
       "pozice": 7,
@@ -75,13 +75,13 @@
     },
     {
       "pozice": 8,
-      "pivovar": "MADCAT",
-      "nazev": "Cyber Cat",
-      "stupen": "11",
+      "pivovar": "Permon",
+      "nazev": "P.A.P.A.",
+      "stupen": "12",
       "alkohol": "5",
       "styl": "American Pale Ale",
       "dalsi": "",
-      "raw": "MADCAT - Cyber Cat, American Pale Ale, 11° sv. nef., 5% vol. Alc"
+      "raw": "Permon - P.A.P.A., American Pale Ale, 12° sv. nef., 5% vol. Alc, 35 IBU"
     },
     {
       "pozice": 9,
@@ -95,13 +95,13 @@
     },
     {
       "pozice": 10,
-      "pivovar": "Hubertus Kácov",
-      "nazev": "Medium",
-      "stupen": "11",
-      "alkohol": "4.4",
-      "styl": "světlý ležák",
+      "pivovar": "Stadioner",
+      "nazev": "Požárník",
+      "stupen": "10",
+      "alkohol": "4.2",
+      "styl": "světlé výčepní",
       "dalsi": "",
-      "raw": "Hubertus Kácov - Medium, světlý ležák, 11° sv. nef., 4, 4% vol. Alc, 31 IBU"
+      "raw": "Stadioner - Požárník, světlé výčepní, 10° sv. nef., 4, 2% vol. Alc"
     }
   ]
 }
