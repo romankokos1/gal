@@ -1,17 +1,17 @@
 {
   "zdroj": "https://drinkoteka.cz/",
-  "zmeneno": "2026-12-12 14:12",
+  "zmeneno": "2026-12-12 16:14",
   "metoda": "selektor",
   "piva": [
     {
       "pozice": 1,
-      "pivovar": "NOMU",
-      "nazev": "brook",
+      "pivovar": "Nomu",
+      "nazev": "flow",
       "stupen": "",
-      "alkohol": "6.4",
-      "styl": "west coast ipa",
+      "alkohol": "6.3",
+      "styl": "IPA - New England",
       "dalsi": "",
-      "raw": "brook | west coast ipa · 6.4% | NOMU"
+      "raw": "flow | IPA - New England · 6.3% | Nomu"
     },
     {
       "pozice": 2,
@@ -25,13 +25,13 @@
     },
     {
       "pozice": 3,
-      "pivovar": "",
+      "pivovar": "Arpus",
       "nazev": "Tropical Ice Cream",
       "stupen": "",
       "alkohol": "4.5",
       "styl": "Smoothie Sour",
       "dalsi": "",
-      "raw": "Tropical Ice Cream | Smoothie Sour · 4.5%"
+      "raw": "Tropical Ice Cream | Smoothie Sour · 4.5% | Arpus"
     },
     {
       "pozice": 4,
@@ -75,13 +75,13 @@
     },
     {
       "pozice": 8,
-      "pivovar": "",
+      "pivovar": "Arpus",
       "nazev": "Bourbon Barrel Aged Stout",
       "stupen": "",
       "alkohol": "13.5",
       "styl": "",
       "dalsi": "",
-      "raw": "Bourbon Barrel Aged Stout | 13.5%"
+      "raw": "Bourbon Barrel Aged Stout | 13.5% | Arpus"
     },
     {
       "pozice": 9,

@@ -1,6 +1,6 @@
 {
   "zdroj": "https://www.beertime.pub/",
-  "zmeneno": "2026-12-12 12:10",
+  "zmeneno": "2026-12-12 16:14",
   "metoda": "selektor",
   "piva": [
     {
@@ -99,9 +99,9 @@
       "nazev": "Glögg",
       "stupen": "14",
       "alkohol": "5.5",
-      "styl": "Spiced Fruit Sour",
+      "styl": "Spiced Cherry Sour",
       "dalsi": "",
-      "raw": "CHROUST | Glögg | Spiced Fruit Sour 14°, Alc. 5,5%"
+      "raw": "CHROUST | Glögg | Spiced Cherry Sour 14°, Alc. 5,5%"
     },
     {
       "pozice": 11,
