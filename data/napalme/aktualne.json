@@ -1,6 +1,6 @@
 {
   "zdroj": "https://www.facebook.com/barnapalme/",
-  "zmeneno": "2026-12-11 12:13",
+  "zmeneno": "2026-12-12 13:22",
   "metoda": "rucne",
   "piva": [
     {
@@ -45,26 +45,16 @@
     },
     {
       "pozice": 5,
-      "pivovar": "Ovipistán",
-      "nazev": "Premiér",
+      "pivovar": "Mazák",
+      "nazev": "Extra hořká",
       "stupen": "11",
       "alkohol": "",
       "styl": "světlý ležák",
       "dalsi": "",
-      "raw": "Ovipistán Premiér světlý ležák 11"
+      "raw": "Mazák Extra hořká světlý ležák 11"
     },
     {
       "pozice": 6,
-      "pivovar": "Mazák",
-      "nazev": "Ekuanok",
-      "stupen": "11",
-      "alkohol": "",
-      "styl": "IPL",
-      "dalsi": "",
-      "raw": "Mazák Ekuanok IPL 11"
-    },
-    {
-      "pozice": 7,
       "pivovar": "Napalmě",
       "nazev": "Cannabis",
       "stupen": "12",
@@ -72,6 +62,16 @@
       "styl": "Gose",
       "dalsi": "",
       "raw": "Napalmě Cannabis Gose 12"
+    },
+    {
+      "pozice": 7,
+      "pivovar": "Preisler",
+      "nazev": "Psi se na mě sběhli jantarový",
+      "stupen": "13",
+      "alkohol": "",
+      "styl": "ležák",
+      "dalsi": "",
+      "raw": "Preisler Psi se na mě sběhli jantarový ležák 13"
     },
     {
       "pozice": 8,
