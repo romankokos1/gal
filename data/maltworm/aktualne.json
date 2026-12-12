@@ -1,6 +1,6 @@
 {
   "zdroj": "https://maltworm.cz/dnes-na-cepu/",
-  "zmeneno": "2026-12-12 20:18",
+  "zmeneno": "2026-12-12 22:20",
   "metoda": "selektor",
   "piva": [
     {
@@ -45,13 +45,13 @@
     },
     {
       "pozice": 5,
-      "pivovar": "Haksna",
-      "nazev": "Hazy Harvest",
-      "stupen": "12",
-      "alkohol": "5.2",
+      "pivovar": "Twinberg",
+      "nazev": "Hoppy Whale 9",
+      "stupen": "13",
+      "alkohol": "5.6",
       "styl": "New England Pale Ale",
       "dalsi": "",
-      "raw": "Haksna Hazy Harvest | New England Pale Ale | 12° | 5,2% | Haksna"
+      "raw": "Twinberg Hoppy Whale 9 | New England Pale Ale | 13° | 5,6% | Twinberg"
     },
     {
       "pozice": 6,
@@ -65,13 +65,13 @@
     },
     {
       "pozice": 7,
-      "pivovar": "TamTam",
-      "nazev": "Ever Dream",
+      "pivovar": "Rodinný pivovar Vik",
+      "nazev": "Southern Hemisphere",
       "stupen": "15",
-      "alkohol": "6.9",
-      "styl": "White IPA",
+      "alkohol": "6.4",
+      "styl": "American IPA",
       "dalsi": "",
-      "raw": "TamTam Ever Dream | White IPA | 15° | 6,9% | TamTam"
+      "raw": "Vik Southern Hemisphere | American IPA | 15° | 6,4% | Rodinný pivovar Vik"
     },
     {
       "pozice": 8,
@@ -125,16 +125,6 @@
     },
     {
       "pozice": 13,
-      "pivovar": "Bad Flash",
-      "nazev": "Torpid Mind",
-      "stupen": "24",
-      "alkohol": "9.2",
-      "styl": "Imperial Stout",
-      "dalsi": "",
-      "raw": "Bad Flash Torpid Mind | Imperial Stout | 24° | 9,2% | Bad Flash"
-    },
-    {
-      "pozice": 14,
       "pivovar": "Van Honsebrouck",
       "nazev": "Kasteel Rouge",
       "stupen": "18",
@@ -144,7 +134,7 @@
       "raw": "Van Honsebrouck Kasteel Rouge | Belgian Strong Dark Ale/Kriek | 18° | 8% | Van Honsebrouck"
     },
     {
-      "pozice": 15,
+      "pozice": 14,
       "pivovar": "Johannes Cyder",
       "nazev": "Demi Sec",
       "stupen": "",
@@ -152,16 +142,6 @@
       "styl": "Cider",
       "dalsi": "",
       "raw": "Johannes Cyder Demi Sec | Cider | ° | 7% | Johannes Cyder"
-    },
-    {
-      "pozice": 16,
-      "pivovar": "Bad Flash/Van Honsebrouck",
-      "nazev": "Namrdávák",
-      "stupen": "21",
-      "alkohol": "8.6",
-      "styl": "Imperial Stout/Kriek",
-      "dalsi": "",
-      "raw": "Bad Flash/Van Honsebrouck Namrdávák | Imperial Stout/Kriek | 21° | 8,6% | Bad Flash/Van Honsebrouck"
     }
   ]
 }

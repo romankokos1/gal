@@ -1,6 +1,6 @@
 {
   "zdroj": "https://www.beertime.pub/",
-  "zmeneno": "2026-12-12 18:16",
+  "zmeneno": "2026-12-12 22:20",
   "metoda": "selektor",
   "piva": [
     {
@@ -115,13 +115,13 @@
     },
     {
       "pozice": 12,
-      "pivovar": "ZHŮŘÁK",
-      "nazev": "Amarouny",
-      "stupen": "14",
-      "alkohol": "6.2",
-      "styl": "Hazy Kveik I.P.A.",
+      "pivovar": "RADOUŠ",
+      "nazev": "Vánoční Motýl",
+      "stupen": "12",
+      "alkohol": "5",
+      "styl": "Cryo Session I.P.A.",
       "dalsi": "",
-      "raw": "ZHŮŘÁK | Amarouny | Hazy Kveik I.P.A. 14°, Alc. 6,2%, IBU 55"
+      "raw": "RADOUŠ | Vánoční Motýl | Cryo Session I.P.A. 12°, Alc. 5%"
     },
     {
       "pozice": 13,
