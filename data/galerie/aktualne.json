@@ -1,6 +1,6 @@
 {
   "zdroj": "https://www.galeriepiva.cz/",
-  "zmeneno": "2026-12-11 22:29",
+  "zmeneno": "2026-12-12 13:42",
   "metoda": "nadpis",
   "piva": [
     {
@@ -15,13 +15,13 @@
     },
     {
       "pozice": 2,
-      "pivovar": "ZICHOVEC",
-      "nazev": "Robin na Grepu",
-      "stupen": "12",
-      "alkohol": "5.1",
-      "styl": "APA infuzovaná grepem",
-      "dalsi": "MAZÁK – Dáreček 2026 12°/5,2% Modern DDH Pale Ale (strata, taiheke, eris)",
-      "raw": "ZICHOVEC – Robin na Grepu 12°/5,1% APA infuzovaná grepem //NEXT// MAZÁK – Dáreček 2026 12°/5,2% Modern DDH Pale Ale (strata, taiheke, eris)"
+      "pivovar": "THRILLS",
+      "nazev": "Samo sebou",
+      "stupen": "13",
+      "alkohol": "5.4",
+      "styl": "West coast pale ALE",
+      "dalsi": "",
+      "raw": "THRILLS – Samo sebou 13°/5,4% West coast pale ALE"
     },
     {
       "pozice": 3,
