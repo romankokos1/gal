@@ -1,6 +1,6 @@
 {
   "zdroj": "https://www.klubmalychpivovaru.cz/",
-  "zmeneno": "2026-12-13 20:08",
+  "zmeneno": "2026-12-13 22:10",
   "metoda": "selektor",
   "piva": [
     {
@@ -85,13 +85,13 @@
     },
     {
       "pozice": 9,
-      "pivovar": "Zvíkov",
-      "nazev": "Červený Rarášek",
-      "stupen": "11",
-      "alkohol": "4.9",
-      "styl": "pšeničné malinové",
+      "pivovar": "",
+      "nazev": "Dampfbierbrauerei Zwiesel",
+      "stupen": "12",
+      "alkohol": "5.3",
+      "styl": "Weissbier Hell",
       "dalsi": "",
-      "raw": "Zvíkov - Červený Rarášek, pšeničné malinové, 11° sv. nef., 4, 9% vol. Alc"
+      "raw": "Dampfbierbrauerei Zwiesel, Weissbier Hell, 12° sv. nef., 5, 3% vol. Alc"
     },
     {
       "pozice": 10,

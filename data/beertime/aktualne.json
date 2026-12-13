@@ -1,6 +1,6 @@
 {
   "zdroj": "https://www.beertime.pub/",
-  "zmeneno": "2026-12-12 22:20",
+  "zmeneno": "2026-12-13 22:10",
   "metoda": "selektor",
   "piva": [
     {
@@ -105,13 +105,13 @@
     },
     {
       "pozice": 11,
-      "pivovar": "ČESTMÍR",
-      "nazev": "Immortal",
+      "pivovar": "MAZÁK",
+      "nazev": "Vánocní Stout",
       "stupen": "15",
       "alkohol": "6.3",
       "styl": "Stout",
       "dalsi": "",
-      "raw": "ČESTMÍR | Immortal | Stout 15°, Alc. 6,3%, IBU 40"
+      "raw": "MAZÁK | Vánocní Stout | Stout 15°, Alc. 6,3%, IBU 40"
     },
     {
       "pozice": 12,
