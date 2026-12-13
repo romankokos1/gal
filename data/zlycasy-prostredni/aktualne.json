@@ -1,6 +1,6 @@
 {
   "zdroj": "https://zlycasy.eu/section:prostredni-bar",
-  "zmeneno": "2026-12-11 21:57",
+  "zmeneno": "2026-12-13 20:08",
   "metoda": "selektor",
   "piva": [
     {
@@ -15,13 +15,13 @@
     },
     {
       "pozice": 2,
-      "pivovar": "Kocour",
-      "nazev": "Mango Maracuja NealkoIPA",
-      "stupen": "",
+      "pivovar": "Bad Flash",
+      "nazev": "Cascade APA",
+      "stupen": "12",
       "alkohol": "",
-      "styl": "Alkohol Free ochucená IPA",
+      "styl": "American Pale Ale",
       "dalsi": "",
-      "raw": "Kocour Mango Maracuja NealkoIPA | Alkohol Free ochucená IPA"
+      "raw": "Bad Flash Cascade APA 12° | American Pale Ale"
     },
     {
       "pozice": 3,
@@ -66,45 +66,25 @@
     {
       "pozice": 7,
       "pivovar": "Bad Flash",
-      "nazev": "Summer Sadness",
-      "stupen": "10",
-      "alkohol": "",
-      "styl": "Pale Ale",
+      "nazev": "Lost Chance",
+      "stupen": "14",
+      "alkohol": "6",
+      "styl": "India Pale Ale",
       "dalsi": "",
-      "raw": "Bad Flash Summer Sadness 10° | Pale Ale"
+      "raw": "Bad Flash Lost Chance 14° | India Pale Ale | 6%"
     },
     {
       "pozice": 8,
-      "pivovar": "Rebel",
-      "nazev": "Hořká Světlý ležák",
-      "stupen": "11",
+      "pivovar": "Bad Flash",
+      "nazev": "Torpid Mind Imperial Stout",
+      "stupen": "24",
       "alkohol": "",
       "styl": "",
       "dalsi": "",
-      "raw": "Rebel Hořká 11° Světlý ležák"
+      "raw": "Bad Flash Torpid Mind 24° Imperial Stout | 0,3l"
     },
     {
       "pozice": 9,
-      "pivovar": "Budvar",
-      "nazev": "Tmavý ležák",
-      "stupen": "12",
-      "alkohol": "",
-      "styl": "",
-      "dalsi": "",
-      "raw": "Budvar Tmavý ležák 12°"
-    },
-    {
-      "pozice": 10,
-      "pivovar": "Budvar",
-      "nazev": "33 ležák",
-      "stupen": "11",
-      "alkohol": "",
-      "styl": "Světlý ležák",
-      "dalsi": "",
-      "raw": "Budvar 33 ležák 11° | Světlý ležák"
-    },
-    {
-      "pozice": 11,
       "pivovar": "Bad Flash",
       "nazev": "Staročeská Stupická",
       "stupen": "12",
@@ -112,16 +92,6 @@
       "styl": "světlý ležák",
       "dalsi": "",
       "raw": "Bad Flash Staročeská Stupická 12° | světlý ležák"
-    },
-    {
-      "pozice": 12,
-      "pivovar": "Bad Flash",
-      "nazev": "Cascade APA",
-      "stupen": "12",
-      "alkohol": "",
-      "styl": "American Pale Ale",
-      "dalsi": "",
-      "raw": "Bad Flash Cascade APA 12° | American Pale Ale"
     }
   ]
 }

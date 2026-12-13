@@ -1,6 +1,6 @@
 {
   "zdroj": "https://script.google.com/macros/s/AKfycbwjbw54JsFO2Vt_HA8qMqidmMJyxUVEwJyGm_aVaUxD1BQdGj9gWBogD4i3ZZL8ZxBo/exec",
-  "zmeneno": "2026-12-11 21:57",
+  "zmeneno": "2026-12-13 20:08",
   "metoda": "selektor",
   "piva": [
     {
@@ -46,12 +46,12 @@
     {
       "pozice": 5,
       "pivovar": "Matuška",
-      "nazev": "ZLATÁ RAKETA",
-      "stupen": "17",
-      "alkohol": "7",
-      "styl": "INDIA PALE ALE",
+      "nazev": "APOLLO GALAXY",
+      "stupen": "13",
+      "alkohol": "5.5",
+      "styl": "PALE ALE",
       "dalsi": "",
-      "raw": "ZLATÁ RAKETA | INDIA PALE ALE | 17° | 7 %"
+      "raw": "APOLLO GALAXY | PALE ALE | 13° | 5,5 %"
     },
     {
       "pozice": 6,
@@ -66,22 +66,22 @@
     {
       "pozice": 7,
       "pivovar": "Matuška",
-      "nazev": "MIKULÁŠ",
-      "stupen": "14",
-      "alkohol": "5.8",
-      "styl": "LAGER",
+      "nazev": "ZLATÁ RAKETA",
+      "stupen": "17",
+      "alkohol": "7",
+      "styl": "INDIA PALE ALE",
       "dalsi": "",
-      "raw": "MIKULÁŠ | LAGER | 14° | 5,8 %"
+      "raw": "ZLATÁ RAKETA | INDIA PALE ALE | 17° | 7 %"
     },
     {
       "pozice": 8,
       "pivovar": "Matuška",
-      "nazev": "ANDĚL",
-      "stupen": "13",
-      "alkohol": "5.7",
-      "styl": "BELGIAN BLONDE ALE",
+      "nazev": "VÁNOČNÍ",
+      "stupen": "19",
+      "alkohol": "7.8",
+      "styl": "DOPPELBOCK",
       "dalsi": "",
-      "raw": "ANDĚL | BELGIAN BLONDE ALE | 13° | 5,7 %"
+      "raw": "VÁNOČNÍ | DOPPELBOCK | 19° | 7,8 %"
     }
   ]
 }

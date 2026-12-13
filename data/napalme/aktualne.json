@@ -1,6 +1,6 @@
 {
   "zdroj": "https://www.facebook.com/barnapalme/",
-  "zmeneno": "2026-12-12 13:22",
+  "zmeneno": "2026-12-13 13:30",
   "metoda": "rucne",
   "piva": [
     {
@@ -75,23 +75,23 @@
     },
     {
       "pozice": 8,
-      "pivovar": "Falkon",
-      "nazev": "Hruška",
-      "stupen": "14",
+      "pivovar": "Nozib",
+      "nazev": "Winter Harvest",
+      "stupen": "13",
       "alkohol": "",
-      "styl": "Gose",
+      "styl": "Sour Ale",
       "dalsi": "",
-      "raw": "Falkon Hruška Gose 14"
+      "raw": "Nozib Winter Harvest Sour Ale 13"
     },
     {
       "pozice": 9,
-      "pivovar": "Zichovec",
-      "nazev": "Kartel Beedelup Australian",
+      "pivovar": "Sibeeria",
+      "nazev": "The Toastmaster",
       "stupen": "14",
       "alkohol": "",
-      "styl": "IPA",
+      "styl": "West Coast IPA",
       "dalsi": "",
-      "raw": "Zichovec Kartel Beedelup Australian IPA 14"
+      "raw": "Sibeeria The Toastmaster West Coast IPA 14"
     },
     {
       "pozice": 10,
@@ -115,13 +115,13 @@
     },
     {
       "pozice": 12,
-      "pivovar": "Sibeeria",
-      "nazev": "The Sock Giver",
-      "stupen": "16",
+      "pivovar": "Frontaal/Bravoure/Folkingebrew",
+      "nazev": "(Nizozemí) Trifecta B. A. Bravoure Triple Mash",
+      "stupen": "33",
       "alkohol": "",
-      "styl": "Porter",
+      "styl": "Imperial Stout",
       "dalsi": "",
-      "raw": "Sibeeria The Sock Giver Porter 16"
+      "raw": "Frontaal/Bravoure/Folkingebrew (Nizozemí) Trifecta B. A. Bravoure Triple Mash Imperial Stout 33"
     }
   ]
 }

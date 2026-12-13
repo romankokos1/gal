@@ -1,6 +1,6 @@
 {
   "zdroj": "https://www.klubmalychpivovaru.cz/",
-  "zmeneno": "2026-12-12 14:12",
+  "zmeneno": "2026-12-13 20:08",
   "metoda": "selektor",
   "piva": [
     {
@@ -66,12 +66,12 @@
     {
       "pozice": 7,
       "pivovar": "Brewdog (UK)",
-      "nazev": "Elvis Juice",
-      "stupen": "15",
-      "alkohol": "6.5",
-      "styl": "Grapefruit Infused IPA",
+      "nazev": "Double Hazy Jane",
+      "stupen": "19",
+      "alkohol": "7.2",
+      "styl": "New England IPA",
       "dalsi": "",
-      "raw": "Brewdog (UK) - Elvis Juice, Grapefruit Infused IPA, 15° sv., 6, 5% vol. Alc"
+      "raw": "Brewdog (UK) - Double Hazy Jane, New England IPA, 19° sv. nef., 7, 2% vol. Alc"
     },
     {
       "pozice": 8,
@@ -95,13 +95,13 @@
     },
     {
       "pozice": 10,
-      "pivovar": "Stadioner",
-      "nazev": "Požárník",
+      "pivovar": "Radouš",
+      "nazev": "Stodolní",
       "stupen": "10",
-      "alkohol": "4.2",
+      "alkohol": "4",
       "styl": "světlé výčepní",
       "dalsi": "",
-      "raw": "Stadioner - Požárník, světlé výčepní, 10° sv. nef., 4, 2% vol. Alc"
+      "raw": "Radouš - Stodolní, světlé výčepní, 10° sv. nef., 4% vol. Alc, 28 IBU"
     }
   ]
 }

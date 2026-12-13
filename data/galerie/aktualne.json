@@ -1,47 +1,47 @@
 {
   "zdroj": "https://www.galeriepiva.cz/",
-  "zmeneno": "2026-12-12 19:18",
+  "zmeneno": "2026-12-13 20:08",
   "metoda": "nadpis",
   "piva": [
     {
       "pozice": 1,
-      "pivovar": "",
-      "nazev": "MORDÝŘ",
+      "pivovar": "MAZÁK",
+      "nazev": "Extra Hořká",
       "stupen": "11",
-      "alkohol": "4.6",
+      "alkohol": "4.4",
       "styl": "světlý ležák",
-      "dalsi": "",
-      "raw": "MORDÝŘ 11°/4,6% světlý ležák"
+      "dalsi": "RADOUŠ – Nejlepší Vánoce 12°/4,8% světlý ležák (saaz shine, saaz comfort)",
+      "raw": "MAZÁK – Extra Hořká 11°/4,4%/44IBU světlý ležák //NEXT// RADOUŠ – Nejlepší Vánoce 12°/4,8% světlý ležák (saaz shine, saaz comfort)"
     },
     {
       "pozice": 2,
-      "pivovar": "THRILLS",
-      "nazev": "Samo sebou",
-      "stupen": "13",
-      "alkohol": "5.4",
-      "styl": "West coast pale ALE",
+      "pivovar": "",
+      "nazev": "PIVEČKA",
+      "stupen": "12",
+      "alkohol": "4.7",
+      "styl": "session IPA (crystal, chinook, summit, mosaic)",
       "dalsi": "",
-      "raw": "THRILLS – Samo sebou 13°/5,4% West coast pale ALE"
+      "raw": "PIVEČKA 12°/4,7%/35IBU session IPA (crystal, chinook, summit, mosaic)"
     },
     {
       "pozice": 3,
-      "pivovar": "ZICHOVEC",
-      "nazev": "To cold to handle",
-      "stupen": "14",
-      "alkohol": "6.5",
-      "styl": "Cold IPA",
+      "pivovar": "PREISLER",
+      "nazev": "Neipa S Citrou",
+      "stupen": "16",
+      "alkohol": "7",
+      "styl": "NEIPA (citra, rhapzody, nelson)",
       "dalsi": "",
-      "raw": "ZICHOVEC – To cold to handle 14°/6,5% Cold IPA"
+      "raw": "PREISLER – Neipa S Citrou 16°/7% NEIPA (citra, rhapzody, nelson)"
     },
     {
       "pozice": 4,
       "pivovar": "CHROUST",
-      "nazev": "Anežka",
+      "nazev": "Anežka Ch.",
       "stupen": "22",
-      "alkohol": "10.1",
-      "styl": "Triple NEIPA",
+      "alkohol": "9.5",
+      "styl": "Triple NEIPA (citra, galaxy)",
       "dalsi": "",
-      "raw": "CHROUST – Anežka 22°/10,1% Triple NEIPA"
+      "raw": "CHROUST – Anežka Ch. 22°/9,5% Triple NEIPA (citra, galaxy)"
     },
     {
       "pozice": 5,
@@ -49,9 +49,9 @@
       "nazev": "Vanoční Sour",
       "stupen": "12",
       "alkohol": "5",
-      "styl": "kyseláč s pomerančema skořicí",
-      "dalsi": "",
-      "raw": "ČESTMÍR – Vanoční Sour 12°/5% kyseláč s pomerančema skořicí"
+      "styl": "kyseláč s pomerančem a skořicí",
+      "dalsi": "THE BARN BEER – Gosebumps: Winter Wonderland 18°/6,3%/20IBU Pastry Sour s mangem, pomerančem a kůrou z něj, hruškou, skořicí a solí !LAKTÓZA!",
+      "raw": "ČESTMÍR – Vanoční Sour 12°/5% kyseláč s pomerančem a skořicí //NEXT// THE BARN BEER – Gosebumps: Winter Wonderland 18°/6,3%/20IBU Pastry Sour s mangem, pomerančem a kůrou z něj, hruškou, skořicí a solí !LAKTÓZA!"
     }
   ]
 }

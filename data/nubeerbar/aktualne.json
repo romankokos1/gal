@@ -1,6 +1,6 @@
 {
   "zdroj": "https://nubeerbar.cz/online-menu",
-  "zmeneno": "2026-12-10 08:39",
+  "zmeneno": "2026-12-13 20:08",
   "metoda": "selektor",
   "piva": [
     {
@@ -15,23 +15,23 @@
     },
     {
       "pozice": 2,
-      "pivovar": "ZICHOVEC",
-      "nazev": "TWO GIRLS ONE TRIP",
-      "stupen": "15",
-      "alkohol": "6.5",
-      "styl": "HAZY IPA",
+      "pivovar": "AGENT",
+      "nazev": "SAMURAI",
+      "stupen": "13",
+      "alkohol": "5.7",
+      "styl": "MANDARIN SOUR ALE",
       "dalsi": "",
-      "raw": "ZICHOVEC TWO GIRLS ONE TRIP 15° | HAZY IPA | 6.5%"
+      "raw": "AGENT SAMURAI 13° | MANDARIN SOUR ALE | 5.7%"
     },
     {
       "pozice": 3,
-      "pivovar": "ČESTMÍR",
-      "nazev": "IMMORTAL STOUT",
-      "stupen": "15",
-      "alkohol": "6.5",
-      "styl": "OATMEAL STOUT",
+      "pivovar": "CLOCK",
+      "nazev": "COCOA PORTER",
+      "stupen": "17",
+      "alkohol": "7",
+      "styl": "BALTIC PORTER",
       "dalsi": "",
-      "raw": "ČESTMÍR IMMORTAL STOUT 15° | OATMEAL STOUT | 6.5%"
+      "raw": "CLOCK COCOA PORTER 17° | BALTIC PORTER | 7%"
     },
     {
       "pozice": 4,
@@ -45,13 +45,13 @@
     },
     {
       "pozice": 5,
-      "pivovar": "BLUD",
-      "nazev": "WET HOP AJPÍEJ",
-      "stupen": "12",
-      "alkohol": "5.2",
+      "pivovar": "AGENT",
+      "nazev": "ILEGAL APA",
+      "stupen": "11",
+      "alkohol": "4.9",
       "styl": "APA",
       "dalsi": "",
-      "raw": "BLUD WET HOP AJPÍEJ 12° | APA | 5.2%"
+      "raw": "AGENT ILEGAL APA 11° | APA | 4.9%"
     },
     {
       "pozice": 6,
@@ -65,13 +65,13 @@
     },
     {
       "pozice": 7,
-      "pivovar": "CVIKOV",
-      "nazev": "POLOTMAVÁ",
-      "stupen": "13",
-      "alkohol": "5.7",
-      "styl": "SEMI-DARK LAGER",
+      "pivovar": "BLUD",
+      "nazev": "CRISPY DŽUS",
+      "stupen": "14",
+      "alkohol": "6.3",
+      "styl": "WEST COAST IPA",
       "dalsi": "",
-      "raw": "CVIKOV POLOTMAVÁ 13° | SEMI-DARK LAGER | 5.7%"
+      "raw": "BLUD CRISPY DŽUS 14° | WEST COAST IPA | 6.3%"
     },
     {
       "pozice": 8,
@@ -85,13 +85,13 @@
     },
     {
       "pozice": 9,
-      "pivovar": "PERMON",
-      "nazev": "WINTER ALE",
+      "pivovar": "MADCAT",
+      "nazev": "DRUNK REINDEER",
       "stupen": "13",
-      "alkohol": "5.5",
-      "styl": "APA",
+      "alkohol": "5.7",
+      "styl": "CHRISTMAS AMBER ALE",
       "dalsi": "",
-      "raw": "PERMON WINTER ALE 13° | APA | 5.5%"
+      "raw": "MADCAT DRUNK REINDEER 13° | CHRISTMAS AMBER ALE | 5.7%"
     },
     {
       "pozice": 10,
