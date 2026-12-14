@@ -1,6 +1,6 @@
 {
   "zdroj": "https://www.facebook.com/barnapalme/",
-  "zmeneno": "2026-12-13 13:30",
+  "zmeneno": "2026-12-14 10:50",
   "metoda": "rucne",
   "piva": [
     {
@@ -55,16 +55,6 @@
     },
     {
       "pozice": 6,
-      "pivovar": "Napalmě",
-      "nazev": "Cannabis",
-      "stupen": "12",
-      "alkohol": "",
-      "styl": "Gose",
-      "dalsi": "",
-      "raw": "Napalmě Cannabis Gose 12"
-    },
-    {
-      "pozice": 7,
       "pivovar": "Preisler",
       "nazev": "Psi se na mě sběhli jantarový",
       "stupen": "13",
@@ -74,7 +64,7 @@
       "raw": "Preisler Psi se na mě sběhli jantarový ležák 13"
     },
     {
-      "pozice": 8,
+      "pozice": 7,
       "pivovar": "Nozib",
       "nazev": "Winter Harvest",
       "stupen": "13",
@@ -84,7 +74,7 @@
       "raw": "Nozib Winter Harvest Sour Ale 13"
     },
     {
-      "pozice": 9,
+      "pozice": 8,
       "pivovar": "Sibeeria",
       "nazev": "The Toastmaster",
       "stupen": "14",
@@ -94,7 +84,7 @@
       "raw": "Sibeeria The Toastmaster West Coast IPA 14"
     },
     {
-      "pozice": 10,
+      "pozice": 9,
       "pivovar": "To Øl",
       "nazev": "( Dánsko) Palm Fiction",
       "stupen": "15",
@@ -104,14 +94,24 @@
       "raw": "To Øl ( Dánsko) Palm Fiction American IPA 15"
     },
     {
-      "pozice": 11,
-      "pivovar": "Černý potoka",
-      "nazev": "Cloud Scanner",
+      "pozice": 10,
+      "pivovar": "Clock",
+      "nazev": "Zlatý prasátko",
       "stupen": "15",
       "alkohol": "",
       "styl": "NEIPA",
       "dalsi": "",
-      "raw": "Černý potoka Cloud Scanner NEIPA 15"
+      "raw": "Clock Zlatý prasátko NEIPA 15"
+    },
+    {
+      "pozice": 11,
+      "pivovar": "Barn",
+      "nazev": "Gosebumps Winter Wonderland",
+      "stupen": "20",
+      "alkohol": "",
+      "styl": "Pastry Sour",
+      "dalsi": "",
+      "raw": "Barn Gosebumps Winter Wonderland Pastry Sour 20"
     },
     {
       "pozice": 12,
