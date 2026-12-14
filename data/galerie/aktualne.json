@@ -1,6 +1,6 @@
 {
   "zdroj": "https://www.galeriepiva.cz/",
-  "zmeneno": "2026-12-14 16:44",
+  "zmeneno": "2026-12-14 18:46",
   "metoda": "nadpis",
   "piva": [
     {
@@ -45,13 +45,13 @@
     },
     {
       "pozice": 5,
-      "pivovar": "ČESTMÍR",
-      "nazev": "Vanoční Sour",
+      "pivovar": "ZICHOVEC",
+      "nazev": "Like a Phở",
       "stupen": "12",
-      "alkohol": "5",
-      "styl": "kyseláč s pomerančem a skořicí",
+      "alkohol": "5.1",
+      "styl": "kyseláč imitujicí vietnamskou polévku",
       "dalsi": "THE BARN BEER – Gosebumps: Winter Wonderland 18°/6,3%/20IBU Pastry Sour s mangem, pomerančem a kůrou z něj, hruškou, skořicí a solí !LAKTÓZA!",
-      "raw": "ČESTMÍR – Vanoční Sour 12°/5% kyseláč s pomerančem a skořicí //NEXT// THE BARN BEER – Gosebumps: Winter Wonderland 18°/6,3%/20IBU Pastry Sour s mangem, pomerančem a kůrou z něj, hruškou, skořicí a solí !LAKTÓZA!"
+      "raw": "ZICHOVEC – Like a Phở 12°/5,1% kyseláč imitujicí vietnamskou polévku //NEXT// THE BARN BEER – Gosebumps: Winter Wonderland 18°/6,3%/20IBU Pastry Sour s mangem, pomerančem a kůrou z něj, hruškou, skořicí a solí !LAKTÓZA!"
     }
   ]
 }
