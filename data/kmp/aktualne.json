@@ -1,6 +1,6 @@
 {
   "zdroj": "https://www.klubmalychpivovaru.cz/",
-  "zmeneno": "2026-12-13 22:10",
+  "zmeneno": "2026-12-14 21:48",
   "metoda": "selektor",
   "piva": [
     {
@@ -56,12 +56,12 @@
     {
       "pozice": 6,
       "pivovar": "",
-      "nazev": "Joe's Garage",
-      "stupen": "11",
-      "alkohol": "4.1",
-      "styl": "Best Bitter",
+      "nazev": "NOZIB Silent Night",
+      "stupen": "14",
+      "alkohol": "6",
+      "styl": "West Coast IPA",
       "dalsi": "",
-      "raw": "Joe's Garage, Best Bitter, 11° sv. nef., 4, 1% vol. Alc"
+      "raw": "NOZIB <- Silent Night, West Coast IPA, 14° sv. nef., 6% vol. Alc, 55 IBU"
     },
     {
       "pozice": 7,

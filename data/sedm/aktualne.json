@@ -1,6 +1,6 @@
 {
   "zdroj": "https://www.sedmstupnu.cz/",
-  "zmeneno": "2026-12-11 21:57",
+  "zmeneno": "2026-12-14 21:48",
   "metoda": "selektor",
   "piva": [
     {
@@ -25,13 +25,13 @@
     },
     {
       "pozice": 3,
-      "pivovar": "Vik",
-      "nazev": "Cloudy Session",
-      "stupen": "12",
-      "alkohol": "4.8",
-      "styl": "Hazy Pale Ale",
+      "pivovar": "---",
+      "nazev": "---",
+      "stupen": "",
+      "alkohol": "",
+      "styl": "--- · --- % ABV ---°",
       "dalsi": "",
-      "raw": "Vik | Cloudy Session | Hazy Pale Ale · 4,8 % ABV | 12°"
+      "raw": "--- | --- | --- · --- % ABV | ---°"
     },
     {
       "pozice": 4,

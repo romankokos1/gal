@@ -1,6 +1,6 @@
 {
   "zdroj": "https://www.beertime.pub/",
-  "zmeneno": "2026-12-13 22:10",
+  "zmeneno": "2026-12-14 21:48",
   "metoda": "selektor",
   "piva": [
     {
@@ -56,12 +56,12 @@
     {
       "pozice": 6,
       "pivovar": "MATUŠKA",
-      "nazev": "California",
-      "stupen": "12",
-      "alkohol": "5.2",
-      "styl": "A.P.A.",
+      "nazev": "Dřevo",
+      "stupen": "19",
+      "alkohol": "7.8",
+      "styl": "Doppelbock",
       "dalsi": "",
-      "raw": "MATUŠKA | California | A.P.A. 12°, Alc. 5,2%,"
+      "raw": "MATUŠKA | Dřevo | Doppelbock 19°, Alc. 7,8%, IBU 35"
     },
     {
       "pozice": 7,
