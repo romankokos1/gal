@@ -1,27 +1,27 @@
 {
   "zdroj": "https://www.galeriepiva.cz/",
-  "zmeneno": "2026-12-13 20:08",
+  "zmeneno": "2026-12-14 16:44",
   "metoda": "nadpis",
   "piva": [
     {
       "pozice": 1,
-      "pivovar": "MAZÁK",
-      "nazev": "Extra Hořká",
-      "stupen": "11",
-      "alkohol": "4.4",
+      "pivovar": "PROKOPÁK",
+      "nazev": "Tatin",
+      "stupen": "12",
+      "alkohol": "5",
       "styl": "světlý ležák",
       "dalsi": "RADOUŠ – Nejlepší Vánoce 12°/4,8% světlý ležák (saaz shine, saaz comfort)",
-      "raw": "MAZÁK – Extra Hořká 11°/4,4%/44IBU světlý ležák //NEXT// RADOUŠ – Nejlepší Vánoce 12°/4,8% světlý ležák (saaz shine, saaz comfort)"
+      "raw": "PROKOPÁK – Tatin 12°/5% světlý ležák //NEXT// RADOUŠ – Nejlepší Vánoce 12°/4,8% světlý ležák (saaz shine, saaz comfort)"
     },
     {
       "pozice": 2,
-      "pivovar": "",
-      "nazev": "PIVEČKA",
-      "stupen": "12",
-      "alkohol": "4.7",
-      "styl": "session IPA (crystal, chinook, summit, mosaic)",
+      "pivovar": "THRILLS",
+      "nazev": "Monday to Sunday",
+      "stupen": "11",
+      "alkohol": "5",
+      "styl": "session IPA (azure, pacific jam, motueka)",
       "dalsi": "",
-      "raw": "PIVEČKA 12°/4,7%/35IBU session IPA (crystal, chinook, summit, mosaic)"
+      "raw": "THRILLS – Monday to Sunday 11°/5% session IPA (azure, pacific jam, motueka)"
     },
     {
       "pozice": 3,
