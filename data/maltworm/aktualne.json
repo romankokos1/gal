@@ -1,6 +1,6 @@
 {
   "zdroj": "https://maltworm.cz/dnes-na-cepu/",
-  "zmeneno": "2026-12-14 15:42",
+  "zmeneno": "2026-12-14 19:46",
   "metoda": "selektor",
   "piva": [
     {
@@ -75,13 +75,13 @@
     },
     {
       "pozice": 8,
-      "pivovar": "Vik",
-      "nazev": "Jungle Juice",
-      "stupen": "12",
-      "alkohol": "5",
-      "styl": "Pineapple & Passion fruit & Guava & Pandan Sour Ale",
+      "pivovar": "MadCat",
+      "nazev": "Cherry Poppyns",
+      "stupen": "13",
+      "alkohol": "4.5",
+      "styl": "Sour Cherry & Poppy & Vanilla Sour Ale",
       "dalsi": "",
-      "raw": "Vik Jungle Juice | Pineapple & Passion fruit & Guava & Pandan Sour Ale | 12° | 5% | Vik"
+      "raw": "MadCat Cherry Poppyns | Sour Cherry & Poppy & Vanilla Sour Ale | 13° | 4,5% | MadCat"
     },
     {
       "pozice": 9,
