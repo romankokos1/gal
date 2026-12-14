@@ -1,6 +1,6 @@
 {
   "zdroj": "https://drinkoteka.cz/",
-  "zmeneno": "2026-12-12 16:14",
+  "zmeneno": "2026-12-14 13:40",
   "metoda": "selektor",
   "piva": [
     {
@@ -85,6 +85,16 @@
     },
     {
       "pozice": 9,
+      "pivovar": "ZICHOVEC",
+      "nazev": "Nothing But Luna",
+      "stupen": "",
+      "alkohol": "7.0",
+      "styl": "IPA - New England",
+      "dalsi": "",
+      "raw": "Nothing But Luna | IPA - New England · 7.0% | Pivovar ZICHOVEC"
+    },
+    {
+      "pozice": 10,
       "pivovar": "Wild Creatures",
       "nazev": "Cuvee 2023",
       "stupen": "",

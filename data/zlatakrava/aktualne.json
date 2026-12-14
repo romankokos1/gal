@@ -1,6 +1,6 @@
 {
   "zdroj": "https://zk.vhost.cz/",
-  "zmeneno": "2026-12-04 21:01",
+  "zmeneno": "2026-12-14 13:40",
   "metoda": "selektor",
   "piva": [
     {
@@ -36,12 +36,12 @@
     {
       "pozice": 4,
       "pivovar": "Zlatá kráva",
-      "nazev": "YELLOW COW",
+      "nazev": "LOW CARB N0 COW ALE",
       "stupen": "",
       "alkohol": "",
       "styl": "Svrchně kvašené pivo typu APA, neobyčejné spojení sladů, chmele a citronů",
       "dalsi": "",
-      "raw": "Zlatá kráva | YELLOW COW | Svrchně kvašené pivo typu APA, neobyčejné spojení sladů, chmele a citronů"
+      "raw": "Zlatá kráva | LOW CARB N0 COW ALE | Svrchně kvašené pivo typu APA, neobyčejné spojení sladů, chmele a citronů"
     },
     {
       "pozice": 5,
@@ -76,12 +76,12 @@
     {
       "pozice": 8,
       "pivovar": "Zlatá kráva",
-      "nazev": "FARM APA",
-      "stupen": "11",
+      "nazev": "XMASS PEAR NEIPA",
+      "stupen": "16",
       "alkohol": "",
-      "styl": "Lehké, svěží pivo chmelené v procesu výroby americkým chmelem, díky němuž pivo dosahuje…",
+      "styl": "Hrušková vánoční neipa se špetkou skořice, badyánu a vanilky",
       "dalsi": "",
-      "raw": "Zlatá kráva | 11 FARM APA | Lehké, svěží pivo chmelené v procesu výroby americkým chmelem, díky němuž pivo dosahuje osvěžujících tónů grepu či citronové kůry."
+      "raw": "Zlatá kráva | 16 XMASS PEAR NEIPA | Hrušková vánoční neipa se špetkou skořice, badyánu a vanilky."
     }
   ]
 }
