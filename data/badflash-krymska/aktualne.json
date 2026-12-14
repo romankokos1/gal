@@ -1,6 +1,6 @@
 {
   "zdroj": "https://badflash-krymska.cz/section:pivni-listek",
-  "zmeneno": "2026-12-13 22:10",
+  "zmeneno": "2026-12-14 17:44",
   "metoda": "selektor",
   "piva": [
     {
@@ -35,13 +35,13 @@
     },
     {
       "pozice": 4,
-      "pivovar": "BAD FLASH",
-      "nazev": "PROSTĚ LEŽÁK",
-      "stupen": "12",
-      "alkohol": "5",
-      "styl": "světlý ležák",
+      "pivovar": "BUDVAR",
+      "nazev": "33",
+      "stupen": "11",
+      "alkohol": "",
+      "styl": "",
       "dalsi": "",
-      "raw": "BAD FLASH PROSTĚ LEŽÁK 12° | světlý ležák 5%"
+      "raw": "BUDVAR 33 11°"
     },
     {
       "pozice": 5,
@@ -65,6 +65,16 @@
     },
     {
       "pozice": 7,
+      "pivovar": "STAROČESKÁ",
+      "nazev": "STUPICKÁ",
+      "stupen": "12",
+      "alkohol": "",
+      "styl": "světlý ležák/lager",
+      "dalsi": "",
+      "raw": "STAROČESKÁ STUPICKÁ 12' | světlý ležák/lager"
+    },
+    {
+      "pozice": 8,
       "pivovar": "BAD FLASH",
       "nazev": "MANGO & CHILLI",
       "stupen": "12",
@@ -74,7 +84,7 @@
       "raw": "BAD FLASH MANGO & CHILLI 12° | SOUR ALE"
     },
     {
-      "pozice": 8,
+      "pozice": 9,
       "pivovar": "BAD FLASH",
       "nazev": "TORPID MIND",
       "stupen": "24",
@@ -84,7 +94,7 @@
       "raw": "BAD FLASH TORPID MIND 24° | Imperial stout 10,5%"
     },
     {
-      "pozice": 9,
+      "pozice": 10,
       "pivovar": "BUDVAR",
       "nazev": "TMAVÝ",
       "stupen": "12",
