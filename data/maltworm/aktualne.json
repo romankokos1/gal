@@ -1,6 +1,6 @@
 {
   "zdroj": "https://maltworm.cz/dnes-na-cepu/",
-  "zmeneno": "2026-12-15 18:09",
+  "zmeneno": "2026-12-15 20:11",
   "metoda": "selektor",
   "piva": [
     {
@@ -65,13 +65,13 @@
     },
     {
       "pozice": 7,
-      "pivovar": "Rodinný pivovar Vik",
-      "nazev": "Southern Hemisphere",
+      "pivovar": "Clock",
+      "nazev": "Zlatý prasátko (2026)",
       "stupen": "15",
-      "alkohol": "6.4",
-      "styl": "American IPA",
+      "alkohol": "6.2",
+      "styl": "New England IPA",
       "dalsi": "",
-      "raw": "Vik Southern Hemisphere | American IPA | 15° | 6,4% | Rodinný pivovar Vik"
+      "raw": "Clock Zlatý prasátko (2026) | New England IPA | 15° | 6,2% | Clock"
     },
     {
       "pozice": 8,
@@ -152,6 +152,16 @@
       "styl": "Cider",
       "dalsi": "",
       "raw": "Johannes Cyder Demi Sec | Cider | ° | 7% | Johannes Cyder"
+    },
+    {
+      "pozice": 16,
+      "pivovar": "",
+      "nazev": "Malt Worm Limo Rosehip",
+      "stupen": "0",
+      "alkohol": "0",
+      "styl": "Lemonade",
+      "dalsi": "",
+      "raw": "Malt Worm Limo Rosehip | Lemonade | 0° | 0%"
     }
   ]
 }
