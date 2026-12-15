@@ -1,6 +1,6 @@
 {
   "zdroj": "https://www.sedmstupnu.cz/",
-  "zmeneno": "2026-12-15 22:14",
+  "zmeneno": "2026-12-16 00:16",
   "metoda": "selektor",
   "piva": [
     {
@@ -75,13 +75,13 @@
     },
     {
       "pozice": 8,
-      "pivovar": "Blud",
-      "nazev": "Crispy Džus",
+      "pivovar": "Nozib",
+      "nazev": "Your Dad's",
       "stupen": "14",
-      "alkohol": "6.3",
-      "styl": "West Coast IPA",
+      "alkohol": "6.4",
+      "styl": "IPA",
       "dalsi": "",
-      "raw": "Blud | Crispy Džus | West Coast IPA · 6,3 % ABV | 14°"
+      "raw": "Nozib | Your Dad's | IPA · 6,4 % ABV | 14°"
     }
   ]
 }

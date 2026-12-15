@@ -1,6 +1,6 @@
 {
   "zdroj": "https://nubeerbar.cz/online-menu",
-  "zmeneno": "2026-12-13 20:08",
+  "zmeneno": "2026-12-16 00:16",
   "metoda": "selektor",
   "piva": [
     {
@@ -55,13 +55,13 @@
     },
     {
       "pozice": 6,
-      "pivovar": "AGENT",
-      "nazev": "NEW YEAR MILKSHAKE IPA",
-      "stupen": "15",
-      "alkohol": "6.2",
-      "styl": "MILKSHAKE IPA",
+      "pivovar": "ZICHOVEC",
+      "nazev": "NOTHING BUT LUNA",
+      "stupen": "17",
+      "alkohol": "7",
+      "styl": "NEIPA",
       "dalsi": "",
-      "raw": "AGENT NEW YEAR MILKSHAKE IPA 15° | MILKSHAKE IPA | 6.2%"
+      "raw": "ZICHOVEC NOTHING BUT LUNA 17° | NEIPA | 7%"
     },
     {
       "pozice": 7,
@@ -75,23 +75,23 @@
     },
     {
       "pozice": 8,
-      "pivovar": "MAZAK",
+      "pivovar": "MAZÁK",
       "nazev": "TEMNÁ VIŠEŇ",
       "stupen": "13",
       "alkohol": "5.7",
       "styl": "CHERRY SOUR",
       "dalsi": "",
-      "raw": "MAZAK TEMNÁ VIŠEŇ 13° | CHERRY SOUR | 5.7%"
+      "raw": "MAZÁK TEMNÁ VIŠEŇ 13° | CHERRY SOUR | 5.7%"
     },
     {
       "pozice": 9,
-      "pivovar": "MADCAT",
-      "nazev": "DRUNK REINDEER",
+      "pivovar": "BREWNICORN",
+      "nazev": "PUMPKIN SPICE LATTE",
       "stupen": "13",
-      "alkohol": "5.7",
-      "styl": "CHRISTMAS AMBER ALE",
+      "alkohol": "4.8",
+      "styl": "SPICED SOUR",
       "dalsi": "",
-      "raw": "MADCAT DRUNK REINDEER 13° | CHRISTMAS AMBER ALE | 5.7%"
+      "raw": "BREWNICORN PUMPKIN SPICE LATTE 13° | SPICED SOUR | 4.8%"
     },
     {
       "pozice": 10,
@@ -105,13 +105,13 @@
     },
     {
       "pozice": 11,
-      "pivovar": "RAVEN",
-      "nazev": "GRINCH SHAKE",
-      "stupen": "16",
-      "alkohol": "6",
-      "styl": "GREEN MILKSHAKE CHRISTMAS IPA",
+      "pivovar": "KLENOT",
+      "nazev": "SESSION BRUT IPA",
+      "stupen": "10",
+      "alkohol": "5.1",
+      "styl": "SESSION BRUT IPA",
       "dalsi": "",
-      "raw": "RAVEN GRINCH SHAKE 16° | GREEN MILKSHAKE CHRISTMAS IPA | 6%"
+      "raw": "KLENOT SESSION BRUT IPA 10° | SESSION BRUT IPA | 5.1%"
     }
   ]
 }

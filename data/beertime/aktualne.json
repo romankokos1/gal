@@ -1,6 +1,6 @@
 {
   "zdroj": "https://www.beertime.pub/",
-  "zmeneno": "2026-12-15 22:14",
+  "zmeneno": "2026-12-16 00:16",
   "metoda": "selektor",
   "piva": [
     {
@@ -96,12 +96,12 @@
     {
       "pozice": 10,
       "pivovar": "CHROUST",
-      "nazev": "Glögg",
-      "stupen": "14",
-      "alkohol": "5.5",
-      "styl": "Spiced Cherry Sour",
+      "nazev": "Štědrá IPA",
+      "stupen": "11",
+      "alkohol": "4.3",
+      "styl": "Session Hazy I.P.A.",
       "dalsi": "",
-      "raw": "CHROUST | Glögg | Spiced Cherry Sour 14°, Alc. 5,5%"
+      "raw": "CHROUST | Štědrá IPA | Session Hazy I.P.A. 11°, Alc. 4,3%"
     },
     {
       "pozice": 11,
