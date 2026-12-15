@@ -1,6 +1,6 @@
 {
   "zdroj": "https://maltworm.cz/dnes-na-cepu/",
-  "zmeneno": "2026-12-15 16:08",
+  "zmeneno": "2026-12-15 18:09",
   "metoda": "selektor",
   "piva": [
     {
@@ -15,13 +15,13 @@
     },
     {
       "pozice": 2,
-      "pivovar": "Dalešice",
-      "nazev": "Dalešická Desítka",
-      "stupen": "10",
-      "alkohol": "4",
+      "pivovar": "Kamenice nad Lipou",
+      "nazev": "Kamenická 11",
+      "stupen": "11",
+      "alkohol": "4.7",
       "styl": "Czech Pale Lager",
       "dalsi": "",
-      "raw": "Dalešická Desítka | Czech Pale Lager | 10° | 4% | Dalešice"
+      "raw": "Kamenická 11 | Czech Pale Lager | 11° | 4,7% | Kamenice nad Lipou"
     },
     {
       "pozice": 3,
@@ -35,23 +35,23 @@
     },
     {
       "pozice": 4,
-      "pivovar": "Mazák",
-      "nazev": "Zimní Pale Ale",
-      "stupen": "13",
-      "alkohol": "5.1",
-      "styl": "New England Pale Ale",
+      "pivovar": "MadCat",
+      "nazev": "Mosaic a tak...",
+      "stupen": "12",
+      "alkohol": "5.2",
+      "styl": "American Pale Ale",
       "dalsi": "",
-      "raw": "Mazák Zimní Pale Ale | New England Pale Ale | 13° | 5,1% | Mazák"
+      "raw": "MadCat Mosaic a tak... | American Pale Ale | 12° | 5,2% | MadCat"
     },
     {
       "pozice": 5,
-      "pivovar": "Twinberg",
-      "nazev": "Hoppy Whale 9",
-      "stupen": "13",
-      "alkohol": "5.6",
+      "pivovar": "Obora",
+      "nazev": "Ale NE",
+      "stupen": "12",
+      "alkohol": "5",
       "styl": "New England Pale Ale",
       "dalsi": "",
-      "raw": "Twinberg Hoppy Whale 9 | New England Pale Ale | 13° | 5,6% | Twinberg"
+      "raw": "Obora Ale NE | New England Pale Ale | 12° | 5% | Obora"
     },
     {
       "pozice": 6,

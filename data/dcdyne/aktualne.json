@@ -1,6 +1,6 @@
 {
   "zdroj": "https://dcdyne.com/",
-  "zmeneno": "2026-12-11 21:57",
+  "zmeneno": "2026-12-15 18:09",
   "metoda": "selektor",
   "piva": [
     {
@@ -15,23 +15,23 @@
     },
     {
       "pozice": 2,
-      "pivovar": "Pioneer",
-      "nazev": "Meruňka, mandarinka, kdoule Sour JAM",
+      "pivovar": "Čestmír",
+      "nazev": "Pink Guave + maracuja SOUR",
       "stupen": "",
       "alkohol": "",
       "styl": "",
       "dalsi": "",
-      "raw": "Meruňka, mandarinka, kdoule Sour JAM (Pioneer)"
+      "raw": "Pink Guave + maracuja SOUR (Čestmír)"
     },
     {
       "pozice": 3,
-      "pivovar": "Clock",
-      "nazev": "Tmavý ležák",
-      "stupen": "12",
+      "pivovar": "Čestmír",
+      "nazev": "IPA",
+      "stupen": "13",
       "alkohol": "",
       "styl": "",
       "dalsi": "",
-      "raw": "Tmavý ležák 12° (Clock)"
+      "raw": "IPA 13° (Čestmír)"
     },
     {
       "pozice": 4,
