@@ -1,6 +1,6 @@
 {
   "zdroj": "https://www.kmpcb.cz/",
-  "zmeneno": "2026-12-12 12:10",
+  "zmeneno": "2026-12-15 14:06",
   "metoda": "selektor",
   "piva": [
     {
@@ -15,13 +15,13 @@
     },
     {
       "pozice": 2,
-      "pivovar": "Hulvát",
-      "nazev": "ležák",
+      "pivovar": "Clock",
+      "nazev": "ANEŽKA",
       "stupen": "11",
       "alkohol": "",
-      "styl": "Ležák",
+      "styl": "",
       "dalsi": "",
-      "raw": "Hulvát ležák 11° sv.nef."
+      "raw": "Clock ANEŽKA 11° sv.nef."
     },
     {
       "pozice": 3,
@@ -55,16 +55,6 @@
     },
     {
       "pozice": 6,
-      "pivovar": "Kynšperský ZAJÍC",
-      "nazev": "Kynšperský ZAJÍC 12°",
-      "stupen": "12",
-      "alkohol": "",
-      "styl": "",
-      "dalsi": "",
-      "raw": "Kynšperský ZAJÍC 12° sv.nef."
-    },
-    {
-      "pozice": 7,
       "pivovar": "Č.Krumlov",
       "nazev": "NAKUŘOVANÁ",
       "stupen": "12",
@@ -72,6 +62,16 @@
       "styl": "",
       "dalsi": "",
       "raw": "Č.Krumlov NAKUŘOVANÁ 12° tm. nef."
+    },
+    {
+      "pozice": 7,
+      "pivovar": "Zichovec",
+      "nazev": "VÁNOČKA",
+      "stupen": "13",
+      "alkohol": "",
+      "styl": "",
+      "dalsi": "",
+      "raw": "Zichovec VÁNOČKA 13° sv.nef."
     },
     {
       "pozice": 8,
@@ -85,6 +85,16 @@
     },
     {
       "pozice": 9,
+      "pivovar": "Matuška",
+      "nazev": "VÁNOČNÍ Lager",
+      "stupen": "19",
+      "alkohol": "",
+      "styl": "",
+      "dalsi": "",
+      "raw": "Matuška VÁNOČNÍ Lager 19° nef."
+    },
+    {
+      "pozice": 10,
       "pivovar": "Cobolis",
       "nazev": "Bavorský inkvizitor XIII",
       "stupen": "13",
@@ -94,17 +104,17 @@
       "raw": "Cobolis Bavorský inkvizitor XIII 13° pšeničné"
     },
     {
-      "pozice": 10,
-      "pivovar": "Kocour",
-      "nazev": "SUMEČEK",
+      "pozice": 11,
+      "pivovar": "Chroust",
+      "nazev": "Štědrá IPA",
       "stupen": "11",
       "alkohol": "",
-      "styl": "APA",
+      "styl": "Session Hazy IPA",
       "dalsi": "",
-      "raw": "Kocour SUMEČEK 11° APA"
+      "raw": "Chroust Štědrá IPA 11° Session Hazy IPA"
     },
     {
-      "pozice": 11,
+      "pozice": 12,
       "pivovar": "Raven",
       "nazev": "SKY APA",
       "stupen": "12",
@@ -114,7 +124,7 @@
       "raw": "Raven SKY APA 12°"
     },
     {
-      "pozice": 12,
+      "pozice": 13,
       "pivovar": "Sibeeria",
       "nazev": "The Regifter",
       "stupen": "12",
@@ -124,7 +134,7 @@
       "raw": "Sibeeria The Regifter 12° Session IPA"
     },
     {
-      "pozice": 13,
+      "pozice": 14,
       "pivovar": "Č.Potoka",
       "nazev": "Cloud Scanner NEIPA",
       "stupen": "15",
@@ -134,7 +144,7 @@
       "raw": "Č.Potoka Cloud Scanner NEIPA 15° (Azacca/Motueka)"
     },
     {
-      "pozice": 14,
+      "pozice": 15,
       "pivovar": "Obora",
       "nazev": "Philadelphia SOUR",
       "stupen": "12",
@@ -144,7 +154,7 @@
       "raw": "Obora Philadelphia SOUR 12° (Malina)"
     },
     {
-      "pozice": 15,
+      "pozice": 16,
       "pivovar": "Sibeeria/Teenage",
       "nazev": "Ensemble Pastry Sour ALE",
       "stupen": "",
@@ -154,7 +164,7 @@
       "raw": "Sibeeria/Teenage Ensemble Pastry Sour ALE 6%Alc. (Curry, Mango, Banana)"
     },
     {
-      "pozice": 16,
+      "pozice": 17,
       "pivovar": "FunkyFluid",
       "nazev": "Gelato: Guilty Pleasure",
       "stupen": "",
@@ -164,7 +174,7 @@
       "raw": "FunkyFluid Gelato: Guilty Pleasure 5,5%Alc. Pastry SOUR (PL)"
     },
     {
-      "pozice": 17,
+      "pozice": 18,
       "pivovar": "Delirium",
       "nazev": "RED",
       "stupen": "",
@@ -174,7 +184,7 @@
       "raw": "Delirium RED 8%Alc. (BELGIE - VIŠEŇ)"
     },
     {
-      "pozice": 18,
+      "pozice": 19,
       "pivovar": "Mazák",
       "nazev": "VÁNOČNÍ STOUT",
       "stupen": "16",
@@ -184,7 +194,7 @@
       "raw": "Mazák VÁNOČNÍ STOUT 16°"
     },
     {
-      "pozice": 19,
+      "pozice": 20,
       "pivovar": "Postřižiny",
       "nazev": "NYKOLA Grep",
       "stupen": "",
