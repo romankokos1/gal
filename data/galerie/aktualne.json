@@ -1,6 +1,6 @@
 {
   "zdroj": "https://www.galeriepiva.cz/",
-  "zmeneno": "2026-12-14 18:46",
+  "zmeneno": "2026-12-15 14:38",
   "metoda": "nadpis",
   "piva": [
     {
@@ -25,23 +25,23 @@
     },
     {
       "pozice": 3,
-      "pivovar": "PREISLER",
-      "nazev": "Neipa S Citrou",
+      "pivovar": "SIBEERIA",
+      "nazev": "Fancy Flamingo",
       "stupen": "16",
       "alkohol": "7",
-      "styl": "NEIPA (citra, rhapzody, nelson)",
+      "styl": "NEIPA (citra, citra cryo, enigma, sabro, talus)",
       "dalsi": "",
-      "raw": "PREISLER – Neipa S Citrou 16°/7% NEIPA (citra, rhapzody, nelson)"
+      "raw": "SIBEERIA – Fancy Flamingo 16°/7% NEIPA (citra, citra cryo, enigma, sabro, talus)"
     },
     {
       "pozice": 4,
-      "pivovar": "CHROUST",
-      "nazev": "Anežka Ch.",
-      "stupen": "22",
-      "alkohol": "9.5",
-      "styl": "Triple NEIPA (citra, galaxy)",
+      "pivovar": "PIVEČKA",
+      "nazev": "Dry",
+      "stupen": "13",
+      "alkohol": "7.3",
+      "styl": "Brut IPA (summit, citra, mosaic, amarillo)",
       "dalsi": "",
-      "raw": "CHROUST – Anežka Ch. 22°/9,5% Triple NEIPA (citra, galaxy)"
+      "raw": "PIVEČKA – Dry 13°/7,3%/12IBU Brut IPA (summit, citra, mosaic, amarillo)"
     },
     {
       "pozice": 5,
