@@ -1,27 +1,27 @@
 {
   "zdroj": "https://www.galeriepiva.cz/",
-  "zmeneno": "2026-12-15 22:45",
+  "zmeneno": "2026-12-15 23:46",
   "metoda": "nadpis",
   "piva": [
     {
       "pozice": 1,
-      "pivovar": "RADOUŠ",
-      "nazev": "Nejlepší Vánoce",
-      "stupen": "12",
-      "alkohol": "4.8",
-      "styl": "světlý ležák (saaz shine, saaz comfort)",
+      "pivovar": "",
+      "nazev": "x°/y% světlý ležák",
+      "stupen": "",
+      "alkohol": "",
+      "styl": "",
       "dalsi": "",
-      "raw": "RADOUŠ – Nejlepší Vánoce 12°/4,8% světlý ležák (saaz shine, saaz comfort)"
+      "raw": "x°/y% světlý ležák"
     },
     {
       "pozice": 2,
-      "pivovar": "THRILLS",
-      "nazev": "Monday to Sunday",
-      "stupen": "11",
-      "alkohol": "5",
-      "styl": "session IPA (azure, pacific jam, motueka)",
+      "pivovar": "MATUŠKA",
+      "nazev": "Apollo Galaxy",
+      "stupen": "13",
+      "alkohol": "5.5",
+      "styl": "APA (apollo, galaxy, citra)",
       "dalsi": "",
-      "raw": "THRILLS – Monday to Sunday 11°/5% session IPA (azure, pacific jam, motueka)"
+      "raw": "MATUŠKA – Apollo Galaxy 13°/5,5%/45IBU APA (apollo, galaxy, citra)"
     },
     {
       "pozice": 3,
