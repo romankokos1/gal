@@ -1,17 +1,17 @@
 {
   "zdroj": "https://www.galeriepiva.cz/",
-  "zmeneno": "2026-12-15 14:38",
+  "zmeneno": "2026-12-15 19:11",
   "metoda": "nadpis",
   "piva": [
     {
       "pozice": 1,
-      "pivovar": "PROKOPÁK",
-      "nazev": "Tatin",
+      "pivovar": "RADOUŠ",
+      "nazev": "Nejlepší Vánoce",
       "stupen": "12",
-      "alkohol": "5",
-      "styl": "světlý ležák",
-      "dalsi": "RADOUŠ – Nejlepší Vánoce 12°/4,8% světlý ležák (saaz shine, saaz comfort)",
-      "raw": "PROKOPÁK – Tatin 12°/5% světlý ležák //NEXT// RADOUŠ – Nejlepší Vánoce 12°/4,8% světlý ležák (saaz shine, saaz comfort)"
+      "alkohol": "4.8",
+      "styl": "světlý ležák (saaz shine, saaz comfort)",
+      "dalsi": "",
+      "raw": "RADOUŠ – Nejlepší Vánoce 12°/4,8% světlý ležák (saaz shine, saaz comfort)"
     },
     {
       "pozice": 2,
