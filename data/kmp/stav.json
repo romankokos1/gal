@@ -1,8 +1,9 @@
 {
-  "chyby_v_rade": 0,
+  "chyby_v_rade": 1,
   "posledni_kontrola": "2026-12-14",
   "metoda": "selektor",
   "pocet_piv": 10,
   "posledni_zmena": "2026-12-14 21:48",
-  "posledni_chyba": "2026-11-15 23:16"
+  "posledni_chyba": "2026-12-15 07:42",
+  "chyba": "Stránku se nepodařilo stáhnout: HTTPSConnectionPool(host='www.klubmalychpivovaru.cz', port=443): Max retries exceeded with url: / (Caused by NewConnecti (vlastni); HTTPSConnectionPool(host='www.klubmalychpivovaru.cz', port=443): Max retries exceeded with url: / (Caused by NewConnecti (vlastni); HTTP"
 }
