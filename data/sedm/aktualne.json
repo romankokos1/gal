@@ -1,17 +1,17 @@
 {
   "zdroj": "https://www.sedmstupnu.cz/",
-  "zmeneno": "2026-12-15 20:11",
+  "zmeneno": "2026-12-15 22:14",
   "metoda": "selektor",
   "piva": [
     {
       "pozice": 1,
-      "pivovar": "Blud",
-      "nazev": "Lágr",
-      "stupen": "11",
-      "alkohol": "4.7",
+      "pivovar": "Jungberg",
+      "nazev": "300 Kurven",
+      "stupen": "10",
+      "alkohol": "4.1",
       "styl": "Lager",
       "dalsi": "",
-      "raw": "Blud | Lágr | Lager · 4,7 % ABV | 11°"
+      "raw": "Jungberg | 300 Kurven | Lager · 4,1 % ABV | 10°"
     },
     {
       "pozice": 2,
@@ -35,13 +35,13 @@
     },
     {
       "pozice": 4,
-      "pivovar": "Mad Cat",
-      "nazev": "Mosaic a tak..",
+      "pivovar": "Vik",
+      "nazev": "Small West",
       "stupen": "12",
-      "alkohol": "5.2",
-      "styl": "APA",
+      "alkohol": "5.1",
+      "styl": "Session West Coast IPA",
       "dalsi": "",
-      "raw": "Mad Cat | Mosaic a tak.. | APA · 5,2 % ABV | 12°"
+      "raw": "Vik | Small West | Session West Coast IPA · 5,1 % ABV | 12°"
     },
     {
       "pozice": 5,

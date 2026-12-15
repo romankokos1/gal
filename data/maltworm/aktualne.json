@@ -1,6 +1,6 @@
 {
   "zdroj": "https://maltworm.cz/dnes-na-cepu/",
-  "zmeneno": "2026-12-15 20:11",
+  "zmeneno": "2026-12-15 22:14",
   "metoda": "selektor",
   "piva": [
     {
@@ -85,13 +85,13 @@
     },
     {
       "pozice": 9,
-      "pivovar": "Rodinný pivovar Zichovec",
-      "nazev": "Thyme Is Now",
-      "stupen": "12",
-      "alkohol": "5.1",
-      "styl": "Lime & Thyme Gose",
+      "pivovar": "Sibeeria",
+      "nazev": "The Candle Keeper",
+      "stupen": "19",
+      "alkohol": "6.8",
+      "styl": "Pastry Sour Ale",
       "dalsi": "",
-      "raw": "Zichovec Thyme Is Now | Lime & Thyme Gose | 12° | 5,1% | Rodinný pivovar Zichovec"
+      "raw": "Sibeeria The Candle Keeper | Pastry Sour Ale | 19° | 6,8% | Sibeeria"
     },
     {
       "pozice": 10,
