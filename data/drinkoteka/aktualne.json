@@ -1,6 +1,6 @@
 {
   "zdroj": "https://drinkoteka.cz/",
-  "zmeneno": "2026-12-16 16:25",
+  "zmeneno": "2026-12-16 18:27",
   "metoda": "selektor",
   "piva": [
     {
@@ -109,9 +109,9 @@
       "nazev": "Marylou",
       "stupen": "",
       "alkohol": "5.2",
-      "styl": "Pale Ale - New England",
+      "styl": "Hazy Pale Ale",
       "dalsi": "",
-      "raw": "Marylou | Pale Ale - New England · 5.2% | Verdant"
+      "raw": "Marylou | Hazy Pale Ale · 5.2% | Verdant"
     }
   ]
 }
