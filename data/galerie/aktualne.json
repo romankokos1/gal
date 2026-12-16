@@ -1,6 +1,6 @@
 {
   "zdroj": "https://www.galeriepiva.cz/",
-  "zmeneno": "2026-12-16 16:57",
+  "zmeneno": "2026-12-16 19:58",
   "metoda": "nadpis",
   "piva": [
     {
@@ -15,13 +15,13 @@
     },
     {
       "pozice": 2,
-      "pivovar": "MATUŠKA",
-      "nazev": "Apollo Galaxy",
-      "stupen": "13",
-      "alkohol": "5.5",
-      "styl": "APA (apollo, galaxy, citra)",
+      "pivovar": "MAZÁK",
+      "nazev": "Dáreček",
+      "stupen": "12",
+      "alkohol": "5.2",
+      "styl": "Session IPA (strata, taiheke, eris)",
       "dalsi": "",
-      "raw": "MATUŠKA – Apollo Galaxy 13°/5,5%/45IBU APA (apollo, galaxy, citra)"
+      "raw": "MAZÁK – Dáreček 12°/5,2% Session IPA (strata, taiheke, eris)"
     },
     {
       "pozice": 3,
