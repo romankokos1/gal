@@ -1,6 +1,6 @@
 {
   "zdroj": "https://beerspotprague.cz/beer-list/",
-  "zmeneno": "2026-12-12 18:16",
+  "zmeneno": "2026-12-16 16:25",
   "metoda": "selektor",
   "piva": [
     {
@@ -65,33 +65,33 @@
     },
     {
       "pozice": 7,
-      "pivovar": "Chroust",
-      "nazev": "Štědrá IPA (2025)",
+      "pivovar": "Mazák",
+      "nazev": "Vánoční IPA",
       "stupen": "",
-      "alkohol": "4.3",
-      "styl": "IPA - Session",
+      "alkohol": "6.7",
+      "styl": "IPA - American",
       "dalsi": "",
-      "raw": "Štědrá IPA (2025) | IPA - Session | 4.3% ABV | Chroust"
+      "raw": "Vánoční IPA | IPA - American | 6.7% ABV | Pivovar Mazák"
     },
     {
       "pozice": 8,
-      "pivovar": "Pioneer Beer",
-      "nazev": "SOUR JAM - Meruňka, Mandarinka, Kdoule",
+      "pivovar": "SQBRU [skjuːbru]",
+      "nazev": "Ornatus",
       "stupen": "",
-      "alkohol": "5",
-      "styl": "Sour - Fruited",
+      "alkohol": "6.8",
+      "styl": "Sour - Fruited Gose",
       "dalsi": "",
-      "raw": "SOUR JAM - Meruňka, Mandarinka, Kdoule | Sour - Fruited | 5% ABV | Pioneer Beer"
+      "raw": "Ornatus | Sour - Fruited Gose | 6.8% ABV | SQBRU [skjuːbru]"
     },
     {
       "pozice": 9,
-      "pivovar": "černý potoka",
-      "nazev": "Cloud Scanner (Motueka / Nelson)",
+      "pivovar": "Hope",
+      "nazev": "Evermore",
       "stupen": "",
-      "alkohol": "6.5",
-      "styl": "IPA - New England",
+      "alkohol": "6.1",
+      "styl": "IPA - Other",
       "dalsi": "",
-      "raw": "Cloud Scanner (Motueka / Nelson) | IPA - New England | 6.5% ABV | černý potoka"
+      "raw": "Evermore | IPA - Other | 6.1% ABV | Hope Brewing Co."
     },
     {
       "pozice": 10,

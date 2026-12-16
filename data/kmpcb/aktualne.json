@@ -1,6 +1,6 @@
 {
   "zdroj": "https://www.kmpcb.cz/",
-  "zmeneno": "2026-12-15 14:06",
+  "zmeneno": "2026-12-16 16:25",
   "metoda": "selektor",
   "piva": [
     {
@@ -105,6 +105,16 @@
     },
     {
       "pozice": 11,
+      "pivovar": "Potmehúd",
+      "nazev": "Weizenbock",
+      "stupen": "16",
+      "alkohol": "",
+      "styl": "pšeničné",
+      "dalsi": "",
+      "raw": "-> Potmehúd Weizenbock 16° pšeničné"
+    },
+    {
+      "pozice": 12,
       "pivovar": "Chroust",
       "nazev": "Štědrá IPA",
       "stupen": "11",
@@ -114,17 +124,17 @@
       "raw": "Chroust Štědrá IPA 11° Session Hazy IPA"
     },
     {
-      "pozice": 12,
-      "pivovar": "Raven",
-      "nazev": "SKY APA",
+      "pozice": 13,
+      "pivovar": "Clock",
+      "nazev": "Tekutý KAPŘÍK",
       "stupen": "12",
       "alkohol": "",
-      "styl": "",
+      "styl": "Brut IPA",
       "dalsi": "",
-      "raw": "Raven SKY APA 12°"
+      "raw": "Clock Tekutý KAPŘÍK 12° Brut IPA"
     },
     {
-      "pozice": 13,
+      "pozice": 14,
       "pivovar": "Sibeeria",
       "nazev": "The Regifter",
       "stupen": "12",
@@ -134,7 +144,7 @@
       "raw": "Sibeeria The Regifter 12° Session IPA"
     },
     {
-      "pozice": 14,
+      "pozice": 15,
       "pivovar": "Č.Potoka",
       "nazev": "Cloud Scanner NEIPA",
       "stupen": "15",
@@ -144,7 +154,7 @@
       "raw": "Č.Potoka Cloud Scanner NEIPA 15° (Azacca/Motueka)"
     },
     {
-      "pozice": 15,
+      "pozice": 16,
       "pivovar": "Obora",
       "nazev": "Philadelphia SOUR",
       "stupen": "12",
@@ -154,7 +164,7 @@
       "raw": "Obora Philadelphia SOUR 12° (Malina)"
     },
     {
-      "pozice": 16,
+      "pozice": 17,
       "pivovar": "Sibeeria/Teenage",
       "nazev": "Ensemble Pastry Sour ALE",
       "stupen": "",
@@ -164,7 +174,7 @@
       "raw": "Sibeeria/Teenage Ensemble Pastry Sour ALE 6%Alc. (Curry, Mango, Banana)"
     },
     {
-      "pozice": 17,
+      "pozice": 18,
       "pivovar": "FunkyFluid",
       "nazev": "Gelato: Guilty Pleasure",
       "stupen": "",
@@ -174,7 +184,7 @@
       "raw": "FunkyFluid Gelato: Guilty Pleasure 5,5%Alc. Pastry SOUR (PL)"
     },
     {
-      "pozice": 18,
+      "pozice": 19,
       "pivovar": "Delirium",
       "nazev": "RED",
       "stupen": "",
@@ -184,7 +194,7 @@
       "raw": "Delirium RED 8%Alc. (BELGIE - VIŠEŇ)"
     },
     {
-      "pozice": 19,
+      "pozice": 20,
       "pivovar": "Mazák",
       "nazev": "VÁNOČNÍ STOUT",
       "stupen": "16",
@@ -194,7 +204,7 @@
       "raw": "Mazák VÁNOČNÍ STOUT 16°"
     },
     {
-      "pozice": 20,
+      "pozice": 21,
       "pivovar": "Postřižiny",
       "nazev": "NYKOLA Grep",
       "stupen": "",

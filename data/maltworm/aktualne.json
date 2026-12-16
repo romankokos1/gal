@@ -1,6 +1,6 @@
 {
   "zdroj": "https://maltworm.cz/dnes-na-cepu/",
-  "zmeneno": "2026-12-16 00:16",
+  "zmeneno": "2026-12-16 16:25",
   "metoda": "selektor",
   "piva": [
     {
@@ -25,6 +25,16 @@
     },
     {
       "pozice": 3,
+      "pivovar": "Giesinger",
+      "nazev": "Erhellung",
+      "stupen": "12",
+      "alkohol": "5.3",
+      "styl": "Kellerbier",
+      "dalsi": "",
+      "raw": "Giesinger Erhellung | Kellerbier | 12° | 5,3% | Giesinger"
+    },
+    {
+      "pozice": 4,
       "pivovar": "MadCat",
       "nazev": "Mosaic a tak...",
       "stupen": "12",
@@ -34,7 +44,7 @@
       "raw": "MadCat Mosaic a tak... | American Pale Ale | 12° | 5,2% | MadCat"
     },
     {
-      "pozice": 4,
+      "pozice": 5,
       "pivovar": "Obora",
       "nazev": "Ale NE",
       "stupen": "12",
@@ -44,7 +54,7 @@
       "raw": "Obora Ale NE | New England Pale Ale | 12° | 5% | Obora"
     },
     {
-      "pozice": 5,
+      "pozice": 6,
       "pivovar": "Rodinný pivovar Vik",
       "nazev": "Lost In Strata",
       "stupen": "14",
@@ -54,7 +64,7 @@
       "raw": "Vik Lost In Strata | American IPA | 14° | 6,3% | Rodinný pivovar Vik"
     },
     {
-      "pozice": 6,
+      "pozice": 7,
       "pivovar": "Clock",
       "nazev": "Zlatý prasátko (2026)",
       "stupen": "15",
@@ -64,7 +74,7 @@
       "raw": "Clock Zlatý prasátko (2026) | New England IPA | 15° | 6,2% | Clock"
     },
     {
-      "pozice": 7,
+      "pozice": 8,
       "pivovar": "MadCat",
       "nazev": "Cherry Poppyns",
       "stupen": "13",
@@ -74,7 +84,7 @@
       "raw": "MadCat Cherry Poppyns | Sour Cherry & Poppy & Vanilla Sour Ale | 13° | 4,5% | MadCat"
     },
     {
-      "pozice": 8,
+      "pozice": 9,
       "pivovar": "Sibeeria",
       "nazev": "The Candle Keeper",
       "stupen": "19",
@@ -84,7 +94,27 @@
       "raw": "Sibeeria The Candle Keeper | Pastry Sour Ale | 19° | 6,8% | Sibeeria"
     },
     {
-      "pozice": 9,
+      "pozice": 10,
+      "pivovar": "Clock",
+      "nazev": "Krystus",
+      "stupen": "7",
+      "alkohol": "0.5",
+      "styl": "Non-Alcoholic New England IPA",
+      "dalsi": "",
+      "raw": "Clock Krystus | Non-Alcoholic New England IPA | 7° | 0,5% | Clock"
+    },
+    {
+      "pozice": 11,
+      "pivovar": "JBM Brew Lab/AnOttter One",
+      "nazev": "Grey Days",
+      "stupen": "14",
+      "alkohol": "6",
+      "styl": "Flavoured Dubbel",
+      "dalsi": "",
+      "raw": "JBM Grey Days | Flavoured Dubbel | 14° | 6% | JBM Brew Lab/AnOttter One"
+    },
+    {
+      "pozice": 12,
       "pivovar": "Chruost",
       "nazev": "Chroust Anežka Ch.",
       "stupen": "22",
@@ -94,27 +124,7 @@
       "raw": "Chroust Anežka Ch. | Double New England IPA | 22° | 10,1% | Chruost"
     },
     {
-      "pozice": 10,
-      "pivovar": "Rodinný pivovar Zichovec",
-      "nazev": "Ježíšek (2026)",
-      "stupen": "18",
-      "alkohol": "8",
-      "styl": "Double IPA",
-      "dalsi": "",
-      "raw": "Zichovec Ježíšek (2026) | Double IPA | 18° | 8% | Rodinný pivovar Zichovec"
-    },
-    {
-      "pozice": 11,
-      "pivovar": "Clock",
-      "nazev": "No Idols! Double IPA",
-      "stupen": "19",
-      "alkohol": "7.6",
-      "styl": "Double IPA",
-      "dalsi": "",
-      "raw": "Clock No Idols! Double IPA | Double IPA | 19° | 7,6% | Clock"
-    },
-    {
-      "pozice": 12,
+      "pozice": 13,
       "pivovar": "Sudden Death Brewing Co.",
       "nazev": "LV-426",
       "stupen": "19",
@@ -124,7 +134,7 @@
       "raw": "Sudden Death LV-426 | Double NEIPA | 19° | 8% | Sudden Death Brewing Co."
     },
     {
-      "pozice": 13,
+      "pozice": 14,
       "pivovar": "Van Honsebrouck",
       "nazev": "Kasteel Rouge",
       "stupen": "18",
@@ -134,7 +144,7 @@
       "raw": "Van Honsebrouck Kasteel Rouge | Belgian Strong Dark Ale/Kriek | 18° | 8% | Van Honsebrouck"
     },
     {
-      "pozice": 14,
+      "pozice": 15,
       "pivovar": "Johannes Cyder",
       "nazev": "Demi Sec",
       "stupen": "",
@@ -144,7 +154,7 @@
       "raw": "Johannes Cyder Demi Sec | Cider | ° | 7% | Johannes Cyder"
     },
     {
-      "pozice": 15,
+      "pozice": 16,
       "pivovar": "",
       "nazev": "Malt Worm Limo Rosehip",
       "stupen": "0",

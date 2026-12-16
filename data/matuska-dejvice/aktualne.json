@@ -1,6 +1,6 @@
 {
   "zdroj": "https://script.google.com/macros/s/AKfycbxr-NJuTt9ujr3HV01EbTPsczwLapK1ej_BzNaODyn9Jotj3iE_LzBcKvrsjbzV0kI/exec",
-  "zmeneno": "2026-12-10 14:44",
+  "zmeneno": "2026-12-16 16:25",
   "metoda": "selektor",
   "piva": [
     {
@@ -95,13 +95,13 @@
     },
     {
       "pozice": 10,
-      "pivovar": "Matuška",
-      "nazev": "AUTOMAT OG IV.",
-      "stupen": "14",
-      "alkohol": "",
-      "styl": "COLD IPA",
+      "pivovar": "PREISLER",
+      "nazev": "NEIPA S CITROU",
+      "stupen": "16",
+      "alkohol": "7",
+      "styl": "NEIPA",
       "dalsi": "",
-      "raw": "AUTOMAT OG IV. | COLD IPA | 14° | 0.059"
+      "raw": "PREISLER - NEIPA S CITROU | NEIPA | 16° | 7 %"
     }
   ]
 }

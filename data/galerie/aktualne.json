@@ -1,17 +1,17 @@
 {
   "zdroj": "https://www.galeriepiva.cz/",
-  "zmeneno": "2026-12-15 23:46",
+  "zmeneno": "2026-12-16 16:25",
   "metoda": "nadpis",
   "piva": [
     {
       "pozice": 1,
-      "pivovar": "",
-      "nazev": "x°/y% světlý ležák",
-      "stupen": "",
-      "alkohol": "",
-      "styl": "",
+      "pivovar": "PREISLER",
+      "nazev": "Tvrdá Práce",
+      "stupen": "12",
+      "alkohol": "5.2",
+      "styl": "světlý ležák",
       "dalsi": "",
-      "raw": "x°/y% světlý ležák"
+      "raw": "PREISLER – Tvrdá Práce 12°/5,2% světlý ležák"
     },
     {
       "pozice": 2,

@@ -1,6 +1,6 @@
 {
   "zdroj": "https://zlycasy.eu/section:prostredni-bar",
-  "zmeneno": "2026-12-14 15:42",
+  "zmeneno": "2026-12-16 16:25",
   "metoda": "selektor",
   "piva": [
     {
@@ -75,13 +75,13 @@
     },
     {
       "pozice": 8,
-      "pivovar": "Bad Flash",
-      "nazev": "Lost Chance",
-      "stupen": "14",
-      "alkohol": "6",
-      "styl": "India Pale Ale",
+      "pivovar": "Preisler",
+      "nazev": "Geralt z Riwaky NEIPA",
+      "stupen": "18",
+      "alkohol": "",
+      "styl": "4l",
       "dalsi": "",
-      "raw": "Bad Flash Lost Chance 14° | India Pale Ale | 6%"
+      "raw": "Preisler Geralt z Riwaky 18° NEIPA | 4l"
     },
     {
       "pozice": 9,
@@ -116,12 +116,12 @@
     {
       "pozice": 12,
       "pivovar": "Bad Flash",
-      "nazev": "Staročeská Stupická",
+      "nazev": "Prostě ležák",
       "stupen": "12",
       "alkohol": "",
-      "styl": "světlý ležák",
+      "styl": "Světlý ležák",
       "dalsi": "",
-      "raw": "Bad Flash Staročeská Stupická 12° | světlý ležák"
+      "raw": "Bad Flash Prostě ležák 12° | Světlý ležák"
     }
   ]
 }

@@ -1,6 +1,6 @@
 {
   "zdroj": "https://www.klubmalychpivovaru.cz/",
-  "zmeneno": "2026-12-14 21:48",
+  "zmeneno": "2026-12-16 16:25",
   "metoda": "selektor",
   "piva": [
     {
@@ -95,13 +95,13 @@
     },
     {
       "pozice": 10,
-      "pivovar": "Radouš",
-      "nazev": "Stodolní",
+      "pivovar": "Stadioner",
+      "nazev": "Požárník",
       "stupen": "10",
-      "alkohol": "4",
+      "alkohol": "4.2",
       "styl": "světlé výčepní",
       "dalsi": "",
-      "raw": "Radouš - Stodolní, světlé výčepní, 10° sv. nef., 4% vol. Alc, 28 IBU"
+      "raw": "Stadioner - Požárník, světlé výčepní, 10° sv. nef., 4, 2% vol. Alc"
     }
   ]
 }

@@ -1,6 +1,6 @@
 {
   "zdroj": "https://www.facebook.com/barnapalme/",
-  "zmeneno": "2026-12-15 17:01",
+  "zmeneno": "2026-12-16 11:57",
   "metoda": "rucne",
   "piva": [
     {
@@ -35,13 +35,13 @@
     },
     {
       "pozice": 4,
-      "pivovar": "Radouš",
-      "nazev": "Nejlepší Vánoce",
-      "stupen": "12",
+      "pivovar": "Clock",
+      "nazev": "Red Baron Smoked",
+      "stupen": "13",
       "alkohol": "",
-      "styl": "světlý ležák",
+      "styl": "Lager",
       "dalsi": "",
-      "raw": "Radouš Nejlepší Vánoce světlý ležák 12"
+      "raw": "Clock Red Baron Smoked Lager 13"
     },
     {
       "pozice": 5,

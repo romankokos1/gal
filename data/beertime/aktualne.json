@@ -1,6 +1,6 @@
 {
   "zdroj": "https://www.beertime.pub/",
-  "zmeneno": "2026-12-16 00:16",
+  "zmeneno": "2026-12-16 16:25",
   "metoda": "selektor",
   "piva": [
     {
@@ -106,12 +106,12 @@
     {
       "pozice": 11,
       "pivovar": "MAZÁK",
-      "nazev": "Vánocní Stout",
+      "nazev": "Vánoční Stout",
       "stupen": "15",
       "alkohol": "6.3",
       "styl": "Stout",
       "dalsi": "",
-      "raw": "MAZÁK | Vánocní Stout | Stout 15°, Alc. 6,3%, IBU 40"
+      "raw": "MAZÁK | Vánoční Stout | Stout 15°, Alc. 6,3%, IBU 40"
     },
     {
       "pozice": 12,
