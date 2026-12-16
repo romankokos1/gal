@@ -1,6 +1,6 @@
 {
   "zdroj": "https://nubeerbar.cz/online-menu",
-  "zmeneno": "2026-12-16 00:16",
+  "zmeneno": "2026-12-16 20:28",
   "metoda": "selektor",
   "piva": [
     {
@@ -65,23 +65,23 @@
     },
     {
       "pozice": 7,
-      "pivovar": "BLUD",
-      "nazev": "CRISPY DŽUS",
-      "stupen": "14",
-      "alkohol": "6.3",
-      "styl": "WEST COAST IPA",
+      "pivovar": "MAISEL’S",
+      "nazev": "WEISSE BAJUWARUS",
+      "stupen": "17",
+      "alkohol": "7.5",
+      "styl": "WEIZENBOCK",
       "dalsi": "",
-      "raw": "BLUD CRISPY DŽUS 14° | WEST COAST IPA | 6.3%"
+      "raw": "MAISEL’S WEISSE BAJUWARUS 17° | WEIZENBOCK | 7.5%"
     },
     {
       "pozice": 8,
-      "pivovar": "MAZÁK",
-      "nazev": "TEMNÁ VIŠEŇ",
-      "stupen": "13",
-      "alkohol": "5.7",
-      "styl": "CHERRY SOUR",
+      "pivovar": "MORDYŘ",
+      "nazev": "WEST COAST IPA",
+      "stupen": "14",
+      "alkohol": "5.5",
+      "styl": "WEST COAST IPA",
       "dalsi": "",
-      "raw": "MAZÁK TEMNÁ VIŠEŇ 13° | CHERRY SOUR | 5.7%"
+      "raw": "MORDYŘ WEST COAST IPA 14° | WEST COAST IPA | 5.5%"
     },
     {
       "pozice": 9,

@@ -1,6 +1,6 @@
 {
   "zdroj": "https://www.beertime.pub/",
-  "zmeneno": "2026-12-16 16:25",
+  "zmeneno": "2026-12-16 20:28",
   "metoda": "selektor",
   "piva": [
     {
@@ -146,12 +146,12 @@
     {
       "pozice": 15,
       "pivovar": "OUD BEERSEL",
-      "nazev": "Earl Grey Tea",
+      "nazev": "Cortese Grape",
       "stupen": "",
-      "alkohol": "6.8",
-      "styl": "Lambic Infused with Tea",
+      "alkohol": "8",
+      "styl": "Lambic Infused with Grape Alc.",
       "dalsi": "",
-      "raw": "OUD BEERSEL | Earl Grey Tea | Lambic Infused with Tea, Alc. 6,8%"
+      "raw": "OUD BEERSEL | Cortese Grape | Lambic Infused with Grape Alc. 8%"
     }
   ]
 }

@@ -1,6 +1,6 @@
 {
   "zdroj": "https://zk.vhost.cz/",
-  "zmeneno": "2026-12-14 13:40",
+  "zmeneno": "2026-12-16 20:28",
   "metoda": "selektor",
   "piva": [
     {
@@ -56,12 +56,12 @@
     {
       "pozice": 6,
       "pivovar": "Zlatá kráva",
-      "nazev": "ANDĚL",
+      "nazev": "JUICY PAMELA",
       "stupen": "13",
       "alkohol": "",
-      "styl": "Světlý spodně kvašený speciál",
+      "styl": "Šťavnatá, zakalená IPA s výrazným aroma tropického ovoce a s nižší hořkostí",
       "dalsi": "",
-      "raw": "Zlatá kráva | 13 ANDĚL | Světlý spodně kvašený speciál. Klasické české pivo s lahodnou plností, vyváženou chmelovou chutí, jemným řízem a zlatavou barvou. Vyšší, ale lahodná hořkost piva, je dosažena trojitým dávkováním chmele."
+      "raw": "Zlatá kráva | 13 JUICY PAMELA | Šťavnatá, zakalená IPA s výrazným aroma tropického ovoce a s nižší hořkostí."
     },
     {
       "pozice": 7,

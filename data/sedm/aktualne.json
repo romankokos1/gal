@@ -1,6 +1,6 @@
 {
   "zdroj": "https://www.sedmstupnu.cz/",
-  "zmeneno": "2026-12-16 00:16",
+  "zmeneno": "2026-12-16 20:28",
   "metoda": "selektor",
   "piva": [
     {
@@ -15,13 +15,13 @@
     },
     {
       "pozice": 2,
-      "pivovar": "Nozib",
-      "nazev": "Winter Harvest",
+      "pivovar": "Blud",
+      "nazev": "Nebuď Kyselej",
       "stupen": "13",
-      "alkohol": "5.5",
+      "alkohol": "5.4",
       "styl": "Sour",
       "dalsi": "",
-      "raw": "Nozib | Winter Harvest | Sour · 5,5 % ABV | 13°"
+      "raw": "Blud | Nebuď Kyselej | Sour · 5,4 % ABV | 13°"
     },
     {
       "pozice": 3,
