@@ -1,6 +1,6 @@
 {
   "zdroj": "https://www.galeriepiva.cz/",
-  "zmeneno": "2026-12-16 19:58",
+  "zmeneno": "2026-12-16 21:00",
   "metoda": "nadpis",
   "piva": [
     {
@@ -25,13 +25,13 @@
     },
     {
       "pozice": 3,
-      "pivovar": "SIBEERIA",
-      "nazev": "Fancy Flamingo",
-      "stupen": "16",
-      "alkohol": "7",
-      "styl": "NEIPA (citra, citra cryo, enigma, sabro, talus)",
-      "dalsi": "NOZIB – Silent Night 14°/6%/55IBU West Coast IPA (nelson, simcoe)",
-      "raw": "SIBEERIA – Fancy Flamingo 16°/7% NEIPA (citra, citra cryo, enigma, sabro, talus) //NEXT// NOZIB – Silent Night 14°/6%/55IBU West Coast IPA (nelson, simcoe)"
+      "pivovar": "NOZIB",
+      "nazev": "Silent Night",
+      "stupen": "14",
+      "alkohol": "6",
+      "styl": "West Coast IPA (nelson, simcoe)",
+      "dalsi": "",
+      "raw": "NOZIB – Silent Night 14°/6%/55IBU West Coast IPA (nelson, simcoe)"
     },
     {
       "pozice": 4,
