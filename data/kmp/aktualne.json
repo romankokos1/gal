@@ -1,6 +1,6 @@
 {
   "zdroj": "https://www.klubmalychpivovaru.cz/",
-  "zmeneno": "2026-12-16 22:30",
+  "zmeneno": "2026-12-17 00:32",
   "metoda": "selektor",
   "piva": [
     {
@@ -75,13 +75,13 @@
     },
     {
       "pozice": 8,
-      "pivovar": "Permon",
-      "nazev": "P.A.P.A.",
+      "pivovar": "CLOCK",
+      "nazev": "Clock",
       "stupen": "12",
       "alkohol": "5",
       "styl": "American Pale Ale",
       "dalsi": "",
-      "raw": "Permon - P.A.P.A., American Pale Ale, 12° sv. nef., 5% vol. Alc, 35 IBU"
+      "raw": "CLOCK - Clock, American Pale Ale, 12° sv. nef., 5% vol. Alc"
     },
     {
       "pozice": 9,

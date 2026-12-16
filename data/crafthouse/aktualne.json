@@ -1,6 +1,6 @@
 {
   "zdroj": "https://www.crafthouse.cz/en/",
-  "zmeneno": "2026-12-16 22:30",
+  "zmeneno": "2026-12-17 00:32",
   "metoda": "selektor",
   "piva": [
     {
@@ -145,13 +145,13 @@
     },
     {
       "pozice": 15,
-      "pivovar": "ZICHOVEC",
-      "nazev": "Nectar of Happiness 17",
+      "pivovar": "The Barn Beer Co.",
+      "nazev": "Barney's Christmas Dreaming 2026",
       "stupen": "",
-      "alkohol": "7",
+      "alkohol": "6",
       "styl": "IPA - New England / Hazy",
       "dalsi": "",
-      "raw": "Nectar of Happiness 17 | IPA - New England / Hazy | 7% ABV | Pivovar ZICHOVEC / CZ"
+      "raw": "Barney's Christmas Dreaming 2026 | IPA - New England / Hazy | 6% ABV | The Barn Beer Co. / CZ"
     },
     {
       "pozice": 16,
