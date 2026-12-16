@@ -1,6 +1,6 @@
 {
   "zdroj": "https://dcdyne.com/",
-  "zmeneno": "2026-12-15 18:09",
+  "zmeneno": "2026-12-16 22:30",
   "metoda": "selektor",
   "piva": [
     {
@@ -25,13 +25,13 @@
     },
     {
       "pozice": 3,
-      "pivovar": "Čestmír",
-      "nazev": "IPA",
-      "stupen": "13",
+      "pivovar": "VIK",
+      "nazev": "Cloudy Session Hazy IPA",
+      "stupen": "12",
       "alkohol": "",
       "styl": "",
       "dalsi": "",
-      "raw": "IPA 13° (Čestmír)"
+      "raw": "Cloudy Session Hazy IPA 12° (VIK)"
     },
     {
       "pozice": 4,

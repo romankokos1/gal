@@ -1,6 +1,6 @@
 {
   "zdroj": "https://www.pivniceclock.cz/nabidka/",
-  "zmeneno": "2026-12-15 16:08",
+  "zmeneno": "2026-12-16 22:30",
   "metoda": "nadpis",
   "piva": [
     {
@@ -16,12 +16,12 @@
     {
       "pozice": 2,
       "pivovar": "Clock",
-      "nazev": "Glee",
+      "nazev": "Hex",
       "stupen": "11",
       "alkohol": "",
-      "styl": "Gluten Reduced PA",
+      "styl": "Modern Pale Ale",
       "dalsi": "",
-      "raw": "11° Glee (Gluten Reduced PA)"
+      "raw": "11° Hex (Modern Pale Ale)"
     },
     {
       "pozice": 3,

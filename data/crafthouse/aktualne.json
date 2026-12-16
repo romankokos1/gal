@@ -1,6 +1,6 @@
 {
   "zdroj": "https://www.crafthouse.cz/en/",
-  "zmeneno": "2026-12-14 00:12",
+  "zmeneno": "2026-12-16 22:30",
   "metoda": "selektor",
   "piva": [
     {
@@ -155,13 +155,13 @@
     },
     {
       "pozice": 16,
-      "pivovar": "Sibeeria",
-      "nazev": "Smoke Lady",
+      "pivovar": "Chroust",
+      "nazev": "Sabat",
       "stupen": "",
-      "alkohol": "5.5",
-      "styl": "Rauchbier",
+      "alkohol": "6.2",
+      "styl": "IPA - Black / Cascadian Dark Ale",
       "dalsi": "",
-      "raw": "Smoke Lady | Rauchbier | 5.5% ABV | Sibeeria Brewery / CZ"
+      "raw": "Sabat | IPA - Black / Cascadian Dark Ale | 6.2% ABV | Chroust / CZ"
     },
     {
       "pozice": 17,

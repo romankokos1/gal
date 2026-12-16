@@ -1,6 +1,6 @@
 {
   "zdroj": "https://www.beertime.pub/",
-  "zmeneno": "2026-12-16 20:28",
+  "zmeneno": "2026-12-16 22:30",
   "metoda": "selektor",
   "piva": [
     {
@@ -76,12 +76,12 @@
     {
       "pozice": 8,
       "pivovar": "RAVEN",
-      "nazev": "Belgian Christmas",
-      "stupen": "21",
-      "alkohol": "9",
-      "styl": "Spiced Trippel",
+      "nazev": "Sour Christmas",
+      "stupen": "14",
+      "alkohol": "6",
+      "styl": "Pomelo - Pear Sour Ale",
       "dalsi": "",
-      "raw": "RAVEN | Belgian Christmas | Spiced Trippel 21°, Alc. 9%"
+      "raw": "RAVEN | Sour Christmas | Pomelo - Pear Sour Ale 14°, Alc. 6%"
     },
     {
       "pozice": 9,

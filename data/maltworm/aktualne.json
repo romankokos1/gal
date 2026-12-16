@@ -1,6 +1,6 @@
 {
   "zdroj": "https://maltworm.cz/dnes-na-cepu/",
-  "zmeneno": "2026-12-16 16:25",
+  "zmeneno": "2026-12-16 22:30",
   "metoda": "selektor",
   "piva": [
     {
@@ -15,23 +15,23 @@
     },
     {
       "pozice": 2,
-      "pivovar": "Kamenice nad Lipou",
-      "nazev": "Kamenická 11",
+      "pivovar": "MadCat",
+      "nazev": "Jedenáctka",
       "stupen": "11",
-      "alkohol": "4.7",
-      "styl": "Czech Pale Lager",
+      "alkohol": "4.5",
+      "styl": "Pale Lager",
       "dalsi": "",
-      "raw": "Kamenická 11 | Czech Pale Lager | 11° | 4,7% | Kamenice nad Lipou"
+      "raw": "MadCat Jedenáctka | Pale Lager | 11° | 4,5% | MadCat"
     },
     {
       "pozice": 3,
-      "pivovar": "Giesinger",
-      "nazev": "Erhellung",
-      "stupen": "12",
-      "alkohol": "5.3",
-      "styl": "Kellerbier",
+      "pivovar": "Tegernsee",
+      "nazev": "Hell",
+      "stupen": "11",
+      "alkohol": "4.8",
+      "styl": "Münchener Helles",
       "dalsi": "",
-      "raw": "Giesinger Erhellung | Kellerbier | 12° | 5,3% | Giesinger"
+      "raw": "Tegernsee Hell | Münchener Helles | 11° | 4,8% | Tegernsee"
     },
     {
       "pozice": 4,
@@ -75,43 +75,43 @@
     },
     {
       "pozice": 8,
-      "pivovar": "MadCat",
-      "nazev": "Cherry Poppyns",
-      "stupen": "13",
-      "alkohol": "4.5",
-      "styl": "Sour Cherry & Poppy & Vanilla Sour Ale",
+      "pivovar": "Stern",
+      "nazev": "Funky Tangerine Lime",
+      "stupen": "10",
+      "alkohol": "4.3",
+      "styl": "Tangerine & Lime Sour Ale",
       "dalsi": "",
-      "raw": "MadCat Cherry Poppyns | Sour Cherry & Poppy & Vanilla Sour Ale | 13° | 4,5% | MadCat"
+      "raw": "Stern Funky Tangerine Lime | Tangerine & Lime Sour Ale | 10° | 4,3% | Stern"
     },
     {
       "pozice": 9,
-      "pivovar": "Sibeeria",
-      "nazev": "The Candle Keeper",
-      "stupen": "19",
-      "alkohol": "6.8",
+      "pivovar": "Mazák",
+      "nazev": "Vánoční Pastry Sour (2026)",
+      "stupen": "16",
+      "alkohol": "5.5",
       "styl": "Pastry Sour Ale",
       "dalsi": "",
-      "raw": "Sibeeria The Candle Keeper | Pastry Sour Ale | 19° | 6,8% | Sibeeria"
+      "raw": "Mazák Vánoční Pastry Sour (2026) | Pastry Sour Ale | 16° | 5,5% | Mazák"
     },
     {
       "pozice": 10,
-      "pivovar": "Clock",
-      "nazev": "Krystus",
-      "stupen": "7",
+      "pivovar": "Vik",
+      "nazev": "Sourprise - Nealko Sour Mango & Guava",
+      "stupen": "0",
       "alkohol": "0.5",
-      "styl": "Non-Alcoholic New England IPA",
+      "styl": "Alcohol Free Sour Ale",
       "dalsi": "",
-      "raw": "Clock Krystus | Non-Alcoholic New England IPA | 7° | 0,5% | Clock"
+      "raw": "Vik Sourprise - Nealko Sour Mango & Guava | Alcohol Free Sour Ale | 0° | 0,5% | Vik"
     },
     {
       "pozice": 11,
-      "pivovar": "JBM Brew Lab/AnOttter One",
-      "nazev": "Grey Days",
-      "stupen": "14",
-      "alkohol": "6",
-      "styl": "Flavoured Dubbel",
+      "pivovar": "Rodinný pivovar Zichovec",
+      "nazev": "Ježíšek (2026)",
+      "stupen": "18",
+      "alkohol": "8",
+      "styl": "Double IPA",
       "dalsi": "",
-      "raw": "JBM Grey Days | Flavoured Dubbel | 14° | 6% | JBM Brew Lab/AnOttter One"
+      "raw": "Zichovec Ježíšek (2026) | Double IPA | 18° | 8% | Rodinný pivovar Zichovec"
     },
     {
       "pozice": 12,
