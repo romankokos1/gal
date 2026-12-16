@@ -1,6 +1,6 @@
 {
   "zdroj": "https://www.galeriepiva.cz/",
-  "zmeneno": "2026-12-16 21:00",
+  "zmeneno": "2026-12-16 22:00",
   "metoda": "nadpis",
   "piva": [
     {
@@ -45,13 +45,13 @@
     },
     {
       "pozice": 5,
-      "pivovar": "ZICHOVEC",
-      "nazev": "Like a Phở",
-      "stupen": "12",
-      "alkohol": "5.1",
-      "styl": "kyseláč imitujicí vietnamskou polévku",
-      "dalsi": "THE BARN BEER – Gosebumps: Winter Wonderland 18°/6,3%/20IBU Pastry Sour s mangem, pomerančem a kůrou z něj, hruškou, skořicí a solí !LAKTÓZA!",
-      "raw": "ZICHOVEC – Like a Phở 12°/5,1% kyseláč imitujicí vietnamskou polévku //NEXT// THE BARN BEER – Gosebumps: Winter Wonderland 18°/6,3%/20IBU Pastry Sour s mangem, pomerančem a kůrou z něj, hruškou, skořicí a solí !LAKTÓZA!"
+      "pivovar": "THE BARN BEER",
+      "nazev": "Gosebumps: Winter Wonderland",
+      "stupen": "18",
+      "alkohol": "6.3",
+      "styl": "Pastry Sour s mangem, pomerančem a kůrou z něj, hruškou, skořicí a solí !LAKTÓZA!",
+      "dalsi": "",
+      "raw": "THE BARN BEER – Gosebumps: Winter Wonderland 18°/6,3%/20IBU Pastry Sour s mangem, pomerančem a kůrou z něj, hruškou, skořicí a solí !LAKTÓZA!"
     }
   ]
 }
