@@ -1,17 +1,17 @@
 {
   "zdroj": "https://dcdyne.com/",
-  "zmeneno": "2026-12-16 22:30",
+  "zmeneno": "2026-12-17 20:06",
   "metoda": "selektor",
   "piva": [
     {
       "pozice": 1,
-      "pivovar": "Únětice",
-      "nazev": "Únulka IPA",
+      "pivovar": "Mazák",
+      "nazev": "Hero IPA",
       "stupen": "",
       "alkohol": "",
       "styl": "Nealko",
       "dalsi": "",
-      "raw": "NEALKO -Únulka IPA (Únětice)"
+      "raw": "NEALKO -Hero IPA (Mazák)"
     },
     {
       "pozice": 2,

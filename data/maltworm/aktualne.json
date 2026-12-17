@@ -1,6 +1,6 @@
 {
   "zdroj": "https://maltworm.cz/dnes-na-cepu/",
-  "zmeneno": "2026-12-17 18:04",
+  "zmeneno": "2026-12-17 20:06",
   "metoda": "selektor",
   "piva": [
     {
@@ -35,13 +35,13 @@
     },
     {
       "pozice": 4,
-      "pivovar": "MadCat",
-      "nazev": "Mosaic a tak...",
-      "stupen": "12",
-      "alkohol": "5.2",
+      "pivovar": "Nozib",
+      "nazev": "Casablanca",
+      "stupen": "10.9",
+      "alkohol": "4.7",
       "styl": "American Pale Ale",
       "dalsi": "",
-      "raw": "MadCat Mosaic a tak... | American Pale Ale | 12° | 5,2% | MadCat"
+      "raw": "Nozib Casablanca | American Pale Ale | 10.9° | 4,7% | Nozib"
     },
     {
       "pozice": 5,
@@ -85,13 +85,13 @@
     },
     {
       "pozice": 9,
-      "pivovar": "Mazák",
-      "nazev": "Vánoční Pastry Sour (2026)",
-      "stupen": "16",
+      "pivovar": "Chroust",
+      "nazev": "Glögg",
+      "stupen": "14",
       "alkohol": "5.5",
-      "styl": "Pastry Sour Ale",
+      "styl": "Cranberry and Sour Cherry Spiced Sour Ale",
       "dalsi": "",
-      "raw": "Mazák Vánoční Pastry Sour (2026) | Pastry Sour Ale | 16° | 5,5% | Mazák"
+      "raw": "Chroust Glögg | Cranberry and Sour Cherry Spiced Sour Ale | 14° | 5,5% | Chroust"
     },
     {
       "pozice": 10,
