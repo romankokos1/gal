@@ -1,1 +1,34 @@
-[]
+[
+  {
+    "pivovar": "",
+    "nazev": "MAZÁK",
+    "stupen": "12",
+    "alkohol": "5.2",
+    "styl": "session IPA (columbus, simcoe, cashmere)",
+    "raw": "MAZÁK 12°/5,2%/45IBU session IPA (columbus, simcoe, cashmere)"
+  },
+  {
+    "pivovar": "THE BARN BEER",
+    "nazev": "Barney´s Christmas Dreaming",
+    "stupen": "15",
+    "alkohol": "6",
+    "styl": "NEIPA (enigma, nelson)",
+    "raw": "THE BARN BEER – Barney´s Christmas Dreaming 15°/6%/25IBU NEIPA (enigma, nelson)"
+  },
+  {
+    "pivovar": "PACOV",
+    "nazev": "Kokos",
+    "stupen": "14",
+    "alkohol": "5.6",
+    "styl": "Milkshake NEIPA s kokosem a laktózou (citra, hbc 1019, talus, cryo talus)",
+    "raw": "PACOV – Kokos 14°/5,6%/30IBU Milkshake NEIPA s kokosem a laktózou (citra, hbc 1019, talus, cryo talus)"
+  },
+  {
+    "pivovar": "MAZÁK",
+    "nazev": "Vánoční Punč",
+    "stupen": "13",
+    "alkohol": "6.2",
+    "styl": "Gose s citrusovou kůrou, kardamomem, solí, skořicí, řepou, zázvorem a badyánem",
+    "raw": "MAZÁK – Vánoční Punč 13°/6,2% Gose s citrusovou kůrou, kardamomem, solí, skořicí, řepou, zázvorem a badyánem"
+  }
+]

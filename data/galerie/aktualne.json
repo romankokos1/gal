@@ -1,6 +1,6 @@
 {
   "zdroj": "https://www.galeriepiva.cz/",
-  "zmeneno": "2026-12-17 14:01",
+  "zmeneno": "2026-12-17 16:02",
   "metoda": "nadpis",
   "piva": [
     {
@@ -20,8 +20,8 @@
       "stupen": "12",
       "alkohol": "5.2",
       "styl": "Session IPA (strata, taiheke, eris)",
-      "dalsi": "",
-      "raw": "MAZÁK – Dáreček 12°/5,2% Session IPA (strata, taiheke, eris)"
+      "dalsi": "MAZÁK 12°/5,2%/45IBU session IPA (columbus, simcoe, cashmere)",
+      "raw": "MAZÁK – Dáreček 12°/5,2% Session IPA (strata, taiheke, eris) //NEXT// MAZÁK 12°/5,2%/45IBU session IPA (columbus, simcoe, cashmere)"
     },
     {
       "pozice": 3,
@@ -30,8 +30,8 @@
       "stupen": "14",
       "alkohol": "6",
       "styl": "West Coast IPA (nelson, simcoe)",
-      "dalsi": "",
-      "raw": "NOZIB – Silent Night 14°/6%/55IBU West Coast IPA (nelson, simcoe)"
+      "dalsi": "THE BARN BEER – Barney´s Christmas Dreaming 15°/6%/25IBU NEIPA (enigma, nelson)",
+      "raw": "NOZIB – Silent Night 14°/6%/55IBU West Coast IPA (nelson, simcoe) //NEXT// THE BARN BEER – Barney´s Christmas Dreaming 15°/6%/25IBU NEIPA (enigma, nelson)"
     },
     {
       "pozice": 4,
@@ -40,8 +40,8 @@
       "stupen": "13",
       "alkohol": "7.3",
       "styl": "Brut IPA (summit, citra, mosaic, amarillo)",
-      "dalsi": "",
-      "raw": "PIVEČKA – Dry 13°/7,3%/12IBU Brut IPA (summit, citra, mosaic, amarillo)"
+      "dalsi": "PACOV – Kokos 14°/5,6%/30IBU Milkshake NEIPA s kokosem a laktózou (citra, hbc 1019, talus, cryo talus)",
+      "raw": "PIVEČKA – Dry 13°/7,3%/12IBU Brut IPA (summit, citra, mosaic, amarillo) //NEXT// PACOV – Kokos 14°/5,6%/30IBU Milkshake NEIPA s kokosem a laktózou (citra, hbc 1019, talus, cryo talus)"
     },
     {
       "pozice": 5,
@@ -50,8 +50,8 @@
       "stupen": "18",
       "alkohol": "6.3",
       "styl": "Pastry Sour s mangem, pomerančem a kůrou z něj, hruškou, skořicí a solí !LAKTÓZA!",
-      "dalsi": "",
-      "raw": "THE BARN BEER – Gosebumps: Winter Wonderland 18°/6,3%/20IBU Pastry Sour s mangem, pomerančem a kůrou z něj, hruškou, skořicí a solí !LAKTÓZA!"
+      "dalsi": "MAZÁK – Vánoční Punč 13°/6,2% Gose s citrusovou kůrou, kardamomem, solí, skořicí, řepou, zázvorem a badyánem",
+      "raw": "THE BARN BEER – Gosebumps: Winter Wonderland 18°/6,3%/20IBU Pastry Sour s mangem, pomerančem a kůrou z něj, hruškou, skořicí a solí !LAKTÓZA! //NEXT// MAZÁK – Vánoční Punč 13°/6,2% Gose s citrusovou kůrou, kardamomem, solí, skořicí, řepou, zázvorem a badyánem"
     }
   ]
 }
