@@ -1,17 +1,17 @@
 {
   "zdroj": "https://www.galeriepiva.cz/",
-  "zmeneno": "2026-12-16 22:00",
+  "zmeneno": "2026-12-17 14:01",
   "metoda": "nadpis",
   "piva": [
     {
       "pozice": 1,
-      "pivovar": "PREISLER",
-      "nazev": "Tvrdá Práce",
+      "pivovar": "HULVÁT",
+      "nazev": "Vánoční",
       "stupen": "12",
-      "alkohol": "5.2",
+      "alkohol": "4.9",
       "styl": "světlý ležák",
       "dalsi": "",
-      "raw": "PREISLER – Tvrdá Práce 12°/5,2% světlý ležák"
+      "raw": "HULVÁT – Vánoční 12°/4,9%/40IBU světlý ležák"
     },
     {
       "pozice": 2,
