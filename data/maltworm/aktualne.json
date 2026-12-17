@@ -1,6 +1,6 @@
 {
   "zdroj": "https://maltworm.cz/dnes-na-cepu/",
-  "zmeneno": "2026-12-17 11:59",
+  "zmeneno": "2026-12-17 18:04",
   "metoda": "selektor",
   "piva": [
     {
@@ -65,13 +65,13 @@
     },
     {
       "pozice": 7,
-      "pivovar": "Clock",
-      "nazev": "Zlatý prasátko (2026)",
+      "pivovar": "Černý potoka",
+      "nazev": "Cloud Scanner",
       "stupen": "15",
-      "alkohol": "6.2",
+      "alkohol": "6.6",
       "styl": "New England IPA",
       "dalsi": "",
-      "raw": "Clock Zlatý prasátko (2026) | New England IPA | 15° | 6,2% | Clock"
+      "raw": "Černý potoka Cloud Scanner | New England IPA | 15° | 6,6% | Černý potoka"
     },
     {
       "pozice": 8,

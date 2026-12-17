@@ -1,6 +1,6 @@
 {
   "zdroj": "https://drinkoteka.cz/",
-  "zmeneno": "2026-12-17 16:02",
+  "zmeneno": "2026-12-17 18:04",
   "metoda": "selektor",
   "piva": [
     {
@@ -85,6 +85,16 @@
     },
     {
       "pozice": 9,
+      "pivovar": "",
+      "nazev": "Cognac Barrel Aged Imperial Stout",
+      "stupen": "",
+      "alkohol": "13.5",
+      "styl": "",
+      "dalsi": "",
+      "raw": "Cognac Barrel Aged Imperial Stout | 13.5%"
+    },
+    {
+      "pozice": 10,
       "pivovar": "Wild Creatures",
       "nazev": "Cuvee 2023",
       "stupen": "",
@@ -94,7 +104,7 @@
       "raw": "Cuvee 2023 | Lambic · 8.3% | Wild Creatures"
     },
     {
-      "pozice": 10,
+      "pozice": 11,
       "pivovar": "Verdant",
       "nazev": "Marylou",
       "stupen": "",
