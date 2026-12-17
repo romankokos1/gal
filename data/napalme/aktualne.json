@@ -1,6 +1,6 @@
 {
   "zdroj": "https://www.facebook.com/barnapalme/",
-  "zmeneno": "2026-12-16 11:57",
+  "zmeneno": "2026-12-17 13:03",
   "metoda": "rucne",
   "piva": [
     {
@@ -35,6 +35,46 @@
     },
     {
       "pozice": 4,
+      "pivovar": "Falkon",
+      "nazev": "Severka",
+      "stupen": "11",
+      "alkohol": "",
+      "styl": "Czech Pale Lager",
+      "dalsi": "",
+      "raw": "Falkon Severka Czech Pale Lager 11"
+    },
+    {
+      "pozice": 5,
+      "pivovar": "SQBRU",
+      "nazev": "SPUD",
+      "stupen": "11",
+      "alkohol": "",
+      "styl": "Session NEIPA",
+      "dalsi": "",
+      "raw": "SQBRU SPUD Session NEIPA 11"
+    },
+    {
+      "pozice": 6,
+      "pivovar": "Napalmě",
+      "nazev": "Cannabis",
+      "stupen": "12",
+      "alkohol": "",
+      "styl": "Gose",
+      "dalsi": "",
+      "raw": "Napalmě Cannabis Gose 12"
+    },
+    {
+      "pozice": 7,
+      "pivovar": "Zichovec",
+      "nazev": "Like a Štrůdl",
+      "stupen": "13",
+      "alkohol": "",
+      "styl": "Sour Ale",
+      "dalsi": "",
+      "raw": "Zichovec Like a Štrůdl Sour Ale 13"
+    },
+    {
+      "pozice": 8,
       "pivovar": "Clock",
       "nazev": "Red Baron Smoked",
       "stupen": "13",
@@ -44,47 +84,17 @@
       "raw": "Clock Red Baron Smoked Lager 13"
     },
     {
-      "pozice": 5,
-      "pivovar": "Nozib",
-      "nazev": "Adventures #20",
-      "stupen": "13",
-      "alkohol": "",
-      "styl": "NEIPA",
-      "dalsi": "",
-      "raw": "Nozib Adventures #20 NEIPA 13"
-    },
-    {
-      "pozice": 6,
-      "pivovar": "Nozib",
-      "nazev": "Winter Harvest",
-      "stupen": "13",
-      "alkohol": "",
-      "styl": "Sour Ale",
-      "dalsi": "",
-      "raw": "Nozib Winter Harvest Sour Ale 13"
-    },
-    {
-      "pozice": 7,
-      "pivovar": "Preisler",
-      "nazev": "Psi se na mě sběhli jantarový",
-      "stupen": "13",
-      "alkohol": "",
-      "styl": "ležák",
-      "dalsi": "",
-      "raw": "Preisler Psi se na mě sběhli jantarový ležák 13"
-    },
-    {
-      "pozice": 8,
-      "pivovar": "Sibeeria",
-      "nazev": "The Toastmaster",
-      "stupen": "14",
-      "alkohol": "",
-      "styl": "West Coast IPA",
-      "dalsi": "",
-      "raw": "Sibeeria The Toastmaster West Coast IPA 14"
-    },
-    {
       "pozice": 9,
+      "pivovar": "Vik",
+      "nazev": "Southern Hemisphere Pacific",
+      "stupen": "15",
+      "alkohol": "",
+      "styl": "IPA",
+      "dalsi": "",
+      "raw": "Vik Southern Hemisphere Pacific IPA 15"
+    },
+    {
+      "pozice": 10,
       "pivovar": "To Øl",
       "nazev": "( Dánsko) Palm Fiction",
       "stupen": "15",
@@ -92,16 +102,6 @@
       "styl": "American IPA",
       "dalsi": "",
       "raw": "To Øl ( Dánsko) Palm Fiction American IPA 15"
-    },
-    {
-      "pozice": 10,
-      "pivovar": "Clock",
-      "nazev": "Zlatý prasátko",
-      "stupen": "15",
-      "alkohol": "",
-      "styl": "NEIPA",
-      "dalsi": "",
-      "raw": "Clock Zlatý prasátko NEIPA 15"
     },
     {
       "pozice": 11,
