@@ -1,6 +1,6 @@
 {
   "zdroj": "https://maltworm.cz/dnes-na-cepu/",
-  "zmeneno": "2026-12-17 20:06",
+  "zmeneno": "2026-12-17 22:08",
   "metoda": "selektor",
   "piva": [
     {
@@ -15,13 +15,13 @@
     },
     {
       "pozice": 2,
-      "pivovar": "MadCat",
-      "nazev": "Jedenáctka",
-      "stupen": "11",
-      "alkohol": "4.5",
+      "pivovar": "Libertas",
+      "nazev": "Bohemian Beer 10",
+      "stupen": "10",
+      "alkohol": "4",
       "styl": "Pale Lager",
       "dalsi": "",
-      "raw": "MadCat Jedenáctka | Pale Lager | 11° | 4,5% | MadCat"
+      "raw": "Libertas Bohemian Beer 10 | Pale Lager | 10° | 4% | Libertas"
     },
     {
       "pozice": 3,
