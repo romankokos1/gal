@@ -1,6 +1,6 @@
 {
   "zdroj": "https://www.sedmstupnu.cz/",
-  "zmeneno": "2026-12-16 20:28",
+  "zmeneno": "2026-12-18 00:10",
   "metoda": "selektor",
   "piva": [
     {
@@ -25,13 +25,13 @@
     },
     {
       "pozice": 3,
-      "pivovar": "Pioneer",
-      "nazev": "Prskavka",
+      "pivovar": "Čestmír",
+      "nazev": "Maunga",
       "stupen": "12",
       "alkohol": "5",
       "styl": "New Zealand Pilsner",
       "dalsi": "",
-      "raw": "Pioneer | Prskavka | New Zealand Pilsner · 5 % ABV | 12°"
+      "raw": "Čestmír | Maunga | New Zealand Pilsner · 5 % ABV | 12°"
     },
     {
       "pozice": 4,
@@ -65,13 +65,13 @@
     },
     {
       "pozice": 7,
-      "pivovar": "Nozib",
-      "nazev": "Adventures #20",
-      "stupen": "13",
-      "alkohol": "5.6",
+      "pivovar": "Vik",
+      "nazev": "Full Nelson",
+      "stupen": "15",
+      "alkohol": "6.6",
       "styl": "NEIPA",
       "dalsi": "",
-      "raw": "Nozib | Adventures #20 | NEIPA · 5,6 % ABV | 13°"
+      "raw": "Vik | Full Nelson | NEIPA · 6,6 % ABV | 15°"
     },
     {
       "pozice": 8,

@@ -1,6 +1,6 @@
 {
   "zdroj": "https://maltworm.cz/dnes-na-cepu/",
-  "zmeneno": "2026-12-17 22:08",
+  "zmeneno": "2026-12-18 00:10",
   "metoda": "selektor",
   "piva": [
     {
@@ -55,13 +55,13 @@
     },
     {
       "pozice": 6,
-      "pivovar": "Rodinný pivovar Vik",
-      "nazev": "Lost In Strata",
+      "pivovar": "Rodinný pivovar Zichovec",
+      "nazev": "Kartel IPA Beedelup",
       "stupen": "14",
-      "alkohol": "6.3",
+      "alkohol": "6.5",
       "styl": "American IPA",
       "dalsi": "",
-      "raw": "Vik Lost In Strata | American IPA | 14° | 6,3% | Rodinný pivovar Vik"
+      "raw": "Zichovec Kartel IPA Beedelup | American IPA | 14° | 6,5% | Rodinný pivovar Zichovec"
     },
     {
       "pozice": 7,
