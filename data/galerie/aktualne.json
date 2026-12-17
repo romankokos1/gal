@@ -1,27 +1,27 @@
 {
   "zdroj": "https://www.galeriepiva.cz/",
-  "zmeneno": "2026-12-17 17:04",
+  "zmeneno": "2026-12-18 00:41",
   "metoda": "nadpis",
   "piva": [
     {
       "pozice": 1,
-      "pivovar": "HULVÁT",
-      "nazev": "Vánoční",
-      "stupen": "12",
-      "alkohol": "4.9",
+      "pivovar": "VŠERAD",
+      "nazev": "Jiříkův",
+      "stupen": "11",
+      "alkohol": "4.5",
       "styl": "světlý ležák",
       "dalsi": "",
-      "raw": "HULVÁT – Vánoční 12°/4,9%/40IBU světlý ležák"
+      "raw": "VŠERAD – Jiříkův 11°/4,5%/35IBU světlý ležák"
     },
     {
       "pozice": 2,
-      "pivovar": "",
-      "nazev": "MAZÁK",
-      "stupen": "12",
-      "alkohol": "5.2",
-      "styl": "session IPA (columbus, simcoe, cashmere)",
+      "pivovar": "NOZIB",
+      "nazev": "NEIPA Adventures 20",
+      "stupen": "13",
+      "alkohol": "5.6",
+      "styl": "DDH NEIPA (mosaic, motueka)",
       "dalsi": "",
-      "raw": "MAZÁK 12°/5,2%/45IBU session IPA (columbus, simcoe, cashmere)"
+      "raw": "NOZIB – NEIPA Adventures 20 13°/5,6%/45IBU DDH NEIPA (mosaic, motueka)"
     },
     {
       "pozice": 3,
