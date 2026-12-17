@@ -1,6 +1,6 @@
 {
   "zdroj": "https://maltworm.cz/dnes-na-cepu/",
-  "zmeneno": "2026-12-16 22:30",
+  "zmeneno": "2026-12-17 11:59",
   "metoda": "selektor",
   "piva": [
     {
@@ -45,13 +45,13 @@
     },
     {
       "pozice": 5,
-      "pivovar": "Obora",
-      "nazev": "Ale NE",
-      "stupen": "12",
-      "alkohol": "5",
+      "pivovar": "The Barn Beeer Co.",
+      "nazev": "Love's Christmas Krush",
+      "stupen": "13",
+      "alkohol": "5.2",
       "styl": "New England Pale Ale",
       "dalsi": "",
-      "raw": "Obora Ale NE | New England Pale Ale | 12° | 5% | Obora"
+      "raw": "Barn Love's Christmas Krush | New England Pale Ale | 13° | 5,2% | The Barn Beeer Co."
     },
     {
       "pozice": 6,
@@ -115,13 +115,13 @@
     },
     {
       "pozice": 12,
-      "pivovar": "Chruost",
-      "nazev": "Chroust Anežka Ch.",
-      "stupen": "22",
-      "alkohol": "10.1",
-      "styl": "Double New England IPA",
+      "pivovar": "Clock",
+      "nazev": "No Idols! Double IPA",
+      "stupen": "19",
+      "alkohol": "7.6",
+      "styl": "Double IPA",
       "dalsi": "",
-      "raw": "Chroust Anežka Ch. | Double New England IPA | 22° | 10,1% | Chruost"
+      "raw": "Clock No Idols! Double IPA | Double IPA | 19° | 7,6% | Clock"
     },
     {
       "pozice": 13,

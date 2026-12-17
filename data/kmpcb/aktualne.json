@@ -1,6 +1,6 @@
 {
   "zdroj": "https://www.kmpcb.cz/",
-  "zmeneno": "2026-12-16 16:25",
+  "zmeneno": "2026-12-17 11:59",
   "metoda": "selektor",
   "piva": [
     {
@@ -55,13 +55,13 @@
     },
     {
       "pozice": 6,
-      "pivovar": "Č.Krumlov",
-      "nazev": "NAKUŘOVANÁ",
+      "pivovar": "Strážská",
+      "nazev": "EMA",
       "stupen": "12",
       "alkohol": "",
       "styl": "",
       "dalsi": "",
-      "raw": "Č.Krumlov NAKUŘOVANÁ 12° tm. nef."
+      "raw": "Strážská EMA 12° sv.nef."
     },
     {
       "pozice": 7,
@@ -75,13 +75,13 @@
     },
     {
       "pozice": 8,
-      "pivovar": "Studánky",
-      "nazev": "JIŘINA",
+      "pivovar": "Permon",
+      "nazev": "Vánoční Vídeňský ležák",
       "stupen": "13",
       "alkohol": "",
-      "styl": "",
+      "styl": "Ležák",
       "dalsi": "",
-      "raw": "Studánky JIŘINA 13° polotm.nef."
+      "raw": "Permon Vánoční Vídeňský ležák 13° nef."
     },
     {
       "pozice": 9,
@@ -95,26 +95,16 @@
     },
     {
       "pozice": 10,
-      "pivovar": "Cobolis",
-      "nazev": "Bavorský inkvizitor XIII",
-      "stupen": "13",
-      "alkohol": "",
-      "styl": "pšeničné",
-      "dalsi": "",
-      "raw": "Cobolis Bavorský inkvizitor XIII 13° pšeničné"
-    },
-    {
-      "pozice": 11,
       "pivovar": "Potmehúd",
       "nazev": "Weizenbock",
       "stupen": "16",
       "alkohol": "",
       "styl": "pšeničné",
       "dalsi": "",
-      "raw": "-> Potmehúd Weizenbock 16° pšeničné"
+      "raw": "Potmehúd Weizenbock 16° pšeničné"
     },
     {
-      "pozice": 12,
+      "pozice": 11,
       "pivovar": "Chroust",
       "nazev": "Štědrá IPA",
       "stupen": "11",
@@ -124,7 +114,7 @@
       "raw": "Chroust Štědrá IPA 11° Session Hazy IPA"
     },
     {
-      "pozice": 13,
+      "pozice": 12,
       "pivovar": "Clock",
       "nazev": "Tekutý KAPŘÍK",
       "stupen": "12",
@@ -134,7 +124,7 @@
       "raw": "Clock Tekutý KAPŘÍK 12° Brut IPA"
     },
     {
-      "pozice": 14,
+      "pozice": 13,
       "pivovar": "Sibeeria",
       "nazev": "The Regifter",
       "stupen": "12",
@@ -144,7 +134,7 @@
       "raw": "Sibeeria The Regifter 12° Session IPA"
     },
     {
-      "pozice": 15,
+      "pozice": 14,
       "pivovar": "Č.Potoka",
       "nazev": "Cloud Scanner NEIPA",
       "stupen": "15",
@@ -154,7 +144,7 @@
       "raw": "Č.Potoka Cloud Scanner NEIPA 15° (Azacca/Motueka)"
     },
     {
-      "pozice": 16,
+      "pozice": 15,
       "pivovar": "Obora",
       "nazev": "Philadelphia SOUR",
       "stupen": "12",
@@ -164,7 +154,7 @@
       "raw": "Obora Philadelphia SOUR 12° (Malina)"
     },
     {
-      "pozice": 17,
+      "pozice": 16,
       "pivovar": "Sibeeria/Teenage",
       "nazev": "Ensemble Pastry Sour ALE",
       "stupen": "",
@@ -174,17 +164,17 @@
       "raw": "Sibeeria/Teenage Ensemble Pastry Sour ALE 6%Alc. (Curry, Mango, Banana)"
     },
     {
-      "pozice": 18,
+      "pozice": 17,
       "pivovar": "FunkyFluid",
-      "nazev": "Gelato: Guilty Pleasure",
+      "nazev": "Gelato: Bellini Tropicale",
       "stupen": "",
       "alkohol": "5.5",
-      "styl": "Pastry SOUR (PL)",
+      "styl": "(PL)",
       "dalsi": "",
-      "raw": "FunkyFluid Gelato: Guilty Pleasure 5,5%Alc. Pastry SOUR (PL)"
+      "raw": "FunkyFluid Gelato: Bellini Tropicale 5,5%Alc. (PL)"
     },
     {
-      "pozice": 19,
+      "pozice": 18,
       "pivovar": "Delirium",
       "nazev": "RED",
       "stupen": "",
@@ -194,7 +184,7 @@
       "raw": "Delirium RED 8%Alc. (BELGIE - VIŠEŇ)"
     },
     {
-      "pozice": 20,
+      "pozice": 19,
       "pivovar": "Mazák",
       "nazev": "VÁNOČNÍ STOUT",
       "stupen": "16",
@@ -204,7 +194,7 @@
       "raw": "Mazák VÁNOČNÍ STOUT 16°"
     },
     {
-      "pozice": 21,
+      "pozice": 20,
       "pivovar": "Postřižiny",
       "nazev": "NYKOLA Grep",
       "stupen": "",
