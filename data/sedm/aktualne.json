@@ -1,17 +1,17 @@
 {
   "zdroj": "https://www.sedmstupnu.cz/",
-  "zmeneno": "2026-12-18 00:10",
+  "zmeneno": "2026-12-18 23:46",
   "metoda": "selektor",
   "piva": [
     {
       "pozice": 1,
-      "pivovar": "Jungberg",
-      "nazev": "300 Kurven",
+      "pivovar": "Kladno-Kročehlavy",
+      "nazev": "Kladenské Světlé",
       "stupen": "10",
-      "alkohol": "4.1",
+      "alkohol": "4.2",
       "styl": "Lager",
       "dalsi": "",
-      "raw": "Jungberg | 300 Kurven | Lager · 4,1 % ABV | 10°"
+      "raw": "Kladno-Kročehlavy | Kladenské Světlé | Lager · 4,2 % ABV | 10°"
     },
     {
       "pozice": 2,

@@ -1,6 +1,6 @@
 {
   "zdroj": "https://maltworm.cz/dnes-na-cepu/",
-  "zmeneno": "2026-12-18 21:44",
+  "zmeneno": "2026-12-18 23:46",
   "metoda": "selektor",
   "piva": [
     {
@@ -25,13 +25,13 @@
     },
     {
       "pozice": 3,
-      "pivovar": "Tegernsee",
-      "nazev": "Hell",
-      "stupen": "11",
-      "alkohol": "4.8",
+      "pivovar": "Ayinger",
+      "nazev": "Lager Hell",
+      "stupen": "11.8",
+      "alkohol": "4.9",
       "styl": "Münchener Helles",
       "dalsi": "",
-      "raw": "Tegernsee Hell | Münchener Helles | 11° | 4,8% | Tegernsee"
+      "raw": "Ayinger Lager Hell | Münchener Helles | 11.8° | 4,9% | Ayinger"
     },
     {
       "pozice": 4,
@@ -55,23 +55,23 @@
     },
     {
       "pozice": 6,
-      "pivovar": "Rodinný pivovar Zichovec",
-      "nazev": "Kartel IPA Beedelup",
+      "pivovar": "Nozib",
+      "nazev": "Silent Night",
       "stupen": "14",
-      "alkohol": "6.5",
+      "alkohol": "6",
       "styl": "American IPA",
       "dalsi": "",
-      "raw": "Zichovec Kartel IPA Beedelup | American IPA | 14° | 6,5% | Rodinný pivovar Zichovec"
+      "raw": "Nozib Silent Night | American IPA | 14° | 6% | Nozib"
     },
     {
       "pozice": 7,
-      "pivovar": "Černý potoka",
-      "nazev": "Cloud Scanner",
-      "stupen": "15",
-      "alkohol": "6.6",
+      "pivovar": "Sibeeria",
+      "nazev": "Fancy Flamingo",
+      "stupen": "16",
+      "alkohol": "7",
       "styl": "New England IPA",
       "dalsi": "",
-      "raw": "Černý potoka Cloud Scanner | New England IPA | 15° | 6,6% | Černý potoka"
+      "raw": "Sibeeria Fancy Flamingo | New England IPA | 16° | 7% | Sibeeria"
     },
     {
       "pozice": 8,
