@@ -1,6 +1,6 @@
 {
   "zdroj": "https://maltworm.cz/dnes-na-cepu/",
-  "zmeneno": "2026-12-18 11:35",
+  "zmeneno": "2026-12-18 17:40",
   "metoda": "selektor",
   "piva": [
     {
@@ -45,13 +45,13 @@
     },
     {
       "pozice": 5,
-      "pivovar": "The Barn Beeer Co.",
-      "nazev": "Love's Christmas Krush",
-      "stupen": "13",
+      "pivovar": "Pivečka",
+      "nazev": "Cloudy",
+      "stupen": "12",
       "alkohol": "5.2",
       "styl": "New England Pale Ale",
       "dalsi": "",
-      "raw": "Barn Love's Christmas Krush | New England Pale Ale | 13° | 5,2% | The Barn Beeer Co."
+      "raw": "Pivečka Cloudy | New England Pale Ale | 12° | 5,2% | Pivečka"
     },
     {
       "pozice": 6,
