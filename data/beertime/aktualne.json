@@ -1,6 +1,6 @@
 {
   "zdroj": "https://www.beertime.pub/",
-  "zmeneno": "2026-12-16 22:30",
+  "zmeneno": "2026-12-18 13:37",
   "metoda": "selektor",
   "piva": [
     {
@@ -55,13 +55,13 @@
     },
     {
       "pozice": 6,
-      "pivovar": "MATUŠKA",
-      "nazev": "Dřevo",
-      "stupen": "19",
-      "alkohol": "7.8",
-      "styl": "Doppelbock",
+      "pivovar": "ZHŮŘÁK",
+      "nazev": "Classic Ale Simcoe",
+      "stupen": "12",
+      "alkohol": "5.4",
+      "styl": "Dry Hopped A.P.A.",
       "dalsi": "",
-      "raw": "MATUŠKA | Dřevo | Doppelbock 19°, Alc. 7,8%, IBU 35"
+      "raw": "ZHŮŘÁK | Classic Ale Simcoe | Dry Hopped A.P.A. 12°, Alc. 5,4%, IBU 35"
     },
     {
       "pozice": 7,
@@ -86,12 +86,12 @@
     {
       "pozice": 9,
       "pivovar": "MAZÁK",
-      "nazev": "Dáreček",
-      "stupen": "12",
-      "alkohol": "5.2",
-      "styl": "Modern Pale Ale",
+      "nazev": "Vánoční Pastry Sour",
+      "stupen": "16",
+      "alkohol": "5.5",
+      "styl": "Papaya – Vanilla P. Sour",
       "dalsi": "",
-      "raw": "MAZÁK | Dáreček | Modern Pale Ale 12°, Alc. 5,2%"
+      "raw": "MAZÁK | Vánoční Pastry Sour | Papaya – Vanilla P. Sour 16°, Alc. 5,5%"
     },
     {
       "pozice": 10,
@@ -105,13 +105,13 @@
     },
     {
       "pozice": 11,
-      "pivovar": "MAZÁK",
-      "nazev": "Vánoční Stout",
-      "stupen": "15",
-      "alkohol": "6.3",
-      "styl": "Stout",
+      "pivovar": "COBOLIS",
+      "nazev": "Bezedný Kotel",
+      "stupen": "18",
+      "alkohol": "7.2",
+      "styl": "Irish Extra Stout",
       "dalsi": "",
-      "raw": "MAZÁK | Vánoční Stout | Stout 15°, Alc. 6,3%, IBU 40"
+      "raw": "COBOLIS | Bezedný Kotel | Irish Extra Stout 18°, Alc. 7,2%"
     },
     {
       "pozice": 12,
