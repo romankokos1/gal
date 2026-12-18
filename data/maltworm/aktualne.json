@@ -1,6 +1,6 @@
 {
   "zdroj": "https://maltworm.cz/dnes-na-cepu/",
-  "zmeneno": "2026-12-18 19:43",
+  "zmeneno": "2026-12-18 21:44",
   "metoda": "selektor",
   "piva": [
     {
@@ -15,13 +15,13 @@
     },
     {
       "pozice": 2,
-      "pivovar": "Libertas",
-      "nazev": "Bohemian Beer 10",
+      "pivovar": "Rodinný pivovar Vik",
+      "nazev": "Hořká",
       "stupen": "10",
       "alkohol": "4",
-      "styl": "Pale Lager",
+      "styl": "Czech Pale Lager",
       "dalsi": "",
-      "raw": "Libertas Bohemian Beer 10 | Pale Lager | 10° | 4% | Libertas"
+      "raw": "Vik Hořká 10° | Czech Pale Lager | 10° | 4% | Rodinný pivovar Vik"
     },
     {
       "pozice": 3,
@@ -105,13 +105,13 @@
     },
     {
       "pozice": 11,
-      "pivovar": "Rodinný pivovar Zichovec",
-      "nazev": "Ježíšek (2026)",
-      "stupen": "18",
-      "alkohol": "8",
-      "styl": "Double IPA",
+      "pivovar": "Brewnicorn",
+      "nazev": "New Cipland",
+      "stupen": "15",
+      "alkohol": "5.9",
+      "styl": "Milkshake IPA",
       "dalsi": "",
-      "raw": "Zichovec Ježíšek (2026) | Double IPA | 18° | 8% | Rodinný pivovar Zichovec"
+      "raw": "Brewnicorn New Cipland | Milkshake IPA | 15° | 5,9% | Brewnicorn"
     },
     {
       "pozice": 12,
@@ -156,12 +156,12 @@
     {
       "pozice": 16,
       "pivovar": "",
-      "nazev": "Malt Worm Limo Rosehip",
+      "nazev": "Malt Worm Limo Sour Cherry+Forest Fruits",
       "stupen": "0",
       "alkohol": "0",
       "styl": "Lemonade",
       "dalsi": "",
-      "raw": "Malt Worm Limo Rosehip | Lemonade | 0° | 0%"
+      "raw": "Malt Worm Limo Sour Cherry+Forest Fruits | Lemonade | 0° | 0%"
     }
   ]
 }

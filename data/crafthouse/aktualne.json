@@ -1,6 +1,6 @@
 {
   "zdroj": "https://www.crafthouse.cz/en/",
-  "zmeneno": "2026-12-17 00:32",
+  "zmeneno": "2026-12-18 21:44",
   "metoda": "selektor",
   "piva": [
     {
@@ -165,13 +165,13 @@
     },
     {
       "pozice": 17,
-      "pivovar": "Mazák",
-      "nazev": "Rainbow of Death",
+      "pivovar": "NOZIB Special Brews",
+      "nazev": "YOUR DAD’S IPA Amarillo + Chinook",
       "stupen": "",
-      "alkohol": "6.5",
+      "alkohol": "6.4",
       "styl": "IPA - American",
       "dalsi": "",
-      "raw": "Rainbow of Death | IPA - American | 6.5% ABV | Pivovar Mazák / CZ"
+      "raw": "YOUR DAD’S IPA Amarillo + Chinook | IPA - American | 6.4% ABV | NOZIB Special Brews / CZ"
     },
     {
       "pozice": 18,
@@ -195,13 +195,13 @@
     },
     {
       "pozice": 20,
-      "pivovar": "Raven",
-      "nazev": "Belgian Xmas",
+      "pivovar": "Obora",
+      "nazev": "Imperial Porter",
       "stupen": "",
-      "alkohol": "9",
-      "styl": "Belgian Tripel",
+      "alkohol": "6.9",
+      "styl": "Porter - Imperial / Double",
       "dalsi": "",
-      "raw": "Belgian Xmas | Belgian Tripel | 9% ABV | Pivovar Raven / CZ"
+      "raw": "Imperial Porter | Porter - Imperial / Double | 6.9% ABV | Pivovar Obora / CZ"
     },
     {
       "pozice": 21,
