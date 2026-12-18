@@ -1,6 +1,6 @@
 {
   "zdroj": "https://www.galeriepiva.cz/",
-  "zmeneno": "2026-12-18 00:41",
+  "zmeneno": "2026-12-18 18:12",
   "metoda": "nadpis",
   "piva": [
     {
@@ -25,13 +25,13 @@
     },
     {
       "pozice": 3,
-      "pivovar": "NOZIB",
-      "nazev": "Silent Night",
-      "stupen": "14",
-      "alkohol": "6",
-      "styl": "West Coast IPA (nelson, simcoe)",
+      "pivovar": "MAZÁK",
+      "nazev": "Vánoční IPA",
+      "stupen": "15",
+      "alkohol": "6.6",
+      "styl": "IPA (krush, kazbek, columbus)",
       "dalsi": "THE BARN BEER – Barney´s Christmas Dreaming 15°/6%/25IBU NEIPA (enigma, nelson)",
-      "raw": "NOZIB – Silent Night 14°/6%/55IBU West Coast IPA (nelson, simcoe) //NEXT// THE BARN BEER – Barney´s Christmas Dreaming 15°/6%/25IBU NEIPA (enigma, nelson)"
+      "raw": "MAZÁK – Vánoční IPA 15°/6,6% IPA (krush, kazbek, columbus) //NEXT// THE BARN BEER – Barney´s Christmas Dreaming 15°/6%/25IBU NEIPA (enigma, nelson)"
     },
     {
       "pozice": 4,
