@@ -1,6 +1,6 @@
 {
   "zdroj": "https://www.pivniceclock.cz/nabidka/",
-  "zmeneno": "2026-12-16 22:30",
+  "zmeneno": "2026-12-18 15:39",
   "metoda": "nadpis",
   "piva": [
     {
@@ -16,12 +16,12 @@
     {
       "pozice": 2,
       "pivovar": "Clock",
-      "nazev": "Hex",
-      "stupen": "11",
+      "nazev": "Jackpot",
+      "stupen": "12",
       "alkohol": "",
-      "styl": "Modern Pale Ale",
+      "styl": "Infused Pale Ale",
       "dalsi": "",
-      "raw": "11° Hex (Modern Pale Ale)"
+      "raw": "12° Jackpot (Infused Pale Ale)"
     },
     {
       "pozice": 3,
@@ -66,12 +66,12 @@
     {
       "pozice": 7,
       "pivovar": "Clock",
-      "nazev": "Krystus",
+      "nazev": "Nana",
       "stupen": "",
       "alkohol": "",
       "styl": "Alcohol Free",
       "dalsi": "",
-      "raw": "Krystus (Alcohol Free)"
+      "raw": "Nana (Alcohol Free)"
     }
   ]
 }
