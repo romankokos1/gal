@@ -1,6 +1,6 @@
 {
   "zdroj": "https://www.kmpcb.cz/",
-  "zmeneno": "2026-12-17 11:59",
+  "zmeneno": "2026-12-18 11:35",
   "metoda": "selektor",
   "piva": [
     {
@@ -15,13 +15,13 @@
     },
     {
       "pozice": 2,
-      "pivovar": "Clock",
-      "nazev": "ANEŽKA",
+      "pivovar": "Kamenice nad Lipou",
+      "nazev": "Kamenice nad Lipou 11°",
       "stupen": "11",
       "alkohol": "",
       "styl": "",
       "dalsi": "",
-      "raw": "Clock ANEŽKA 11° sv.nef."
+      "raw": "Kamenice nad Lipou 11° sv.nef."
     },
     {
       "pozice": 3,
@@ -45,13 +45,13 @@
     },
     {
       "pozice": 5,
-      "pivovar": "Zlatá kráva",
-      "nazev": "PLNOTUČNÁ",
+      "pivovar": "Prachatice",
+      "nazev": "ležák",
       "stupen": "12",
       "alkohol": "",
-      "styl": "",
+      "styl": "Ležák",
       "dalsi": "",
-      "raw": "Zlatá kráva PLNOTUČNÁ 12° sv.nef."
+      "raw": "Prachatice ležák 12° sv.nef."
     },
     {
       "pozice": 6,
@@ -105,13 +105,13 @@
     },
     {
       "pozice": 11,
-      "pivovar": "Chroust",
-      "nazev": "Štědrá IPA",
-      "stupen": "11",
+      "pivovar": "Sibeeria",
+      "nazev": "The Regifter",
+      "stupen": "12",
       "alkohol": "",
-      "styl": "Session Hazy IPA",
+      "styl": "Session IPA",
       "dalsi": "",
-      "raw": "Chroust Štědrá IPA 11° Session Hazy IPA"
+      "raw": "Sibeeria The Regifter 12° Session IPA"
     },
     {
       "pozice": 12,
@@ -125,16 +125,6 @@
     },
     {
       "pozice": 13,
-      "pivovar": "Sibeeria",
-      "nazev": "The Regifter",
-      "stupen": "12",
-      "alkohol": "",
-      "styl": "Session IPA",
-      "dalsi": "",
-      "raw": "Sibeeria The Regifter 12° Session IPA"
-    },
-    {
-      "pozice": 14,
       "pivovar": "Č.Potoka",
       "nazev": "Cloud Scanner NEIPA",
       "stupen": "15",
@@ -144,7 +134,7 @@
       "raw": "Č.Potoka Cloud Scanner NEIPA 15° (Azacca/Motueka)"
     },
     {
-      "pozice": 15,
+      "pozice": 14,
       "pivovar": "Obora",
       "nazev": "Philadelphia SOUR",
       "stupen": "12",
@@ -154,7 +144,7 @@
       "raw": "Obora Philadelphia SOUR 12° (Malina)"
     },
     {
-      "pozice": 16,
+      "pozice": 15,
       "pivovar": "Sibeeria/Teenage",
       "nazev": "Ensemble Pastry Sour ALE",
       "stupen": "",
@@ -164,7 +154,7 @@
       "raw": "Sibeeria/Teenage Ensemble Pastry Sour ALE 6%Alc. (Curry, Mango, Banana)"
     },
     {
-      "pozice": 17,
+      "pozice": 16,
       "pivovar": "FunkyFluid",
       "nazev": "Gelato: Bellini Tropicale",
       "stupen": "",
@@ -174,27 +164,17 @@
       "raw": "FunkyFluid Gelato: Bellini Tropicale 5,5%Alc. (PL)"
     },
     {
-      "pozice": 18,
-      "pivovar": "Delirium",
-      "nazev": "RED",
+      "pozice": 17,
+      "pivovar": "Kasteel",
+      "nazev": "Rouge",
       "stupen": "",
       "alkohol": "8",
       "styl": "(BELGIE - VIŠEŇ)",
       "dalsi": "",
-      "raw": "Delirium RED 8%Alc. (BELGIE - VIŠEŇ)"
+      "raw": "Kasteel Rouge 8%Alc. (BELGIE - VIŠEŇ)"
     },
     {
-      "pozice": 19,
-      "pivovar": "Mazák",
-      "nazev": "VÁNOČNÍ STOUT",
-      "stupen": "16",
-      "alkohol": "",
-      "styl": "",
-      "dalsi": "",
-      "raw": "Mazák VÁNOČNÍ STOUT 16°"
-    },
-    {
-      "pozice": 20,
+      "pozice": 18,
       "pivovar": "Postřižiny",
       "nazev": "NYKOLA Grep",
       "stupen": "",
