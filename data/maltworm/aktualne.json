@@ -1,6 +1,6 @@
 {
   "zdroj": "https://maltworm.cz/dnes-na-cepu/",
-  "zmeneno": "2026-12-18 17:40",
+  "zmeneno": "2026-12-18 19:43",
   "metoda": "selektor",
   "piva": [
     {
@@ -35,13 +35,13 @@
     },
     {
       "pozice": 4,
-      "pivovar": "Nozib",
-      "nazev": "Casablanca",
-      "stupen": "10.9",
-      "alkohol": "4.7",
+      "pivovar": "Obora",
+      "nazev": "Palm Drive",
+      "stupen": "12.9",
+      "alkohol": "5.4",
       "styl": "American Pale Ale",
       "dalsi": "",
-      "raw": "Nozib Casablanca | American Pale Ale | 10.9° | 4,7% | Nozib"
+      "raw": "Obora Palm Drive | American Pale Ale | 12.9° | 5,4% | Obora"
     },
     {
       "pozice": 5,

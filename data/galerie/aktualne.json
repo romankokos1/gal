@@ -1,6 +1,6 @@
 {
   "zdroj": "https://www.galeriepiva.cz/",
-  "zmeneno": "2026-12-18 18:12",
+  "zmeneno": "2026-12-18 19:43",
   "metoda": "nadpis",
   "piva": [
     {
@@ -35,13 +35,13 @@
     },
     {
       "pozice": 4,
-      "pivovar": "PIVEČKA",
-      "nazev": "Dry",
-      "stupen": "13",
-      "alkohol": "7.3",
-      "styl": "Brut IPA (summit, citra, mosaic, amarillo)",
+      "pivovar": "KOLEKTIVNÍ VINA",
+      "nazev": "#013 Concord",
+      "stupen": "15",
+      "alkohol": "6.66",
+      "styl": "Black IPA (simcoe, cryo amarillo)",
       "dalsi": "PACOV – Kokos 14°/5,6%/30IBU Milkshake NEIPA s kokosem a laktózou (citra, hbc 1019, talus, cryo talus)",
-      "raw": "PIVEČKA – Dry 13°/7,3%/12IBU Brut IPA (summit, citra, mosaic, amarillo) //NEXT// PACOV – Kokos 14°/5,6%/30IBU Milkshake NEIPA s kokosem a laktózou (citra, hbc 1019, talus, cryo talus)"
+      "raw": "KOLEKTIVNÍ VINA – #013 Concord 15°/6,66% Black IPA (simcoe, cryo amarillo) //NEXT// PACOV – Kokos 14°/5,6%/30IBU Milkshake NEIPA s kokosem a laktózou (citra, hbc 1019, talus, cryo talus)"
     },
     {
       "pozice": 5,
