@@ -1,6 +1,6 @@
 {
   "zdroj": "https://maltworm.cz/dnes-na-cepu/",
-  "zmeneno": "2026-12-19 19:12",
+  "zmeneno": "2026-12-19 21:14",
   "metoda": "selektor",
   "piva": [
     {
@@ -75,13 +75,13 @@
     },
     {
       "pozice": 8,
-      "pivovar": "Měšťanský pivovar Hradecký Klenot",
-      "nazev": "Orange and Cinnamon",
+      "pivovar": "Libertas",
+      "nazev": "Berliner Weisse Raspberry",
       "stupen": "10",
-      "alkohol": "4",
-      "styl": "Orange & Cinnamon Sour Ale",
+      "alkohol": "4.2",
+      "styl": "Raspberry Sour Ale",
       "dalsi": "",
-      "raw": "Klenot Orange and Cinnamon | Orange & Cinnamon Sour Ale | 10° | 4% | Měšťanský pivovar Hradecký Klenot"
+      "raw": "Libertas Berliner Weisse Raspberry | Raspberry Sour Ale | 10° | 4,2% | Libertas"
     },
     {
       "pozice": 9,
@@ -125,13 +125,13 @@
     },
     {
       "pozice": 13,
-      "pivovar": "Sudden Death Brewing Co.",
-      "nazev": "LV-426",
-      "stupen": "19",
-      "alkohol": "8",
-      "styl": "Double NEIPA",
+      "pivovar": "Maisel Bayreuth",
+      "nazev": "Maisel's Weisse Bajuwarus",
+      "stupen": "17.2",
+      "alkohol": "7.5",
+      "styl": "Weizenbock",
       "dalsi": "",
-      "raw": "Sudden Death LV-426 | Double NEIPA | 19° | 8% | Sudden Death Brewing Co."
+      "raw": "Maisel's Weisse Bajuwarus | Weizenbock | 17.2° | 7,5% | Maisel Bayreuth"
     },
     {
       "pozice": 14,

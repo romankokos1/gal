@@ -1,6 +1,6 @@
 {
   "zdroj": "https://www.crafthouse.cz/en/",
-  "zmeneno": "2026-12-18 21:44",
+  "zmeneno": "2026-12-19 21:14",
   "metoda": "selektor",
   "piva": [
     {
@@ -65,13 +65,13 @@
     },
     {
       "pozice": 7,
-      "pivovar": "Volt",
-      "nazev": "Senzor",
+      "pivovar": "Pivečka",
+      "nazev": "Blood Orange Infused Extra Brut IPA",
       "stupen": "",
-      "alkohol": "6.2",
-      "styl": "IPA - Cold",
+      "alkohol": "7.3",
+      "styl": "IPA - Brut",
       "dalsi": "",
-      "raw": "Senzor | IPA - Cold | 6.2% ABV | Pivovar Volt / CZ"
+      "raw": "Blood Orange Infused Extra Brut IPA | IPA - Brut | 7.3% ABV | Pivovar Pivečka / CZ"
     },
     {
       "pozice": 8,
