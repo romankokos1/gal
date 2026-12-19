@@ -1,6 +1,6 @@
 {
   "zdroj": "https://www.galeriepiva.cz/",
-  "zmeneno": "2026-12-19 20:44",
+  "zmeneno": "2026-12-20 00:48",
   "metoda": "nadpis",
   "piva": [
     {
@@ -15,13 +15,13 @@
     },
     {
       "pozice": 2,
-      "pivovar": "RAVEN",
-      "nazev": "Motukveika",
-      "stupen": "11",
-      "alkohol": "4.5",
-      "styl": "NZ Session Kveik NEIPA (cryo motueka, motueka)",
-      "dalsi": "MAZÁK – Cryo Cascade 12°/5%/40IBU Single Hop APA",
-      "raw": "RAVEN – Motukveika 11°/4,5% NZ Session Kveik NEIPA (cryo motueka, motueka) //NEXT// MAZÁK – Cryo Cascade 12°/5%/40IBU Single Hop APA"
+      "pivovar": "MAZÁK",
+      "nazev": "Cryo Cascade",
+      "stupen": "12",
+      "alkohol": "5",
+      "styl": "Single Hop APA",
+      "dalsi": "",
+      "raw": "MAZÁK – Cryo Cascade 12°/5%/40IBU Single Hop APA"
     },
     {
       "pozice": 3,
