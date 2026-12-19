@@ -1,6 +1,6 @@
 {
   "zdroj": "https://www.klubmalychpivovaru.cz/",
-  "zmeneno": "2026-12-18 13:37",
+  "zmeneno": "2026-12-19 13:06",
   "metoda": "selektor",
   "piva": [
     {
@@ -11,7 +11,7 @@
       "alkohol": "4.8",
       "styl": "světlý ležák",
       "dalsi": "",
-      "raw": "KMP Ležák #73, světlý ležák, 12° sv. nef., 4, 8% vol. Alc, 35 IBU"
+      "raw": "KMP Ležák #73, světlý ležák, 12° sv. nef., 4,8% vol. Alc, 35 IBU"
     },
     {
       "pozice": 2,
@@ -21,7 +21,7 @@
       "alkohol": "5.2",
       "styl": "německý ležák",
       "dalsi": "",
-      "raw": "Dampfbierbrauerei Zwiesel - Fahnenschwinger Export, německý ležák, 12° sv., 5, 2% vol. Alc"
+      "raw": "Dampfbierbrauerei Zwiesel - Fahnenschwinger Export, německý ležák, 12° sv., 5,2% vol. Alc"
     },
     {
       "pozice": 3,
@@ -51,7 +51,7 @@
       "alkohol": "5.3",
       "styl": "polotmavý ležák, polo.",
       "dalsi": "",
-      "raw": "Plzeňský Bandita, polotmavý ležák, 13° polo. nef., 5, 3% vol. Alc, 25 IBU"
+      "raw": "Plzeňský Bandita, polotmavý ležák, 13° polo. nef., 5,3% vol. Alc, 25 IBU"
     },
     {
       "pozice": 6,
@@ -61,7 +61,7 @@
       "alkohol": "7.5",
       "styl": "India Pale Ale",
       "dalsi": "",
-      "raw": "Permon - Sherpa, India Pale Ale, 16° sv. nef., 7, 5% vol. Alc, 62 IBU"
+      "raw": "Permon - Sherpa, India Pale Ale, 16° sv. nef., 7,5% vol. Alc, 62 IBU"
     },
     {
       "pozice": 7,
@@ -71,17 +71,17 @@
       "alkohol": "7.2",
       "styl": "New England IPA",
       "dalsi": "",
-      "raw": "Brewdog (UK) - Double Hazy Jane, New England IPA, 19° sv. nef., 7, 2% vol. Alc"
+      "raw": "Brewdog (UK) - Double Hazy Jane, New England IPA, 19° sv. nef., 7,2% vol. Alc"
     },
     {
       "pozice": 8,
-      "pivovar": "CLOCK",
-      "nazev": "Clock",
+      "pivovar": "Blud",
+      "nazev": "EjPíEj",
       "stupen": "12",
-      "alkohol": "5",
+      "alkohol": "5.2",
       "styl": "American Pale Ale",
       "dalsi": "",
-      "raw": "CLOCK - Clock, American Pale Ale, 12° sv. nef., 5% vol. Alc"
+      "raw": "Blud - EjPíEj, American Pale Ale, 12° sv. nef., 5,2% vol. Alc, 40 IBU"
     },
     {
       "pozice": 9,
@@ -91,7 +91,7 @@
       "alkohol": "5.3",
       "styl": "Weissbier Hell",
       "dalsi": "",
-      "raw": "Dampfbierbrauerei Zwiesel, Weissbier Hell, 12° sv. nef., 5, 3% vol. Alc"
+      "raw": "Dampfbierbrauerei Zwiesel, Weissbier Hell, 12° sv. nef., 5,3% vol. Alc"
     },
     {
       "pozice": 10,
@@ -101,7 +101,7 @@
       "alkohol": "3.8",
       "styl": "světlé výčepní",
       "dalsi": "",
-      "raw": "U Lenocha, světlé výčepní, 10° sv. nef., 3, 8% vol. Alc, 34 IBU"
+      "raw": "U Lenocha, světlé výčepní, 10° sv. nef., 3,8% vol. Alc, 34 IBU"
     }
   ]
 }

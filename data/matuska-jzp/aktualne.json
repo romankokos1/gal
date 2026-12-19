@@ -1,6 +1,6 @@
 {
   "zdroj": "https://script.google.com/macros/s/AKfycbwjbw54JsFO2Vt_HA8qMqidmMJyxUVEwJyGm_aVaUxD1BQdGj9gWBogD4i3ZZL8ZxBo/exec",
-  "zmeneno": "2026-12-17 18:04",
+  "zmeneno": "2026-12-19 13:06",
   "metoda": "selektor",
   "piva": [
     {
@@ -16,6 +16,26 @@
     {
       "pozice": 2,
       "pivovar": "Matuška",
+      "nazev": "VÁNOČNÍ",
+      "stupen": "19",
+      "alkohol": "7.8",
+      "styl": "DOPPELBOCK",
+      "dalsi": "",
+      "raw": "VÁNOČNÍ | DOPPELBOCK | 19° | 7,8 %"
+    },
+    {
+      "pozice": 3,
+      "pivovar": "Matuška",
+      "nazev": "DVANÁCTKA",
+      "stupen": "12",
+      "alkohol": "5.1",
+      "styl": "LAGER",
+      "dalsi": "",
+      "raw": "DVANÁCTKA | LAGER | 12° | 5,1 %"
+    },
+    {
+      "pozice": 4,
+      "pivovar": "Matuška",
       "nazev": "ČERT",
       "stupen": "11",
       "alkohol": "4.9",
@@ -24,7 +44,7 @@
       "raw": "ČERT | STOUT | 11° | 4,9 %"
     },
     {
-      "pozice": 3,
+      "pozice": 5,
       "pivovar": "Matuška",
       "nazev": "CALIFORNIA",
       "stupen": "12",
@@ -32,26 +52,6 @@
       "styl": "AMERICAN PALE ALE",
       "dalsi": "",
       "raw": "CALIFORNIA | AMERICAN PALE ALE | 12° | 5,3 %"
-    },
-    {
-      "pozice": 4,
-      "pivovar": "Matuška",
-      "nazev": "ŽEMLOVKA",
-      "stupen": "17",
-      "alkohol": "6.3",
-      "styl": "PASTRY SOUR ALE",
-      "dalsi": "",
-      "raw": "ŽEMLOVKA | PASTRY SOUR ALE | 17° | 6,3 %"
-    },
-    {
-      "pozice": 5,
-      "pivovar": "Matuška",
-      "nazev": "APOLLO GALAXY",
-      "stupen": "13",
-      "alkohol": "5.5",
-      "styl": "PALE ALE",
-      "dalsi": "",
-      "raw": "APOLLO GALAXY | PALE ALE | 13° | 5,5 %"
     },
     {
       "pozice": 6,
@@ -66,22 +66,32 @@
     {
       "pozice": 7,
       "pivovar": "Matuška",
+      "nazev": "APOLLO GALAXY",
+      "stupen": "13",
+      "alkohol": "5.5",
+      "styl": "PALE ALE",
+      "dalsi": "",
+      "raw": "APOLLO GALAXY | PALE ALE | 13° | 5,5 %"
+    },
+    {
+      "pozice": 8,
+      "pivovar": "BOARD",
+      "nazev": "JÍZDA Z PIVA",
+      "stupen": "11",
+      "alkohol": "4.5",
+      "styl": "GOSE",
+      "dalsi": "",
+      "raw": "BOARD: JÍZDA Z PIVA | GOSE | 11° | 4,5 %"
+    },
+    {
+      "pozice": 9,
+      "pivovar": "Matuška",
       "nazev": "ZLATÁ RAKETA",
       "stupen": "17",
       "alkohol": "7",
       "styl": "INDIA PALE ALE",
       "dalsi": "",
       "raw": "ZLATÁ RAKETA | INDIA PALE ALE | 17° | 7 %"
-    },
-    {
-      "pozice": 8,
-      "pivovar": "Matuška",
-      "nazev": "VÁNOČNÍ",
-      "stupen": "19",
-      "alkohol": "7.8",
-      "styl": "DOPPELBOCK",
-      "dalsi": "",
-      "raw": "VÁNOČNÍ | DOPPELBOCK | 19° | 7,8 %"
     }
   ]
 }

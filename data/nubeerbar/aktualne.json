@@ -1,6 +1,6 @@
 {
   "zdroj": "https://nubeerbar.cz/online-menu",
-  "zmeneno": "2026-12-19 11:04",
+  "zmeneno": "2026-12-19 13:06",
   "metoda": "selektor",
   "piva": [
     {
@@ -55,6 +55,16 @@
     },
     {
       "pozice": 6,
+      "pivovar": "CHROUST",
+      "nazev": "JET LAG",
+      "stupen": "12",
+      "alkohol": "",
+      "styl": "APA",
+      "dalsi": "",
+      "raw": "CHROUST JET LAG 12° | APA"
+    },
+    {
+      "pozice": 7,
       "pivovar": "MAISEL’S",
       "nazev": "WEISSE BAJUWARUS",
       "stupen": "17",
@@ -64,7 +74,7 @@
       "raw": "MAISEL’S WEISSE BAJUWARUS 17° | WEIZENBOCK | 7.5%"
     },
     {
-      "pozice": 7,
+      "pozice": 8,
       "pivovar": "MORDYŘ",
       "nazev": "WEST COAST IPA",
       "stupen": "14",
@@ -74,7 +84,7 @@
       "raw": "MORDYŘ WEST COAST IPA 14° | WEST COAST IPA | 5.5%"
     },
     {
-      "pozice": 8,
+      "pozice": 9,
       "pivovar": "BREWNICORN",
       "nazev": "PUMPKIN SPICE LATTE",
       "stupen": "13",
@@ -84,7 +94,7 @@
       "raw": "BREWNICORN PUMPKIN SPICE LATTE 13° | SPICED SOUR | 4.8%"
     },
     {
-      "pozice": 9,
+      "pozice": 10,
       "pivovar": "AMITY",
       "nazev": "SEMI-DRY CIDER",
       "stupen": "",
@@ -94,7 +104,7 @@
       "raw": "AMITY SEMI-DRY CIDER | SEMI-DRY CIDER | 4.5%"
     },
     {
-      "pozice": 10,
+      "pozice": 11,
       "pivovar": "KLENOT",
       "nazev": "SESSION BRUT IPA",
       "stupen": "10",
@@ -102,16 +112,6 @@
       "styl": "SESSION BRUT IPA",
       "dalsi": "",
       "raw": "KLENOT SESSION BRUT IPA 10° | SESSION BRUT IPA | 5.1%"
-    },
-    {
-      "pozice": 11,
-      "pivovar": "CHROUST",
-      "nazev": "ŠTĚDRÁ IPA Copy",
-      "stupen": "11",
-      "alkohol": "4.3",
-      "styl": "SESSION IPA",
-      "dalsi": "",
-      "raw": "CHROUST ŠTĚDRÁ IPA 11° Copy | SESSION IPA | 4.3%"
     }
   ]
 }
