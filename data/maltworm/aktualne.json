@@ -1,6 +1,6 @@
 {
   "zdroj": "https://maltworm.cz/dnes-na-cepu/",
-  "zmeneno": "2026-12-18 23:46",
+  "zmeneno": "2026-12-19 17:10",
   "metoda": "selektor",
   "piva": [
     {
@@ -95,13 +95,13 @@
     },
     {
       "pozice": 10,
-      "pivovar": "Vik",
-      "nazev": "Sourprise - Nealko Sour Mango & Guava",
-      "stupen": "0",
+      "pivovar": "Vinohradský pivovar",
+      "nazev": "Vinohradská",
+      "stupen": "12",
       "alkohol": "0.5",
-      "styl": "Alcohol Free Sour Ale",
+      "styl": "Non-Alcoholic Czech Pale Lager",
       "dalsi": "",
-      "raw": "Vik Sourprise - Nealko Sour Mango & Guava | Alcohol Free Sour Ale | 0° | 0,5% | Vik"
+      "raw": "Vinohradská 12° Nealko | Non-Alcoholic Czech Pale Lager | 12° | >0,5% | Vinohradský pivovar"
     },
     {
       "pozice": 11,

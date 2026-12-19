@@ -1,6 +1,6 @@
 {
   "zdroj": "https://script.google.com/macros/s/AKfycbwjbw54JsFO2Vt_HA8qMqidmMJyxUVEwJyGm_aVaUxD1BQdGj9gWBogD4i3ZZL8ZxBo/exec",
-  "zmeneno": "2026-12-19 13:06",
+  "zmeneno": "2026-12-19 17:10",
   "metoda": "selektor",
   "piva": [
     {
@@ -36,12 +36,12 @@
     {
       "pozice": 4,
       "pivovar": "Matuška",
-      "nazev": "ČERT",
-      "stupen": "11",
-      "alkohol": "4.9",
-      "styl": "STOUT",
+      "nazev": "BYLINNÝ STŘÍZLIVEC",
+      "stupen": "6",
+      "alkohol": "0.5",
+      "styl": "ALC. FREE GOSE",
       "dalsi": "",
-      "raw": "ČERT | STOUT | 11° | 4,9 %"
+      "raw": "BYLINNÝ STŘÍZLIVEC | ALC. FREE GOSE | 6° | 0,5 %"
     },
     {
       "pozice": 5,
@@ -55,13 +55,13 @@
     },
     {
       "pozice": 6,
-      "pivovar": "Matuška",
-      "nazev": "BYLINNÝ STŘÍZLIVEC",
-      "stupen": "6",
-      "alkohol": "0.5",
-      "styl": "ALC. FREE GOSE",
+      "pivovar": "U FLEKŮ",
+      "nazev": "TMAVÝ LEŽÁK",
+      "stupen": "13",
+      "alkohol": "4.6",
+      "styl": "SCHWARZ",
       "dalsi": "",
-      "raw": "BYLINNÝ STŘÍZLIVEC | ALC. FREE GOSE | 6° | 0,5 %"
+      "raw": "U FLEKŮ: TMAVÝ LEŽÁK | SCHWARZ | 13° | 4,6 %"
     },
     {
       "pozice": 7,
