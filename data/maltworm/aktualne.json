@@ -1,6 +1,6 @@
 {
   "zdroj": "https://maltworm.cz/dnes-na-cepu/",
-  "zmeneno": "2026-12-19 21:14",
+  "zmeneno": "2026-12-19 23:16",
   "metoda": "selektor",
   "piva": [
     {
@@ -15,13 +15,13 @@
     },
     {
       "pozice": 2,
-      "pivovar": "Rodinný pivovar Vik",
-      "nazev": "Hořká",
+      "pivovar": "Falkon",
+      "nazev": "Šlágr",
       "stupen": "10",
       "alkohol": "4",
-      "styl": "Czech Pale Lager",
+      "styl": "Pale Lager",
       "dalsi": "",
-      "raw": "Vik Hořká 10° | Czech Pale Lager | 10° | 4% | Rodinný pivovar Vik"
+      "raw": "Falkon Šlágr | Pale Lager | 10° | 4% | Falkon"
     },
     {
       "pozice": 3,
@@ -35,23 +35,23 @@
     },
     {
       "pozice": 4,
-      "pivovar": "Obora",
-      "nazev": "Palm Drive",
-      "stupen": "12.9",
-      "alkohol": "5.4",
+      "pivovar": "Ládví Cobolis",
+      "nazev": "Nevada",
+      "stupen": "11",
+      "alkohol": "4.2",
       "styl": "American Pale Ale",
       "dalsi": "",
-      "raw": "Obora Palm Drive | American Pale Ale | 12.9° | 5,4% | Obora"
+      "raw": "Cobolis Nevada | American Pale Ale | 11° | 4,2% | Ládví Cobolis"
     },
     {
       "pozice": 5,
-      "pivovar": "Pivečka",
-      "nazev": "Cloudy",
-      "stupen": "12",
-      "alkohol": "5.2",
+      "pivovar": "Nozib",
+      "nazev": "NEIPA Adventures #20 · Mosaic + Motueka",
+      "stupen": "13",
+      "alkohol": "5.6",
       "styl": "New England Pale Ale",
       "dalsi": "",
-      "raw": "Pivečka Cloudy | New England Pale Ale | 12° | 5,2% | Pivečka"
+      "raw": "Nozib NEIPA Adventures #20 · Mosaic + Motueka | New England Pale Ale | 13° | 5,6% | Nozib"
     },
     {
       "pozice": 6,

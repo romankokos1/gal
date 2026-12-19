@@ -1,6 +1,6 @@
 {
   "zdroj": "https://www.crafthouse.cz/en/",
-  "zmeneno": "2026-12-19 21:14",
+  "zmeneno": "2026-12-19 23:16",
   "metoda": "selektor",
   "piva": [
     {
@@ -95,13 +95,13 @@
     },
     {
       "pozice": 10,
-      "pivovar": "Chroust",
-      "nazev": "HESOYAM",
+      "pivovar": "Čestmír",
+      "nazev": "Modern Orgy",
       "stupen": "",
-      "alkohol": "6",
-      "styl": "IPA - Cold",
+      "alkohol": "5.5",
+      "styl": "IPA - American",
       "dalsi": "",
-      "raw": "HESOYAM | IPA - Cold | 6% ABV | Chroust / CZ"
+      "raw": "Modern Orgy | IPA - American | 5.5% ABV | Pivovar Čestmír / CZ"
     },
     {
       "pozice": 11,
@@ -185,13 +185,13 @@
     },
     {
       "pozice": 19,
-      "pivovar": "Volt",
-      "nazev": "Blackout",
+      "pivovar": "Čestmír",
+      "nazev": "Immortal Stout 15",
       "stupen": "",
       "alkohol": "6.5",
-      "styl": "Stout - Irish Dry",
+      "styl": "Stout - Oatmeal",
       "dalsi": "",
-      "raw": "Blackout | Stout - Irish Dry | 6.5% ABV | Pivovar Volt / CZ"
+      "raw": "Immortal Stout 15 | Stout - Oatmeal | 6.5% ABV | Pivovar Čestmír / CZ"
     },
     {
       "pozice": 20,
