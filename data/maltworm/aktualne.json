@@ -1,6 +1,6 @@
 {
   "zdroj": "https://maltworm.cz/dnes-na-cepu/",
-  "zmeneno": "2026-12-19 17:10",
+  "zmeneno": "2026-12-19 19:12",
   "metoda": "selektor",
   "piva": [
     {
@@ -85,13 +85,13 @@
     },
     {
       "pozice": 9,
-      "pivovar": "Chroust",
-      "nazev": "Glögg",
-      "stupen": "14",
-      "alkohol": "5.5",
-      "styl": "Cranberry and Sour Cherry Spiced Sour Ale",
+      "pivovar": "Mazák",
+      "nazev": "Vánoční punč Gose",
+      "stupen": "13",
+      "alkohol": "6.2",
+      "styl": "Flavoured Gose",
       "dalsi": "",
-      "raw": "Chroust Glögg | Cranberry and Sour Cherry Spiced Sour Ale | 14° | 5,5% | Chroust"
+      "raw": "Mazák Vánoční punč Gose | Flavoured Gose | 13° | 6,2% | Mazák"
     },
     {
       "pozice": 10,
