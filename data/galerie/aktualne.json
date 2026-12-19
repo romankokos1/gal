@@ -1,6 +1,6 @@
 {
   "zdroj": "https://www.galeriepiva.cz/",
-  "zmeneno": "2026-12-18 21:14",
+  "zmeneno": "2026-12-19 14:38",
   "metoda": "nadpis",
   "piva": [
     {
@@ -10,8 +10,8 @@
       "stupen": "11",
       "alkohol": "4.5",
       "styl": "světlý ležák",
-      "dalsi": "",
-      "raw": "ČESTMÍR – Čest 11°/4,5%/35IBU světlý ležák"
+      "dalsi": "PIVO PREISLER – Tvrdá Práce 12°/5,2%/38IBU světlý ležák (saaz special, saaz comfort)",
+      "raw": "ČESTMÍR – Čest 11°/4,5%/35IBU světlý ležák //NEXT// PIVO PREISLER – Tvrdá Práce 12°/5,2%/38IBU světlý ležák (saaz special, saaz comfort)"
     },
     {
       "pozice": 2,
@@ -20,8 +20,8 @@
       "stupen": "11",
       "alkohol": "4.5",
       "styl": "NZ Session Kveik NEIPA (cryo motueka, motueka)",
-      "dalsi": "",
-      "raw": "RAVEN – Motukveika 11°/4,5% NZ Session Kveik NEIPA (cryo motueka, motueka)"
+      "dalsi": "MAZÁK – Cryo Cascade 12°/5%/40IBU Single Hop APA",
+      "raw": "RAVEN – Motukveika 11°/4,5% NZ Session Kveik NEIPA (cryo motueka, motueka) //NEXT// MAZÁK – Cryo Cascade 12°/5%/40IBU Single Hop APA"
     },
     {
       "pozice": 3,
@@ -45,13 +45,13 @@
     },
     {
       "pozice": 5,
-      "pivovar": "THE BARN BEER",
-      "nazev": "Gosebumps: Winter Wonderland",
-      "stupen": "18",
-      "alkohol": "6.3",
-      "styl": "Pastry Sour s mangem, pomerančem a kůrou z něj, hruškou, skořicí a solí !LAKTÓZA!",
+      "pivovar": "FRANKIES",
+      "nazev": "Prskavka",
+      "stupen": "13",
+      "alkohol": "5.5",
+      "styl": "kyseláč s brusinkou a zázvorem",
       "dalsi": "MAZÁK – Vánoční Punč 13°/6,2% Gose s citrusovou kůrou, kardamomem, solí, skořicí, řepou, zázvorem a badyánem",
-      "raw": "THE BARN BEER – Gosebumps: Winter Wonderland 18°/6,3%/20IBU Pastry Sour s mangem, pomerančem a kůrou z něj, hruškou, skořicí a solí !LAKTÓZA! //NEXT// MAZÁK – Vánoční Punč 13°/6,2% Gose s citrusovou kůrou, kardamomem, solí, skořicí, řepou, zázvorem a badyánem"
+      "raw": "FRANKIES – Prskavka 13°/5,5% kyseláč s brusinkou a zázvorem //NEXT// MAZÁK – Vánoční Punč 13°/6,2% Gose s citrusovou kůrou, kardamomem, solí, skořicí, řepou, zázvorem a badyánem"
     }
   ]
 }
