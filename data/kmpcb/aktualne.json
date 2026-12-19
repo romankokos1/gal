@@ -1,6 +1,6 @@
 {
   "zdroj": "https://www.kmpcb.cz/",
-  "zmeneno": "2026-12-18 11:35",
+  "zmeneno": "2026-12-19 11:04",
   "metoda": "selektor",
   "piva": [
     {
@@ -25,13 +25,13 @@
     },
     {
       "pozice": 3,
-      "pivovar": "Jílovice",
-      "nazev": "ležák",
+      "pivovar": "Mazák",
+      "nazev": "EXTRA HOŘKÁ",
       "stupen": "11",
       "alkohol": "",
-      "styl": "Ležák",
+      "styl": "",
       "dalsi": "",
-      "raw": "Jílovice ležák 11° sv.nef."
+      "raw": "Mazák EXTRA HOŘKÁ 11° sv.nef."
     },
     {
       "pozice": 4,
@@ -45,46 +45,16 @@
     },
     {
       "pozice": 5,
-      "pivovar": "Prachatice",
-      "nazev": "ležák",
+      "pivovar": "Zlatá kráva",
+      "nazev": "PLNOTUČNÁ",
       "stupen": "12",
       "alkohol": "",
-      "styl": "Ležák",
+      "styl": "",
       "dalsi": "",
-      "raw": "Prachatice ležák 12° sv.nef."
+      "raw": "Zlatá kráva PLNOTUČNÁ 12° sv.nef."
     },
     {
       "pozice": 6,
-      "pivovar": "Strážská",
-      "nazev": "EMA",
-      "stupen": "12",
-      "alkohol": "",
-      "styl": "",
-      "dalsi": "",
-      "raw": "Strážská EMA 12° sv.nef."
-    },
-    {
-      "pozice": 7,
-      "pivovar": "Zichovec",
-      "nazev": "VÁNOČKA",
-      "stupen": "13",
-      "alkohol": "",
-      "styl": "",
-      "dalsi": "",
-      "raw": "Zichovec VÁNOČKA 13° sv.nef."
-    },
-    {
-      "pozice": 8,
-      "pivovar": "Permon",
-      "nazev": "Vánoční Vídeňský ležák",
-      "stupen": "13",
-      "alkohol": "",
-      "styl": "Ležák",
-      "dalsi": "",
-      "raw": "Permon Vánoční Vídeňský ležák 13° nef."
-    },
-    {
-      "pozice": 9,
       "pivovar": "Matuška",
       "nazev": "VÁNOČNÍ Lager",
       "stupen": "19",
@@ -94,7 +64,7 @@
       "raw": "Matuška VÁNOČNÍ Lager 19° nef."
     },
     {
-      "pozice": 10,
+      "pozice": 7,
       "pivovar": "Potmehúd",
       "nazev": "Weizenbock",
       "stupen": "16",
@@ -104,7 +74,7 @@
       "raw": "Potmehúd Weizenbock 16° pšeničné"
     },
     {
-      "pozice": 11,
+      "pozice": 8,
       "pivovar": "Sibeeria",
       "nazev": "The Regifter",
       "stupen": "12",
@@ -114,7 +84,7 @@
       "raw": "Sibeeria The Regifter 12° Session IPA"
     },
     {
-      "pozice": 12,
+      "pozice": 9,
       "pivovar": "Clock",
       "nazev": "Tekutý KAPŘÍK",
       "stupen": "12",
@@ -124,7 +94,7 @@
       "raw": "Clock Tekutý KAPŘÍK 12° Brut IPA"
     },
     {
-      "pozice": 13,
+      "pozice": 10,
       "pivovar": "Č.Potoka",
       "nazev": "Cloud Scanner NEIPA",
       "stupen": "15",
@@ -134,7 +104,7 @@
       "raw": "Č.Potoka Cloud Scanner NEIPA 15° (Azacca/Motueka)"
     },
     {
-      "pozice": 14,
+      "pozice": 11,
       "pivovar": "Obora",
       "nazev": "Philadelphia SOUR",
       "stupen": "12",
@@ -144,7 +114,7 @@
       "raw": "Obora Philadelphia SOUR 12° (Malina)"
     },
     {
-      "pozice": 15,
+      "pozice": 12,
       "pivovar": "Sibeeria/Teenage",
       "nazev": "Ensemble Pastry Sour ALE",
       "stupen": "",
@@ -154,7 +124,7 @@
       "raw": "Sibeeria/Teenage Ensemble Pastry Sour ALE 6%Alc. (Curry, Mango, Banana)"
     },
     {
-      "pozice": 16,
+      "pozice": 13,
       "pivovar": "FunkyFluid",
       "nazev": "Gelato: Bellini Tropicale",
       "stupen": "",
@@ -164,7 +134,7 @@
       "raw": "FunkyFluid Gelato: Bellini Tropicale 5,5%Alc. (PL)"
     },
     {
-      "pozice": 17,
+      "pozice": 14,
       "pivovar": "Kasteel",
       "nazev": "Rouge",
       "stupen": "",
@@ -174,7 +144,7 @@
       "raw": "Kasteel Rouge 8%Alc. (BELGIE - VIŠEŇ)"
     },
     {
-      "pozice": 18,
+      "pozice": 15,
       "pivovar": "Postřižiny",
       "nazev": "NYKOLA Grep",
       "stupen": "",

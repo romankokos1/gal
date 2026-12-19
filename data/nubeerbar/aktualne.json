@@ -1,6 +1,6 @@
 {
   "zdroj": "https://nubeerbar.cz/online-menu",
-  "zmeneno": "2026-12-16 20:28",
+  "zmeneno": "2026-12-19 11:04",
   "metoda": "selektor",
   "piva": [
     {
@@ -45,26 +45,16 @@
     },
     {
       "pozice": 5,
-      "pivovar": "AGENT",
-      "nazev": "ILEGAL APA",
-      "stupen": "11",
-      "alkohol": "4.9",
-      "styl": "APA",
+      "pivovar": "ČESTMÍR",
+      "nazev": "MODERN ORGY",
+      "stupen": "13",
+      "alkohol": "5.5",
+      "styl": "IPA",
       "dalsi": "",
-      "raw": "AGENT ILEGAL APA 11° | APA | 4.9%"
+      "raw": "ČESTMÍR MODERN ORGY 13° | IPA | 5.5%"
     },
     {
       "pozice": 6,
-      "pivovar": "ZICHOVEC",
-      "nazev": "NOTHING BUT LUNA",
-      "stupen": "17",
-      "alkohol": "7",
-      "styl": "NEIPA",
-      "dalsi": "",
-      "raw": "ZICHOVEC NOTHING BUT LUNA 17° | NEIPA | 7%"
-    },
-    {
-      "pozice": 7,
       "pivovar": "MAISEL’S",
       "nazev": "WEISSE BAJUWARUS",
       "stupen": "17",
@@ -74,7 +64,7 @@
       "raw": "MAISEL’S WEISSE BAJUWARUS 17° | WEIZENBOCK | 7.5%"
     },
     {
-      "pozice": 8,
+      "pozice": 7,
       "pivovar": "MORDYŘ",
       "nazev": "WEST COAST IPA",
       "stupen": "14",
@@ -84,7 +74,7 @@
       "raw": "MORDYŘ WEST COAST IPA 14° | WEST COAST IPA | 5.5%"
     },
     {
-      "pozice": 9,
+      "pozice": 8,
       "pivovar": "BREWNICORN",
       "nazev": "PUMPKIN SPICE LATTE",
       "stupen": "13",
@@ -94,7 +84,7 @@
       "raw": "BREWNICORN PUMPKIN SPICE LATTE 13° | SPICED SOUR | 4.8%"
     },
     {
-      "pozice": 10,
+      "pozice": 9,
       "pivovar": "AMITY",
       "nazev": "SEMI-DRY CIDER",
       "stupen": "",
@@ -104,7 +94,7 @@
       "raw": "AMITY SEMI-DRY CIDER | SEMI-DRY CIDER | 4.5%"
     },
     {
-      "pozice": 11,
+      "pozice": 10,
       "pivovar": "KLENOT",
       "nazev": "SESSION BRUT IPA",
       "stupen": "10",
@@ -112,6 +102,16 @@
       "styl": "SESSION BRUT IPA",
       "dalsi": "",
       "raw": "KLENOT SESSION BRUT IPA 10° | SESSION BRUT IPA | 5.1%"
+    },
+    {
+      "pozice": 11,
+      "pivovar": "CHROUST",
+      "nazev": "ŠTĚDRÁ IPA Copy",
+      "stupen": "11",
+      "alkohol": "4.3",
+      "styl": "SESSION IPA",
+      "dalsi": "",
+      "raw": "CHROUST ŠTĚDRÁ IPA 11° Copy | SESSION IPA | 4.3%"
     }
   ]
 }
