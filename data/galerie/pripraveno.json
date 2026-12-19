@@ -1,27 +1,11 @@
 [
   {
-    "pivovar": "PIVO PREISLER",
-    "nazev": "Tvrdá Práce",
-    "stupen": "12",
-    "alkohol": "5.2",
-    "styl": "světlý ležák (saaz special, saaz comfort)",
-    "raw": "PIVO PREISLER – Tvrdá Práce 12°/5,2%/38IBU světlý ležák (saaz special, saaz comfort)"
-  },
-  {
     "pivovar": "MAZÁK",
     "nazev": "Cryo Cascade",
     "stupen": "12",
     "alkohol": "5",
     "styl": "Single Hop APA",
     "raw": "MAZÁK – Cryo Cascade 12°/5%/40IBU Single Hop APA"
-  },
-  {
-    "pivovar": "THE BARN BEER",
-    "nazev": "Barney´s Christmas Dreaming",
-    "stupen": "15",
-    "alkohol": "6",
-    "styl": "NEIPA (enigma, nelson)",
-    "raw": "THE BARN BEER – Barney´s Christmas Dreaming 15°/6%/25IBU NEIPA (enigma, nelson)"
   },
   {
     "pivovar": "PACOV",

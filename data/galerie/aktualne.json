@@ -1,17 +1,17 @@
 {
   "zdroj": "https://www.galeriepiva.cz/",
-  "zmeneno": "2026-12-19 14:38",
+  "zmeneno": "2026-12-19 20:44",
   "metoda": "nadpis",
   "piva": [
     {
       "pozice": 1,
-      "pivovar": "ČESTMÍR",
-      "nazev": "Čest",
-      "stupen": "11",
-      "alkohol": "4.5",
-      "styl": "světlý ležák",
-      "dalsi": "PIVO PREISLER – Tvrdá Práce 12°/5,2%/38IBU světlý ležák (saaz special, saaz comfort)",
-      "raw": "ČESTMÍR – Čest 11°/4,5%/35IBU světlý ležák //NEXT// PIVO PREISLER – Tvrdá Práce 12°/5,2%/38IBU světlý ležák (saaz special, saaz comfort)"
+      "pivovar": "PIVO PREISLER",
+      "nazev": "Tvrdá Práce",
+      "stupen": "12",
+      "alkohol": "5.2",
+      "styl": "světlý ležák (saaz special, saaz comfort)",
+      "dalsi": "",
+      "raw": "PIVO PREISLER – Tvrdá Práce 12°/5,2%/38IBU světlý ležák (saaz special, saaz comfort)"
     },
     {
       "pozice": 2,
@@ -25,13 +25,13 @@
     },
     {
       "pozice": 3,
-      "pivovar": "MAZÁK",
-      "nazev": "Vánoční IPA",
+      "pivovar": "THE BARN BEER",
+      "nazev": "Barney´s Christmas Dreaming",
       "stupen": "15",
-      "alkohol": "6.6",
-      "styl": "IPA (krush, kazbek, columbus)",
-      "dalsi": "THE BARN BEER – Barney´s Christmas Dreaming 15°/6%/25IBU NEIPA (enigma, nelson)",
-      "raw": "MAZÁK – Vánoční IPA 15°/6,6% IPA (krush, kazbek, columbus) //NEXT// THE BARN BEER – Barney´s Christmas Dreaming 15°/6%/25IBU NEIPA (enigma, nelson)"
+      "alkohol": "6",
+      "styl": "NEIPA (enigma, nelson)",
+      "dalsi": "",
+      "raw": "THE BARN BEER – Barney´s Christmas Dreaming 15°/6%/25IBU NEIPA (enigma, nelson)"
     },
     {
       "pozice": 4,
