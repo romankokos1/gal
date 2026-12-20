@@ -1,6 +1,6 @@
 {
   "zdroj": "https://maltworm.cz/dnes-na-cepu/",
-  "zmeneno": "2026-12-19 23:16",
+  "zmeneno": "2026-12-20 11:10",
   "metoda": "selektor",
   "piva": [
     {
@@ -55,13 +55,13 @@
     },
     {
       "pozice": 6,
-      "pivovar": "Nozib",
-      "nazev": "Silent Night",
-      "stupen": "14",
-      "alkohol": "6",
-      "styl": "American IPA",
+      "pivovar": "Obora",
+      "nazev": "Winter IPA",
+      "stupen": "14.9",
+      "alkohol": "5.8",
+      "styl": "New England IPA",
       "dalsi": "",
-      "raw": "Nozib Silent Night | American IPA | 14° | 6% | Nozib"
+      "raw": "Obora Winter IPA | New England IPA | 14.9° | 5,8% | Obora"
     },
     {
       "pozice": 7,
@@ -115,16 +115,6 @@
     },
     {
       "pozice": 12,
-      "pivovar": "Clock",
-      "nazev": "No Idols! Double IPA",
-      "stupen": "19",
-      "alkohol": "7.6",
-      "styl": "Double IPA",
-      "dalsi": "",
-      "raw": "Clock No Idols! Double IPA | Double IPA | 19° | 7,6% | Clock"
-    },
-    {
-      "pozice": 13,
       "pivovar": "Maisel Bayreuth",
       "nazev": "Maisel's Weisse Bajuwarus",
       "stupen": "17.2",
@@ -134,7 +124,7 @@
       "raw": "Maisel's Weisse Bajuwarus | Weizenbock | 17.2° | 7,5% | Maisel Bayreuth"
     },
     {
-      "pozice": 14,
+      "pozice": 13,
       "pivovar": "Van Honsebrouck",
       "nazev": "Kasteel Rouge",
       "stupen": "18",
@@ -144,7 +134,7 @@
       "raw": "Van Honsebrouck Kasteel Rouge | Belgian Strong Dark Ale/Kriek | 18° | 8% | Van Honsebrouck"
     },
     {
-      "pozice": 15,
+      "pozice": 14,
       "pivovar": "Johannes Cyder",
       "nazev": "Demi Sec",
       "stupen": "",
@@ -154,7 +144,7 @@
       "raw": "Johannes Cyder Demi Sec | Cider | ° | 7% | Johannes Cyder"
     },
     {
-      "pozice": 16,
+      "pozice": 15,
       "pivovar": "",
       "nazev": "Malt Worm Limo Sour Cherry+Forest Fruits",
       "stupen": "0",

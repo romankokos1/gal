@@ -1,6 +1,6 @@
 {
   "zdroj": "https://www.pivovar-poupe.cz/",
-  "zmeneno": "2026-11-21 12:40",
+  "zmeneno": "2026-12-20 11:10",
   "metoda": "selektor",
   "piva": [
     {
@@ -16,16 +16,6 @@
     {
       "pozice": 2,
       "pivovar": "Poupě",
-      "nazev": "IPA",
-      "stupen": "14",
-      "alkohol": "",
-      "styl": "",
-      "dalsi": "",
-      "raw": "IPA 14% (Poupě)"
-    },
-    {
-      "pozice": 3,
-      "pivovar": "Poupě",
       "nazev": "Gose Ostružina",
       "stupen": "10",
       "alkohol": "",
@@ -34,7 +24,7 @@
       "raw": "Gose 10% - Ostružina (Poupě)"
     },
     {
-      "pozice": 4,
+      "pozice": 3,
       "pivovar": "Poupě",
       "nazev": "Ejlík marakuja",
       "stupen": "5",
@@ -44,7 +34,7 @@
       "raw": "Ejlík 5%, marakuja (Poupě)"
     },
     {
-      "pozice": 5,
+      "pozice": 4,
       "pivovar": "Dalešice",
       "nazev": "Osvald",
       "stupen": "10",
@@ -54,7 +44,7 @@
       "raw": "Osvald 10% (Dalešice)"
     },
     {
-      "pozice": 6,
+      "pozice": 5,
       "pivovar": "Dalešice",
       "nazev": "Dalešické májové",
       "stupen": "13",
@@ -62,6 +52,16 @@
       "styl": "",
       "dalsi": "",
       "raw": "Dalešické májové 13% (Dalešice)"
+    },
+    {
+      "pozice": 6,
+      "pivovar": "Poupě",
+      "nazev": "WEST COAST IPA",
+      "stupen": "15",
+      "alkohol": "",
+      "styl": "",
+      "dalsi": "",
+      "raw": "WEST COAST IPA 15% (Poupě)"
     },
     {
       "pozice": 7,
