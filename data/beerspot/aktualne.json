@@ -1,6 +1,6 @@
 {
   "zdroj": "https://beerspotprague.cz/beer-list/",
-  "zmeneno": "2026-12-16 16:25",
+  "zmeneno": "2026-12-20 13:12",
   "metoda": "selektor",
   "piva": [
     {
@@ -15,26 +15,16 @@
     },
     {
       "pozice": 2,
-      "pivovar": "Horymír",
-      "nazev": "Vánoční Ležák 12",
+      "pivovar": "Černokostelecký pivovar",
+      "nazev": "Výroční Marcovní Pivo",
       "stupen": "",
-      "alkohol": "4.3",
-      "styl": "Light Lager",
+      "alkohol": "5.8",
+      "styl": "Pilsner - Czech",
       "dalsi": "",
-      "raw": "Vánoční Ležák 12 | Light Lager | 4.3% ABV | Horymír"
+      "raw": "Výroční Marcovní Pivo | Pilsner - Czech | 5.8% ABV | Černokostelecký pivovar"
     },
     {
       "pozice": 3,
-      "pivovar": "Chroust",
-      "nazev": "You Shall Not Pils 2",
-      "stupen": "",
-      "alkohol": "5.2",
-      "styl": "Lager - Pale",
-      "dalsi": "",
-      "raw": "You Shall Not Pils 2 | Lager - Pale | 5.2% ABV | Chroust"
-    },
-    {
-      "pozice": 4,
       "pivovar": "Černokostelecký pivovar",
       "nazev": "Černá svině",
       "stupen": "",
@@ -44,7 +34,7 @@
       "raw": "Černá svině | Lager - Tmavé (Czech Dark) | 5.8% ABV | Černokostelecký pivovar"
     },
     {
-      "pozice": 5,
+      "pozice": 4,
       "pivovar": "Akciový pivovar Libertas",
       "nazev": "Libertas Hefe Weizen",
       "stupen": "11",
@@ -54,7 +44,7 @@
       "raw": "Libertas 11° Hefe Weizen | Wheat Beer - Hefeweizen | 4.9% ABV | Akciový pivovar Libertas"
     },
     {
-      "pozice": 6,
+      "pozice": 5,
       "pivovar": "Garp",
       "nazev": "GARP 300 - Session IPL",
       "stupen": "10",
@@ -64,7 +54,7 @@
       "raw": "10° GARP 300 - Session IPL | Lager - IPL (India Pale Lager) | Pivovar Garp"
     },
     {
-      "pozice": 7,
+      "pozice": 6,
       "pivovar": "Mazák",
       "nazev": "Vánoční IPA",
       "stupen": "",
@@ -74,7 +64,7 @@
       "raw": "Vánoční IPA | IPA - American | 6.7% ABV | Pivovar Mazák"
     },
     {
-      "pozice": 8,
+      "pozice": 7,
       "pivovar": "SQBRU [skjuːbru]",
       "nazev": "Ornatus",
       "stupen": "",
@@ -84,7 +74,7 @@
       "raw": "Ornatus | Sour - Fruited Gose | 6.8% ABV | SQBRU [skjuːbru]"
     },
     {
-      "pozice": 9,
+      "pozice": 8,
       "pivovar": "Hope",
       "nazev": "Evermore",
       "stupen": "",
@@ -94,7 +84,7 @@
       "raw": "Evermore | IPA - Other | 6.1% ABV | Hope Brewing Co."
     },
     {
-      "pozice": 10,
+      "pozice": 9,
       "pivovar": "Kasteel Brouwerij Vanhonsebrouck",
       "nazev": "Kasteel Rouge",
       "stupen": "",
