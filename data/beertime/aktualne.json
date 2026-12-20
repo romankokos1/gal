@@ -1,6 +1,6 @@
 {
   "zdroj": "https://www.beertime.pub/",
-  "zmeneno": "2026-12-19 21:14",
+  "zmeneno": "2026-12-20 15:14",
   "metoda": "selektor",
   "piva": [
     {
@@ -16,12 +16,12 @@
     {
       "pozice": 2,
       "pivovar": "BŘEZÍ KOZA",
-      "nazev": "Original",
-      "stupen": "11.7",
-      "alkohol": "4.6",
+      "nazev": "Fresh Hop Hop Hop",
+      "stupen": "11.2",
+      "alkohol": "4.3",
       "styl": "Světlý ležák",
       "dalsi": "",
-      "raw": "BŘEZÍ KOZA | Original | Světlý ležák 11,7°, Alc. 4,6%, IBU 35"
+      "raw": "BŘEZÍ KOZA | Fresh Hop Hop Hop | Světlý ležák 11,2°, Alc. 4,3%, IBU 37"
     },
     {
       "pozice": 3,
