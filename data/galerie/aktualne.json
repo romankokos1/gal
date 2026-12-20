@@ -1,17 +1,17 @@
 {
   "zdroj": "https://www.galeriepiva.cz/",
-  "zmeneno": "2026-12-20 00:48",
+  "zmeneno": "2026-12-20 16:45",
   "metoda": "nadpis",
   "piva": [
     {
       "pozice": 1,
-      "pivovar": "PIVO PREISLER",
-      "nazev": "Tvrdá Práce",
-      "stupen": "12",
-      "alkohol": "5.2",
-      "styl": "světlý ležák (saaz special, saaz comfort)",
+      "pivovar": "SIBEERIA",
+      "nazev": "Napper",
+      "stupen": "13",
+      "alkohol": "5.6",
+      "styl": "světlý ležák",
       "dalsi": "",
-      "raw": "PIVO PREISLER – Tvrdá Práce 12°/5,2%/38IBU světlý ležák (saaz special, saaz comfort)"
+      "raw": "SIBEERIA – Napper 13°/5,6% světlý ležák"
     },
     {
       "pozice": 2,
