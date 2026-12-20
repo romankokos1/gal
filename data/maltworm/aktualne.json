@@ -1,6 +1,6 @@
 {
   "zdroj": "https://maltworm.cz/dnes-na-cepu/",
-  "zmeneno": "2026-12-20 11:10",
+  "zmeneno": "2026-12-20 19:17",
   "metoda": "selektor",
   "piva": [
     {
@@ -75,16 +75,6 @@
     },
     {
       "pozice": 8,
-      "pivovar": "Libertas",
-      "nazev": "Berliner Weisse Raspberry",
-      "stupen": "10",
-      "alkohol": "4.2",
-      "styl": "Raspberry Sour Ale",
-      "dalsi": "",
-      "raw": "Libertas Berliner Weisse Raspberry | Raspberry Sour Ale | 10° | 4,2% | Libertas"
-    },
-    {
-      "pozice": 9,
       "pivovar": "Mazák",
       "nazev": "Vánoční punč Gose",
       "stupen": "13",
@@ -94,7 +84,7 @@
       "raw": "Mazák Vánoční punč Gose | Flavoured Gose | 13° | 6,2% | Mazák"
     },
     {
-      "pozice": 10,
+      "pozice": 9,
       "pivovar": "Vinohradský pivovar",
       "nazev": "Vinohradská",
       "stupen": "12",
@@ -104,7 +94,7 @@
       "raw": "Vinohradská 12° Nealko | Non-Alcoholic Czech Pale Lager | 12° | >0,5% | Vinohradský pivovar"
     },
     {
-      "pozice": 11,
+      "pozice": 10,
       "pivovar": "Brewnicorn",
       "nazev": "New Cipland",
       "stupen": "15",
@@ -114,7 +104,7 @@
       "raw": "Brewnicorn New Cipland | Milkshake IPA | 15° | 5,9% | Brewnicorn"
     },
     {
-      "pozice": 12,
+      "pozice": 11,
       "pivovar": "Maisel Bayreuth",
       "nazev": "Maisel's Weisse Bajuwarus",
       "stupen": "17.2",
@@ -124,7 +114,7 @@
       "raw": "Maisel's Weisse Bajuwarus | Weizenbock | 17.2° | 7,5% | Maisel Bayreuth"
     },
     {
-      "pozice": 13,
+      "pozice": 12,
       "pivovar": "Van Honsebrouck",
       "nazev": "Kasteel Rouge",
       "stupen": "18",
@@ -134,7 +124,7 @@
       "raw": "Van Honsebrouck Kasteel Rouge | Belgian Strong Dark Ale/Kriek | 18° | 8% | Van Honsebrouck"
     },
     {
-      "pozice": 14,
+      "pozice": 13,
       "pivovar": "Johannes Cyder",
       "nazev": "Demi Sec",
       "stupen": "",
@@ -144,7 +134,7 @@
       "raw": "Johannes Cyder Demi Sec | Cider | ° | 7% | Johannes Cyder"
     },
     {
-      "pozice": 15,
+      "pozice": 14,
       "pivovar": "",
       "nazev": "Malt Worm Limo Sour Cherry+Forest Fruits",
       "stupen": "0",
