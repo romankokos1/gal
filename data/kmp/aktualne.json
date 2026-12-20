@@ -1,6 +1,6 @@
 {
   "zdroj": "https://www.klubmalychpivovaru.cz/",
-  "zmeneno": "2026-12-19 15:08",
+  "zmeneno": "2026-12-20 17:15",
   "metoda": "selektor",
   "piva": [
     {
@@ -36,22 +36,22 @@
     {
       "pozice": 4,
       "pivovar": "",
-      "nazev": "Kasteel Rouge",
+      "nazev": "Kasteel Rubus Framboise",
       "stupen": "18",
-      "alkohol": "8",
-      "styl": "belgický višňový speciál",
+      "alkohol": "7",
+      "styl": "Belgický malinový speciál",
       "dalsi": "",
-      "raw": "Kasteel Rouge, belgický višňový speciál, 18° tm., 8% vol. Alc"
+      "raw": "Kasteel Rubus Framboise, Belgický malinový speciál, 18° tm. nef., 7% vol. Alc"
     },
     {
       "pozice": 5,
-      "pivovar": "",
-      "nazev": "Plzeňský Bandita",
-      "stupen": "13",
-      "alkohol": "5.3",
-      "styl": "polotmavý ležák, polo.",
+      "pivovar": "Pioneer Beer",
+      "nazev": "Prskavka",
+      "stupen": "12",
+      "alkohol": "5",
+      "styl": "New Zealand Pilsner",
       "dalsi": "",
-      "raw": "Plzeňský Bandita, polotmavý ležák, 13° polo. nef., 5, 3% vol. Alc, 25 IBU"
+      "raw": "Pioneer Beer - Prskavka, New Zealand Pilsner, 12° sv. nef., 5% vol. Alc, 42 IBU"
     },
     {
       "pozice": 6,
