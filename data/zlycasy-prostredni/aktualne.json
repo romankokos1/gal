@@ -1,17 +1,17 @@
 {
   "zdroj": "https://zlycasy.eu/section:prostredni-bar",
-  "zmeneno": "2026-12-16 16:25",
+  "zmeneno": "2026-12-21 14:54",
   "metoda": "selektor",
   "piva": [
     {
       "pozice": 1,
-      "pivovar": "Griess",
-      "nazev": "Kellerbock",
-      "stupen": "17",
+      "pivovar": "Bad Flash",
+      "nazev": "Mango Chilli Sour Ale",
+      "stupen": "12",
       "alkohol": "",
       "styl": "",
       "dalsi": "",
-      "raw": "Griess Kellerbock 17°"
+      "raw": "Bad Flash Mango Chilli Sour Ale 12° | 0.3l"
     },
     {
       "pozice": 2,
@@ -56,12 +56,12 @@
     {
       "pozice": 6,
       "pivovar": "Permon",
-      "nazev": "Tropical Fruit Sour",
-      "stupen": "",
+      "nazev": "Sherpa IPA",
+      "stupen": "16",
       "alkohol": "",
-      "styl": "Kettle sour ale",
+      "styl": "India Pale Ale",
       "dalsi": "",
-      "raw": "Permon Tropical Fruit Sour | Kettle sour ale | 0,3l"
+      "raw": "Permon Sherpa IPA 16° | India Pale Ale | 0,4l"
     },
     {
       "pozice": 7,
@@ -76,22 +76,22 @@
     {
       "pozice": 8,
       "pivovar": "Preisler",
-      "nazev": "Geralt z Riwaky NEIPA",
-      "stupen": "18",
+      "nazev": "Problém trpaslíků v mlze Hazy IPA",
+      "stupen": "13",
       "alkohol": "",
       "styl": "4l",
       "dalsi": "",
-      "raw": "Preisler Geralt z Riwaky 18° NEIPA | 4l"
+      "raw": "Preisler Problém trpaslíků v mlze 13° Hazy IPA | 4l"
     },
     {
       "pozice": 9,
-      "pivovar": "Bad Flash",
-      "nazev": "Torpid Mind Imperial Stout",
-      "stupen": "24",
+      "pivovar": "Chotěboř",
+      "nazev": "Vánoční Bock",
+      "stupen": "16",
       "alkohol": "",
       "styl": "",
       "dalsi": "",
-      "raw": "Bad Flash Torpid Mind 24° Imperial Stout | 0,3l"
+      "raw": "Chotěboř Vánoční Bock 16°"
     },
     {
       "pozice": 10,

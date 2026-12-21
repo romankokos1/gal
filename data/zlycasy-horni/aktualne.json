@@ -1,6 +1,6 @@
 {
   "zdroj": "https://zlycasy.eu/section:horni-bar",
-  "zmeneno": "2026-12-19 15:08",
+  "zmeneno": "2026-12-21 14:54",
   "metoda": "selektor",
   "piva": [
     {
@@ -76,16 +76,6 @@
     {
       "pozice": 8,
       "pivovar": "Bad Flash",
-      "nazev": "Citra IPL",
-      "stupen": "12",
-      "alkohol": "",
-      "styl": "",
-      "dalsi": "",
-      "raw": "Bad Flash Citra IPL 12°"
-    },
-    {
-      "pozice": 9,
-      "pivovar": "Bad Flash",
       "nazev": "Mini Boss NEIPA",
       "stupen": "9",
       "alkohol": "",
@@ -94,7 +84,7 @@
       "raw": "Bad Flash Mini Boss 9° NEIPA | 0,4l"
     },
     {
-      "pozice": 10,
+      "pozice": 9,
       "pivovar": "Bad Flash",
       "nazev": "Podél plotu Sour Ale",
       "stupen": "10",
@@ -104,17 +94,7 @@
       "raw": "Bad Flash Podél plotu 10° Sour Ale | 0,3l"
     },
     {
-      "pozice": 11,
-      "pivovar": "Aecht",
-      "nazev": "Schlenkerla Lager Rauchbier",
-      "stupen": "11",
-      "alkohol": "",
-      "styl": "",
-      "dalsi": "",
-      "raw": "Aecht Schlenkerla Lager 11° Rauchbier"
-    },
-    {
-      "pozice": 12,
+      "pozice": 10,
       "pivovar": "Preisler",
       "nazev": "NEIPA s Citrou",
       "stupen": "16",
@@ -122,6 +102,16 @@
       "styl": "",
       "dalsi": "",
       "raw": "Preisler NEIPA s Citrou 16° | 0,4l"
+    },
+    {
+      "pozice": 11,
+      "pivovar": "Chotěboř",
+      "nazev": "Bock polotmavý speciál",
+      "stupen": "16",
+      "alkohol": "",
+      "styl": "",
+      "dalsi": "",
+      "raw": "Chotěboř Bock 16° polotmavý speciál"
     }
   ]
 }

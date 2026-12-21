@@ -1,6 +1,6 @@
 {
   "zdroj": "https://www.klubmalychpivovaru.cz/",
-  "zmeneno": "2026-12-21 12:52",
+  "zmeneno": "2026-12-21 14:54",
   "metoda": "selektor",
   "piva": [
     {
@@ -95,13 +95,13 @@
     },
     {
       "pozice": 10,
-      "pivovar": "",
-      "nazev": "U Lenocha",
+      "pivovar": "Permon",
+      "nazev": "Sokolovská Desítka",
       "stupen": "10",
-      "alkohol": "3.8",
+      "alkohol": "4",
       "styl": "světlé výčepní",
       "dalsi": "",
-      "raw": "U Lenocha, světlé výčepní, 10° sv. nef., 3, 8% vol. Alc, 34 IBU"
+      "raw": "Permon - Sokolovská Desítka, světlé výčepní, 10° sv. nef., 4% vol. Alc, 30 IBU"
     }
   ]
 }
