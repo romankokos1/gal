@@ -1,6 +1,6 @@
 {
   "zdroj": "https://drinkoteka.cz/",
-  "zmeneno": "2026-12-21 14:54",
+  "zmeneno": "2026-12-21 16:55",
   "metoda": "selektor",
   "piva": [
     {
@@ -35,16 +35,6 @@
     },
     {
       "pozice": 4,
-      "pivovar": "Vault City",
-      "nazev": "Apple Maple Pecan",
-      "stupen": "",
-      "alkohol": "8.0",
-      "styl": "Imperial Pastry Sour",
-      "dalsi": "",
-      "raw": "Apple Maple Pecan | Imperial Pastry Sour · 8.0% | Vault City"
-    },
-    {
-      "pozice": 5,
       "pivovar": "ZICHOVEC",
       "nazev": "Pilsner NewZeal 12",
       "stupen": "",
@@ -54,7 +44,7 @@
       "raw": "Pilsner NewZeal 12 | Pilsner - New Zealand · 5.1% | ZICHOVEC"
     },
     {
-      "pozice": 6,
+      "pozice": 5,
       "pivovar": "Piggy",
       "nazev": "Primitiv Haze",
       "stupen": "",
@@ -64,7 +54,7 @@
       "raw": "Primitiv Haze | Hazy IPA · 6.0% | Piggy"
     },
     {
-      "pozice": 7,
+      "pozice": 6,
       "pivovar": "Verdant",
       "nazev": "When Myth & Science Agree",
       "stupen": "",
@@ -74,7 +64,7 @@
       "raw": "When Myth & Science Agree | NEIPA · 5.2% | Verdant"
     },
     {
-      "pozice": 8,
+      "pozice": 7,
       "pivovar": "Preisler",
       "nazev": "Tvrdá Práce",
       "stupen": "",
@@ -84,7 +74,7 @@
       "raw": "Tvrdá Práce | Ležák / Pilsner · 5.2% | Preisler"
     },
     {
-      "pozice": 9,
+      "pozice": 8,
       "pivovar": "Ārpus",
       "nazev": "Cognac Barrel Aged Stout",
       "stupen": "",
@@ -92,6 +82,16 @@
       "styl": "",
       "dalsi": "",
       "raw": "Cognac Barrel Aged Stout | 13.5% | Ārpus"
+    },
+    {
+      "pozice": 9,
+      "pivovar": "Vault City",
+      "nazev": "Dark & Stormy",
+      "stupen": "",
+      "alkohol": "4.8",
+      "styl": "Fruited Sour",
+      "dalsi": "",
+      "raw": "Dark & Stormy | Fruited Sour · 4.8% | Vault City"
     },
     {
       "pozice": 10,

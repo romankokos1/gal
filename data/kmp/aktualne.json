@@ -1,6 +1,6 @@
 {
   "zdroj": "https://www.klubmalychpivovaru.cz/",
-  "zmeneno": "2026-12-21 14:54",
+  "zmeneno": "2026-12-21 16:55",
   "metoda": "selektor",
   "piva": [
     {
@@ -25,13 +25,13 @@
     },
     {
       "pozice": 3,
-      "pivovar": "Brewnicorn",
-      "nazev": "CRÈME BRÛLÉE",
-      "stupen": "14",
-      "alkohol": "5",
-      "styl": "Pastry Sour Ale s karamelem, vanilkou a broskví",
+      "pivovar": "",
+      "nazev": "NOZIB Winter Harvest",
+      "stupen": "13",
+      "alkohol": "5.5",
+      "styl": "kyseláč s mangem, citrónem a mochyní",
       "dalsi": "",
-      "raw": "Brewnicorn - CRÈME BRÛLÉE, Pastry Sour Ale s karamelem, vanilkou a broskví, 14° sv. nef., 5% vol. Alc, 7 IBU"
+      "raw": "NOZIB <- Winter Harvest, kyseláč s mangem, citrónem a mochyní, 13° sv. nef., 5, 5% vol. Alc"
     },
     {
       "pozice": 4,

@@ -1,6 +1,6 @@
 {
   "zdroj": "https://www.galeriepiva.cz/",
-  "zmeneno": "2026-12-20 16:45",
+  "zmeneno": "2026-12-21 16:55",
   "metoda": "nadpis",
   "piva": [
     {
@@ -16,12 +16,12 @@
     {
       "pozice": 2,
       "pivovar": "MAZÁK",
-      "nazev": "Cryo Cascade",
-      "stupen": "12",
-      "alkohol": "5",
-      "styl": "Single Hop APA",
+      "nazev": "Zimní Pale Ale",
+      "stupen": "13",
+      "alkohol": "5.4",
+      "styl": "Modern Pale Ale (mosaic, eclipse)",
       "dalsi": "",
-      "raw": "MAZÁK – Cryo Cascade 12°/5%/40IBU Single Hop APA"
+      "raw": "MAZÁK – Zimní Pale Ale 13°/5,4% Modern Pale Ale (mosaic, eclipse)"
     },
     {
       "pozice": 3,
