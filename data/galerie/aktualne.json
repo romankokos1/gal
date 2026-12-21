@@ -1,17 +1,17 @@
 {
   "zdroj": "https://www.galeriepiva.cz/",
-  "zmeneno": "2026-12-21 18:28",
+  "zmeneno": "2026-12-21 21:02",
   "metoda": "nadpis",
   "piva": [
     {
       "pozice": 1,
-      "pivovar": "SIBEERIA",
-      "nazev": "Napper",
-      "stupen": "13",
-      "alkohol": "5.6",
+      "pivovar": "FALKON",
+      "nazev": "Krasohled",
+      "stupen": "12",
+      "alkohol": "4.9",
       "styl": "světlý ležák",
       "dalsi": "",
-      "raw": "SIBEERIA – Napper 13°/5,6% světlý ležák"
+      "raw": "FALKON – Krasohled 12°/4,9% světlý ležák"
     },
     {
       "pozice": 2,
@@ -45,13 +45,13 @@
     },
     {
       "pozice": 5,
-      "pivovar": "FMAZÁK",
+      "pivovar": "MAZÁK",
       "nazev": "Vánoční Punč",
       "stupen": "13",
       "alkohol": "6.2",
       "styl": "Gose s citrusovou kůrou, kardamomem, solí, skořicí, řepou, zázvorem a badyánem",
       "dalsi": "",
-      "raw": "FMAZÁK – Vánoční Punč 13°/6,2% Gose s citrusovou kůrou, kardamomem, solí, skořicí, řepou, zázvorem a badyánem"
+      "raw": "MAZÁK – Vánoční Punč 13°/6,2% Gose s citrusovou kůrou, kardamomem, solí, skořicí, řepou, zázvorem a badyánem"
     }
   ]
 }

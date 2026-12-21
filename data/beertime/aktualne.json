@@ -1,6 +1,6 @@
 {
   "zdroj": "https://www.beertime.pub/",
-  "zmeneno": "2026-12-21 12:52",
+  "zmeneno": "2026-12-21 21:02",
   "metoda": "selektor",
   "piva": [
     {
@@ -125,13 +125,13 @@
     },
     {
       "pozice": 13,
-      "pivovar": "THE BARN BEER",
-      "nazev": "Christmas Dreaming",
+      "pivovar": "RAVEN",
+      "nazev": "Merry Haze Christmas",
       "stupen": "15",
-      "alkohol": "6",
+      "alkohol": "6.1",
       "styl": "N.E.I.P.A.",
       "dalsi": "",
-      "raw": "THE BARN BEER | Christmas Dreaming | N.E.I.P.A. 15°, Alc. 6%, IBU 25"
+      "raw": "RAVEN | Merry Haze Christmas | N.E.I.P.A. 15°, Alc. 6,1%"
     },
     {
       "pozice": 14,

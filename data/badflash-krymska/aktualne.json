@@ -1,6 +1,6 @@
 {
   "zdroj": "https://badflash-krymska.cz/section:pivni-listek",
-  "zmeneno": "2026-12-14 17:44",
+  "zmeneno": "2026-12-21 21:02",
   "metoda": "selektor",
   "piva": [
     {
@@ -15,6 +15,26 @@
     },
     {
       "pozice": 2,
+      "pivovar": "BAD FLASH",
+      "nazev": "RED SHORTS",
+      "stupen": "15",
+      "alkohol": "6.5",
+      "styl": "red IPA",
+      "dalsi": "",
+      "raw": "BAD FLASH RED SHORTS 15° | red IPA 6,5%"
+    },
+    {
+      "pozice": 3,
+      "pivovar": "BAD FLASH",
+      "nazev": "LOST CHANCE",
+      "stupen": "14",
+      "alkohol": "",
+      "styl": "",
+      "dalsi": "",
+      "raw": "BAD FLASH LOST CHANCE 14°"
+    },
+    {
+      "pozice": 4,
       "pivovar": "Bad Flash",
       "nazev": "MINI BOSS NEIPA",
       "stupen": "9",
@@ -24,7 +44,7 @@
       "raw": "Bad Flash MINI BOSS 9' NEIPA | session NEIPA | 3.5%"
     },
     {
-      "pozice": 3,
+      "pozice": 5,
       "pivovar": "BAD FLASH",
       "nazev": "ŽITO ALE",
       "stupen": "13",
@@ -34,7 +54,17 @@
       "raw": "BAD FLASH ŽITO ALE 13'"
     },
     {
-      "pozice": 4,
+      "pozice": 6,
+      "pivovar": "BAD FLASH",
+      "nazev": "PROSTĚ LEŽÁK",
+      "stupen": "12",
+      "alkohol": "5",
+      "styl": "světlý ležák",
+      "dalsi": "",
+      "raw": "BAD FLASH PROSTĚ LEŽÁK 12° | světlý ležák 5%"
+    },
+    {
+      "pozice": 7,
       "pivovar": "BUDVAR",
       "nazev": "33",
       "stupen": "11",
@@ -44,27 +74,7 @@
       "raw": "BUDVAR 33 11°"
     },
     {
-      "pozice": 5,
-      "pivovar": "BAD FLASH",
-      "nazev": "DESÍTKA",
-      "stupen": "10",
-      "alkohol": "",
-      "styl": "",
-      "dalsi": "",
-      "raw": "BAD FLASH DESÍTKA 10°"
-    },
-    {
-      "pozice": 6,
-      "pivovar": "BAD FLASH",
-      "nazev": "CITRA IPL",
-      "stupen": "12",
-      "alkohol": "",
-      "styl": "",
-      "dalsi": "",
-      "raw": "BAD FLASH CITRA IPL 12°"
-    },
-    {
-      "pozice": 7,
+      "pozice": 8,
       "pivovar": "STAROČESKÁ",
       "nazev": "STUPICKÁ",
       "stupen": "12",
@@ -74,17 +84,17 @@
       "raw": "STAROČESKÁ STUPICKÁ 12' | světlý ležák/lager"
     },
     {
-      "pozice": 8,
-      "pivovar": "BAD FLASH",
-      "nazev": "MANGO & CHILLI",
-      "stupen": "12",
+      "pozice": 9,
+      "pivovar": "Bad Flash",
+      "nazev": "PODÉL PLOTU",
+      "stupen": "10",
       "alkohol": "",
-      "styl": "SOUR ALE",
+      "styl": "",
       "dalsi": "",
-      "raw": "BAD FLASH MANGO & CHILLI 12° | SOUR ALE"
+      "raw": "Bad Flash PODÉL PLOTU 10°"
     },
     {
-      "pozice": 9,
+      "pozice": 10,
       "pivovar": "BAD FLASH",
       "nazev": "TORPID MIND",
       "stupen": "24",
@@ -94,7 +104,7 @@
       "raw": "BAD FLASH TORPID MIND 24° | Imperial stout 10,5%"
     },
     {
-      "pozice": 10,
+      "pozice": 11,
       "pivovar": "BUDVAR",
       "nazev": "TMAVÝ",
       "stupen": "12",
