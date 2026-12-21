@@ -1,6 +1,6 @@
 {
   "zdroj": "https://www.beertime.pub/",
-  "zmeneno": "2026-12-20 15:14",
+  "zmeneno": "2026-12-21 12:52",
   "metoda": "selektor",
   "piva": [
     {
@@ -85,13 +85,13 @@
     },
     {
       "pozice": 9,
-      "pivovar": "MAZÁK",
-      "nazev": "Vánoční Pastry Sour",
-      "stupen": "16",
-      "alkohol": "5.5",
-      "styl": "Papaya – Vanilla P. Sour",
+      "pivovar": "MATUŠKA",
+      "nazev": "Žemlovka",
+      "stupen": "17",
+      "alkohol": "6.3",
+      "styl": "Fruited Sour Ale",
       "dalsi": "",
-      "raw": "MAZÁK | Vánoční Pastry Sour | Papaya – Vanilla P. Sour 16°, Alc. 5,5%"
+      "raw": "MATUŠKA | Žemlovka | Fruited Sour Ale 17°, Alc. 6,3%, IBU 13"
     },
     {
       "pozice": 10,

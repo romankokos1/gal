@@ -1,6 +1,6 @@
 {
   "zdroj": "https://maltworm.cz/dnes-na-cepu/",
-  "zmeneno": "2026-12-20 23:21",
+  "zmeneno": "2026-12-21 12:52",
   "metoda": "selektor",
   "piva": [
     {
@@ -15,26 +15,16 @@
     },
     {
       "pozice": 2,
-      "pivovar": "Ayinger",
-      "nazev": "Lager Hell",
-      "stupen": "11.8",
-      "alkohol": "4.9",
-      "styl": "Münchener Helles",
+      "pivovar": "Giesinger",
+      "nazev": "Erhellung",
+      "stupen": "12",
+      "alkohol": "5.3",
+      "styl": "Kellerbier",
       "dalsi": "",
-      "raw": "Ayinger Lager Hell | Münchener Helles | 11.8° | 4,9% | Ayinger"
+      "raw": "Giesinger Erhellung | Kellerbier | 12° | 5,3% | Giesinger"
     },
     {
       "pozice": 3,
-      "pivovar": "Ládví Cobolis",
-      "nazev": "Nevada",
-      "stupen": "11",
-      "alkohol": "4.2",
-      "styl": "American Pale Ale",
-      "dalsi": "",
-      "raw": "Cobolis Nevada | American Pale Ale | 11° | 4,2% | Ládví Cobolis"
-    },
-    {
-      "pozice": 4,
       "pivovar": "Nozib",
       "nazev": "NEIPA Adventures #20 · Mosaic + Motueka",
       "stupen": "13",
@@ -44,7 +34,7 @@
       "raw": "Nozib NEIPA Adventures #20 · Mosaic + Motueka | New England Pale Ale | 13° | 5,6% | Nozib"
     },
     {
-      "pozice": 5,
+      "pozice": 4,
       "pivovar": "Obora",
       "nazev": "Winter IPA",
       "stupen": "14.9",
@@ -54,17 +44,7 @@
       "raw": "Obora Winter IPA | New England IPA | 14.9° | 5,8% | Obora"
     },
     {
-      "pozice": 6,
-      "pivovar": "Mazák",
-      "nazev": "Vánoční punč Gose",
-      "stupen": "13",
-      "alkohol": "6.2",
-      "styl": "Flavoured Gose",
-      "dalsi": "",
-      "raw": "Mazák Vánoční punč Gose | Flavoured Gose | 13° | 6,2% | Mazák"
-    },
-    {
-      "pozice": 7,
+      "pozice": 5,
       "pivovar": "Vinohradský pivovar",
       "nazev": "Vinohradská",
       "stupen": "12",
@@ -74,7 +54,7 @@
       "raw": "Vinohradská 12° Nealko | Non-Alcoholic Czech Pale Lager | 12° | >0,5% | Vinohradský pivovar"
     },
     {
-      "pozice": 8,
+      "pozice": 6,
       "pivovar": "Brewnicorn",
       "nazev": "New Cipland",
       "stupen": "15",
@@ -84,7 +64,7 @@
       "raw": "Brewnicorn New Cipland | Milkshake IPA | 15° | 5,9% | Brewnicorn"
     },
     {
-      "pozice": 9,
+      "pozice": 7,
       "pivovar": "Maisel Bayreuth",
       "nazev": "Maisel's Weisse Bajuwarus",
       "stupen": "17.2",
@@ -94,7 +74,7 @@
       "raw": "Maisel's Weisse Bajuwarus | Weizenbock | 17.2° | 7,5% | Maisel Bayreuth"
     },
     {
-      "pozice": 10,
+      "pozice": 8,
       "pivovar": "Van Honsebrouck",
       "nazev": "Kasteel Rouge",
       "stupen": "18",
@@ -104,7 +84,7 @@
       "raw": "Van Honsebrouck Kasteel Rouge | Belgian Strong Dark Ale/Kriek | 18° | 8% | Van Honsebrouck"
     },
     {
-      "pozice": 11,
+      "pozice": 9,
       "pivovar": "Johannes Cyder",
       "nazev": "Demi Sec",
       "stupen": "",
@@ -114,7 +94,7 @@
       "raw": "Johannes Cyder Demi Sec | Cider | ° | 7% | Johannes Cyder"
     },
     {
-      "pozice": 12,
+      "pozice": 10,
       "pivovar": "",
       "nazev": "Malt Worm Limo Sour Cherry+Forest Fruits",
       "stupen": "0",

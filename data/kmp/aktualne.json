@@ -1,6 +1,6 @@
 {
   "zdroj": "https://www.klubmalychpivovaru.cz/",
-  "zmeneno": "2026-12-20 23:21",
+  "zmeneno": "2026-12-21 12:52",
   "metoda": "selektor",
   "piva": [
     {
@@ -75,13 +75,13 @@
     },
     {
       "pozice": 8,
-      "pivovar": "Blud",
-      "nazev": "EjPíEj",
+      "pivovar": "Zvíkov",
+      "nazev": "Best Bitter Ale",
       "stupen": "12",
       "alkohol": "5.2",
-      "styl": "American Pale Ale",
+      "styl": "English Pale Ale",
       "dalsi": "",
-      "raw": "Blud - EjPíEj, American Pale Ale, 12° sv. nef., 5, 2% vol. Alc, 40 IBU"
+      "raw": "Zvíkov - Best Bitter Ale, English Pale Ale, 12° sv. nef., 5, 2% vol. Alc"
     },
     {
       "pozice": 9,
