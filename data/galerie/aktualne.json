@@ -1,6 +1,6 @@
 {
   "zdroj": "https://www.galeriepiva.cz/",
-  "zmeneno": "2026-12-21 16:55",
+  "zmeneno": "2026-12-21 18:28",
   "metoda": "nadpis",
   "piva": [
     {
@@ -25,13 +25,13 @@
     },
     {
       "pozice": 3,
-      "pivovar": "THE BARN BEER",
-      "nazev": "Barney´s Christmas Dreaming",
+      "pivovar": "U VACKŮ",
+      "nazev": "IPA",
       "stupen": "15",
       "alkohol": "6",
-      "styl": "NEIPA (enigma, nelson)",
+      "styl": "IPA (citra, cascade)",
       "dalsi": "",
-      "raw": "THE BARN BEER – Barney´s Christmas Dreaming 15°/6%/25IBU NEIPA (enigma, nelson)"
+      "raw": "U VACKŮ – IPA 15°/6% IPA (citra, cascade)"
     },
     {
       "pozice": 4,
@@ -45,13 +45,13 @@
     },
     {
       "pozice": 5,
-      "pivovar": "FRANKIES",
-      "nazev": "Prskavka",
+      "pivovar": "FMAZÁK",
+      "nazev": "Vánoční Punč",
       "stupen": "13",
-      "alkohol": "5.5",
-      "styl": "kyseláč s brusinkou a zázvorem",
-      "dalsi": "MAZÁK – Vánoční Punč 13°/6,2% Gose s citrusovou kůrou, kardamomem, solí, skořicí, řepou, zázvorem a badyánem",
-      "raw": "FRANKIES – Prskavka 13°/5,5% kyseláč s brusinkou a zázvorem //NEXT// MAZÁK – Vánoční Punč 13°/6,2% Gose s citrusovou kůrou, kardamomem, solí, skořicí, řepou, zázvorem a badyánem"
+      "alkohol": "6.2",
+      "styl": "Gose s citrusovou kůrou, kardamomem, solí, skořicí, řepou, zázvorem a badyánem",
+      "dalsi": "",
+      "raw": "FMAZÁK – Vánoční Punč 13°/6,2% Gose s citrusovou kůrou, kardamomem, solí, skořicí, řepou, zázvorem a badyánem"
     }
   ]
 }
