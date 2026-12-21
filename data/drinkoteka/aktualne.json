@@ -1,6 +1,6 @@
 {
   "zdroj": "https://drinkoteka.cz/",
-  "zmeneno": "2026-12-21 16:55",
+  "zmeneno": "2026-12-21 18:58",
   "metoda": "selektor",
   "piva": [
     {
@@ -15,13 +15,13 @@
     },
     {
       "pozice": 2,
-      "pivovar": "Preisler",
-      "nazev": "NEIPA S Citrou",
+      "pivovar": "Vault City",
+      "nazev": "Dark & Stormy",
       "stupen": "",
-      "alkohol": "7.0",
-      "styl": "New England",
+      "alkohol": "4.8",
+      "styl": "Fruited Sour",
       "dalsi": "",
-      "raw": "NEIPA S Citrou | New England · 7.0% | Preisler"
+      "raw": "Dark & Stormy | Fruited Sour · 4.8% | Vault City"
     },
     {
       "pozice": 3,
@@ -35,16 +35,26 @@
     },
     {
       "pozice": 4,
-      "pivovar": "ZICHOVEC",
-      "nazev": "Pilsner NewZeal 12",
+      "pivovar": "Preisler",
+      "nazev": "NEIPA S Citrou",
       "stupen": "",
-      "alkohol": "5.1",
-      "styl": "Pilsner - New Zealand",
+      "alkohol": "7.0",
+      "styl": "New England",
       "dalsi": "",
-      "raw": "Pilsner NewZeal 12 | Pilsner - New Zealand · 5.1% | ZICHOVEC"
+      "raw": "NEIPA S Citrou | New England · 7.0% | Preisler"
     },
     {
       "pozice": 5,
+      "pivovar": "ZICHOVEC",
+      "nazev": "Pilsner NewZeal",
+      "stupen": "",
+      "alkohol": "5.1",
+      "styl": "New Zealand Pilsner",
+      "dalsi": "",
+      "raw": "Pilsner NewZeal | New Zealand Pilsner · 5.1% | ZICHOVEC"
+    },
+    {
+      "pozice": 6,
       "pivovar": "Piggy",
       "nazev": "Primitiv Haze",
       "stupen": "",
@@ -54,17 +64,17 @@
       "raw": "Primitiv Haze | Hazy IPA · 6.0% | Piggy"
     },
     {
-      "pozice": 6,
-      "pivovar": "Verdant",
-      "nazev": "When Myth & Science Agree",
+      "pozice": 7,
+      "pivovar": "Ārpus",
+      "nazev": "TDH Cryo Mosaic X Nectaron X Krush",
       "stupen": "",
-      "alkohol": "5.2",
-      "styl": "NEIPA",
+      "alkohol": "6.3",
+      "styl": "New England",
       "dalsi": "",
-      "raw": "When Myth & Science Agree | NEIPA · 5.2% | Verdant"
+      "raw": "TDH Cryo Mosaic X Nectaron X Krush | New England · 6.3% | Ārpus"
     },
     {
-      "pozice": 7,
+      "pozice": 8,
       "pivovar": "Preisler",
       "nazev": "Tvrdá Práce",
       "stupen": "",
@@ -74,7 +84,7 @@
       "raw": "Tvrdá Práce | Ležák / Pilsner · 5.2% | Preisler"
     },
     {
-      "pozice": 8,
+      "pozice": 9,
       "pivovar": "Ārpus",
       "nazev": "Cognac Barrel Aged Stout",
       "stupen": "",
@@ -82,16 +92,6 @@
       "styl": "",
       "dalsi": "",
       "raw": "Cognac Barrel Aged Stout | 13.5% | Ārpus"
-    },
-    {
-      "pozice": 9,
-      "pivovar": "Vault City",
-      "nazev": "Dark & Stormy",
-      "stupen": "",
-      "alkohol": "4.8",
-      "styl": "Fruited Sour",
-      "dalsi": "",
-      "raw": "Dark & Stormy | Fruited Sour · 4.8% | Vault City"
     },
     {
       "pozice": 10,

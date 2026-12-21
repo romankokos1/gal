@@ -1,6 +1,6 @@
 {
   "zdroj": "https://maltworm.cz/dnes-na-cepu/",
-  "zmeneno": "2026-12-21 16:55",
+  "zmeneno": "2026-12-21 18:58",
   "metoda": "selektor",
   "piva": [
     {
@@ -25,13 +25,13 @@
     },
     {
       "pozice": 3,
-      "pivovar": "Giesinger",
-      "nazev": "Erhellung",
-      "stupen": "12",
-      "alkohol": "5.3",
-      "styl": "Kellerbier",
+      "pivovar": "Klosterbrauerei Andechs",
+      "nazev": "Vollbier Hell",
+      "stupen": "11.9",
+      "alkohol": "4.8",
+      "styl": "Helles Lager",
       "dalsi": "",
-      "raw": "Giesinger Erhellung | Kellerbier | 12° | 5,3% | Giesinger"
+      "raw": "Klosterbrauerei Andechs Vollbier Hell | Helles Lager | 11.9° | 4,8% | Klosterbrauerei Andechs"
     },
     {
       "pozice": 4,
