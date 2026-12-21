@@ -1,30 +1,10 @@
 {
   "zdroj": "https://script.google.com/macros/s/AKfycbwjbw54JsFO2Vt_HA8qMqidmMJyxUVEwJyGm_aVaUxD1BQdGj9gWBogD4i3ZZL8ZxBo/exec",
-  "zmeneno": "2026-12-21 18:58",
+  "zmeneno": "2026-12-21 23:06",
   "metoda": "selektor",
   "piva": [
     {
       "pozice": 1,
-      "pivovar": "Matuška",
-      "nazev": "DESÍTKA",
-      "stupen": "10",
-      "alkohol": "4.2",
-      "styl": "LAGER",
-      "dalsi": "",
-      "raw": "DESÍTKA | LAGER | 10° | 4,2 %"
-    },
-    {
-      "pozice": 2,
-      "pivovar": "Matuška",
-      "nazev": "BYLINNÝ STŘÍZLIVEC",
-      "stupen": "6",
-      "alkohol": "0.5",
-      "styl": "ALC. FREE GOSE",
-      "dalsi": "",
-      "raw": "BYLINNÝ STŘÍZLIVEC | ALC. FREE GOSE | 6° | 0,5 %"
-    },
-    {
-      "pozice": 3,
       "pivovar": "Matuška",
       "nazev": "DVANÁCTKA",
       "stupen": "12",
@@ -34,7 +14,7 @@
       "raw": "DVANÁCTKA | LAGER | 12° | 5,1 %"
     },
     {
-      "pozice": 4,
+      "pozice": 2,
       "pivovar": "U FLEKŮ",
       "nazev": "TMAVÝ LEŽÁK",
       "stupen": "13",
@@ -44,7 +24,7 @@
       "raw": "U FLEKŮ: TMAVÝ LEŽÁK | SCHWARZ | 13° | 4,6 %"
     },
     {
-      "pozice": 5,
+      "pozice": 3,
       "pivovar": "Matuška",
       "nazev": "CALIFORNIA",
       "stupen": "12",
@@ -54,7 +34,7 @@
       "raw": "CALIFORNIA | AMERICAN PALE ALE | 12° | 5,3 %"
     },
     {
-      "pozice": 6,
+      "pozice": 4,
       "pivovar": "BOARD",
       "nazev": "JÍZDA Z PIVA",
       "stupen": "11",
@@ -64,7 +44,7 @@
       "raw": "BOARD: JÍZDA Z PIVA | GOSE | 11° | 4,5 %"
     },
     {
-      "pozice": 7,
+      "pozice": 5,
       "pivovar": "Matuška",
       "nazev": "ZLATÁ RAKETA",
       "stupen": "17",
@@ -74,7 +54,7 @@
       "raw": "ZLATÁ RAKETA | INDIA PALE ALE | 17° | 7 %"
     },
     {
-      "pozice": 8,
+      "pozice": 6,
       "pivovar": "Matuška",
       "nazev": "VÁNOČNÍ",
       "stupen": "19",
@@ -82,6 +62,16 @@
       "styl": "DOPPELBOCK",
       "dalsi": "",
       "raw": "VÁNOČNÍ | DOPPELBOCK | 19° | 7,8 %"
+    },
+    {
+      "pozice": 7,
+      "pivovar": "Matuška",
+      "nazev": "BYLINNÝ STŘÍZLIVEC",
+      "stupen": "6",
+      "alkohol": "0.5",
+      "styl": "ALC. FREE GOSE",
+      "dalsi": "",
+      "raw": "BYLINNÝ STŘÍZLIVEC | ALC. FREE GOSE | 6° | 0,5 %"
     }
   ]
 }

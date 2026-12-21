@@ -1,6 +1,6 @@
 {
   "zdroj": "https://www.sedmstupnu.cz/",
-  "zmeneno": "2026-12-21 18:58",
+  "zmeneno": "2026-12-21 23:06",
   "metoda": "selektor",
   "piva": [
     {
@@ -75,13 +75,13 @@
     },
     {
       "pozice": 8,
-      "pivovar": "Nozib",
-      "nazev": "Your Dad's",
-      "stupen": "14",
-      "alkohol": "6.4",
+      "pivovar": "Hope",
+      "nazev": "Evermore",
+      "stupen": "15",
+      "alkohol": "6.1",
       "styl": "IPA",
       "dalsi": "",
-      "raw": "Nozib | Your Dad's | IPA · 6,4 % ABV | 14°"
+      "raw": "Hope | Evermore | IPA · 6,1 % ABV | 15°"
     }
   ]
 }
