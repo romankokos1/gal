@@ -1,6 +1,6 @@
 {
   "zdroj": "https://www.sedmstupnu.cz/",
-  "zmeneno": "2026-12-21 23:06",
+  "zmeneno": "2026-12-22 18:45",
   "metoda": "selektor",
   "piva": [
     {
@@ -25,23 +25,23 @@
     },
     {
       "pozice": 3,
-      "pivovar": "Čestmír",
-      "nazev": "Maunga",
-      "stupen": "12",
-      "alkohol": "5",
-      "styl": "New Zealand Pilsner",
+      "pivovar": "---",
+      "nazev": "---",
+      "stupen": "",
+      "alkohol": "",
+      "styl": "--- · --- % ABV ---°",
       "dalsi": "",
-      "raw": "Čestmír | Maunga | New Zealand Pilsner · 5 % ABV | 12°"
+      "raw": "--- | --- | --- · --- % ABV | ---°"
     },
     {
       "pozice": 4,
-      "pivovar": "Vik",
-      "nazev": "Small West",
-      "stupen": "12",
-      "alkohol": "5.1",
-      "styl": "Session West Coast IPA",
+      "pivovar": "---",
+      "nazev": "---",
+      "stupen": "",
+      "alkohol": "",
+      "styl": "--- · --- % ABV ---°",
       "dalsi": "",
-      "raw": "Vik | Small West | Session West Coast IPA · 5,1 % ABV | 12°"
+      "raw": "--- | --- | --- · --- % ABV | ---°"
     },
     {
       "pozice": 5,

@@ -1,6 +1,6 @@
 {
   "zdroj": "https://maltworm.cz/dnes-na-cepu/",
-  "zmeneno": "2026-12-22 16:43",
+  "zmeneno": "2026-12-22 18:45",
   "metoda": "selektor",
   "piva": [
     {
@@ -35,13 +35,13 @@
     },
     {
       "pozice": 4,
-      "pivovar": "Mazák",
-      "nazev": "A.P.A. Cryo Cascade",
+      "pivovar": "Topolský pivovar",
+      "nazev": "Cold IPA",
       "stupen": "12",
-      "alkohol": "5",
-      "styl": "American Pale Ale",
+      "alkohol": "5.8",
+      "styl": "Cold IPA",
       "dalsi": "",
-      "raw": "Mazák A.P.A. Cryo Cascade | American Pale Ale | 12° | 5% | Mazák"
+      "raw": "Topolský Cold IPA | Cold IPA | 12° | 5,8% | Topolský pivovar"
     },
     {
       "pozice": 5,
