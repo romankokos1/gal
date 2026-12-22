@@ -1,6 +1,6 @@
 {
   "zdroj": "https://maltworm.cz/dnes-na-cepu/",
-  "zmeneno": "2026-12-22 20:47",
+  "zmeneno": "2026-12-22 22:49",
   "metoda": "selektor",
   "piva": [
     {
@@ -75,13 +75,13 @@
     },
     {
       "pozice": 8,
-      "pivovar": "Volt",
-      "nazev": "Cívka",
-      "stupen": "11",
-      "alkohol": "4.5",
-      "styl": "Blood Orange Sour Ale",
+      "pivovar": "Nozib",
+      "nazev": "Winter Harvest",
+      "stupen": "13",
+      "alkohol": "5.5",
+      "styl": "Lemon & Mango & Physalis Sour Ale",
       "dalsi": "",
-      "raw": "Volt Cívka | Blood Orange Sour Ale | 11° | 4,5% | Volt"
+      "raw": "Nozib Winter Harvest | Lemon & Mango & Physalis Sour Ale | 13° | 5,5% | Nozib"
     },
     {
       "pozice": 9,
@@ -125,13 +125,13 @@
     },
     {
       "pozice": 13,
-      "pivovar": "Maisel Bayreuth",
-      "nazev": "Maisel's Weisse Bajuwarus",
-      "stupen": "17.2",
-      "alkohol": "7.5",
-      "styl": "Weizenbock",
+      "pivovar": "Mazák",
+      "nazev": "Vánoční Stout",
+      "stupen": "16",
+      "alkohol": "6.4",
+      "styl": "Porter/Stout",
       "dalsi": "",
-      "raw": "Maisel's Weisse Bajuwarus | Weizenbock | 17.2° | 7,5% | Maisel Bayreuth"
+      "raw": "Mazák Vánoční Stout | Porter/Stout | 16° | 6,4% | Mazák"
     },
     {
       "pozice": 14,
