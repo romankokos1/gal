@@ -1,6 +1,6 @@
 {
   "zdroj": "https://www.pivniceclock.cz/nabidka/",
-  "zmeneno": "2026-12-21 21:02",
+  "zmeneno": "2026-12-22 14:41",
   "metoda": "nadpis",
   "piva": [
     {
@@ -66,12 +66,12 @@
     {
       "pozice": 7,
       "pivovar": "Clock",
-      "nazev": "Nana",
+      "nazev": "Krystus",
       "stupen": "",
       "alkohol": "",
       "styl": "Alcohol Free",
       "dalsi": "",
-      "raw": "Nana (Alcohol Free)"
+      "raw": "Krystus (Alcohol Free)"
     }
   ]
 }
