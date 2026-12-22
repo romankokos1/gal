@@ -1,6 +1,6 @@
 {
   "zdroj": "https://maltworm.cz/dnes-na-cepu/",
-  "zmeneno": "2026-12-22 18:45",
+  "zmeneno": "2026-12-22 20:47",
   "metoda": "selektor",
   "piva": [
     {
@@ -25,13 +25,13 @@
     },
     {
       "pozice": 3,
-      "pivovar": "Klosterbrauerei Andechs",
-      "nazev": "Vollbier Hell",
-      "stupen": "11.9",
+      "pivovar": "Tegernsee",
+      "nazev": "Hell",
+      "stupen": "11",
       "alkohol": "4.8",
-      "styl": "Helles Lager",
+      "styl": "Münchener Helles",
       "dalsi": "",
-      "raw": "Klosterbrauerei Andechs Vollbier Hell | Helles Lager | 11.9° | 4,8% | Klosterbrauerei Andechs"
+      "raw": "Tegernsee Hell | Münchener Helles | 11° | 4,8% | Tegernsee"
     },
     {
       "pozice": 4,

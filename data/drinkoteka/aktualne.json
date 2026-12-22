@@ -1,6 +1,6 @@
 {
   "zdroj": "https://drinkoteka.cz/",
-  "zmeneno": "2026-12-21 18:58",
+  "zmeneno": "2026-12-22 20:47",
   "metoda": "selektor",
   "piva": [
     {
@@ -102,16 +102,6 @@
       "styl": "Lambic",
       "dalsi": "",
       "raw": "Cuvee 2023 | Lambic · 8.3% | Wild Creatures"
-    },
-    {
-      "pozice": 11,
-      "pivovar": "Verdant",
-      "nazev": "Marylou",
-      "stupen": "",
-      "alkohol": "5.2",
-      "styl": "Hazy Pale Ale",
-      "dalsi": "",
-      "raw": "Marylou | Hazy Pale Ale · 5.2% | Verdant"
     }
   ]
 }

@@ -1,17 +1,17 @@
 {
   "zdroj": "https://www.galeriepiva.cz/",
-  "zmeneno": "2026-12-22 13:41",
+  "zmeneno": "2026-12-22 20:47",
   "metoda": "nadpis",
   "piva": [
     {
       "pozice": 1,
-      "pivovar": "FALKON",
-      "nazev": "Krasohled",
+      "pivovar": "SQBRU",
+      "nazev": "Fresh Hop Lager",
       "stupen": "12",
-      "alkohol": "4.9",
+      "alkohol": "5.1",
       "styl": "světlý ležák",
       "dalsi": "",
-      "raw": "FALKON – Krasohled 12°/4,9% světlý ležák"
+      "raw": "SQBRU – Fresh Hop Lager 12°/5,1% světlý ležák"
     },
     {
       "pozice": 2,
@@ -35,13 +35,13 @@
     },
     {
       "pozice": 4,
-      "pivovar": "KOLEKTIVNÍ VINA",
-      "nazev": "#013 Concord",
-      "stupen": "15",
-      "alkohol": "6.66",
-      "styl": "Black IPA (simcoe, cryo amarillo)",
-      "dalsi": "PACOV – Kokos 14°/5,6%/30IBU Milkshake NEIPA s kokosem a laktózou (citra, hbc 1019, talus, cryo talus)",
-      "raw": "KOLEKTIVNÍ VINA – #013 Concord 15°/6,66% Black IPA (simcoe, cryo amarillo) //NEXT// PACOV – Kokos 14°/5,6%/30IBU Milkshake NEIPA s kokosem a laktózou (citra, hbc 1019, talus, cryo talus)"
+      "pivovar": "PACOV",
+      "nazev": "Kokos",
+      "stupen": "14",
+      "alkohol": "5.6",
+      "styl": "Milkshake NEIPA s kokosem a laktózou (citra, hbc 1019, talus, cryo talus)",
+      "dalsi": "",
+      "raw": "PACOV – Kokos 14°/5,6%/30IBU Milkshake NEIPA s kokosem a laktózou (citra, hbc 1019, talus, cryo talus)"
     },
     {
       "pozice": 5,
