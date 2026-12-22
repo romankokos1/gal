@@ -1,6 +1,6 @@
 {
   "zdroj": "https://script.google.com/macros/s/AKfycbwjbw54JsFO2Vt_HA8qMqidmMJyxUVEwJyGm_aVaUxD1BQdGj9gWBogD4i3ZZL8ZxBo/exec",
-  "zmeneno": "2026-12-21 23:06",
+  "zmeneno": "2026-12-22 12:39",
   "metoda": "selektor",
   "piva": [
     {
@@ -15,13 +15,13 @@
     },
     {
       "pozice": 2,
-      "pivovar": "U FLEKŮ",
-      "nazev": "TMAVÝ LEŽÁK",
-      "stupen": "13",
-      "alkohol": "4.6",
-      "styl": "SCHWARZ",
+      "pivovar": "Matuška",
+      "nazev": "BYLINNÝ STŘÍZLIVEC",
+      "stupen": "6",
+      "alkohol": "0.5",
+      "styl": "ALC. FREE GOSE",
       "dalsi": "",
-      "raw": "U FLEKŮ: TMAVÝ LEŽÁK | SCHWARZ | 13° | 4,6 %"
+      "raw": "BYLINNÝ STŘÍZLIVEC | ALC. FREE GOSE | 6° | 0,5 %"
     },
     {
       "pozice": 3,
@@ -46,6 +46,16 @@
     {
       "pozice": 5,
       "pivovar": "Matuška",
+      "nazev": "APOLLO GALAXY",
+      "stupen": "13",
+      "alkohol": "5.5",
+      "styl": "PALE ALE",
+      "dalsi": "",
+      "raw": "APOLLO GALAXY | PALE ALE | 13° | 5,5 %"
+    },
+    {
+      "pozice": 6,
+      "pivovar": "Matuška",
       "nazev": "ZLATÁ RAKETA",
       "stupen": "17",
       "alkohol": "7",
@@ -54,7 +64,7 @@
       "raw": "ZLATÁ RAKETA | INDIA PALE ALE | 17° | 7 %"
     },
     {
-      "pozice": 6,
+      "pozice": 7,
       "pivovar": "Matuška",
       "nazev": "VÁNOČNÍ",
       "stupen": "19",
@@ -62,16 +72,6 @@
       "styl": "DOPPELBOCK",
       "dalsi": "",
       "raw": "VÁNOČNÍ | DOPPELBOCK | 19° | 7,8 %"
-    },
-    {
-      "pozice": 7,
-      "pivovar": "Matuška",
-      "nazev": "BYLINNÝ STŘÍZLIVEC",
-      "stupen": "6",
-      "alkohol": "0.5",
-      "styl": "ALC. FREE GOSE",
-      "dalsi": "",
-      "raw": "BYLINNÝ STŘÍZLIVEC | ALC. FREE GOSE | 6° | 0,5 %"
     }
   ]
 }
