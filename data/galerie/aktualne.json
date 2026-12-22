@@ -1,6 +1,6 @@
 {
   "zdroj": "https://www.galeriepiva.cz/",
-  "zmeneno": "2026-12-22 20:47",
+  "zmeneno": "2026-12-22 23:51",
   "metoda": "nadpis",
   "piva": [
     {
@@ -15,23 +15,23 @@
     },
     {
       "pozice": 2,
-      "pivovar": "MADCAT",
-      "nazev": "Mosaic A Tak",
+      "pivovar": "CHROUST",
+      "nazev": "Hoptopia",
       "stupen": "12",
-      "alkohol": "5.2",
-      "styl": "APA (mosaic)",
+      "alkohol": "5.3",
+      "styl": "APA (citra, mosaic)",
       "dalsi": "",
-      "raw": "MADCAT – Mosaic A Tak 12°/5,2% APA (mosaic)"
+      "raw": "CHROUST – Hoptopia 12°/5,3%/40IBU APA (citra, mosaic)"
     },
     {
       "pozice": 3,
-      "pivovar": "U VACKŮ",
-      "nazev": "IPA",
-      "stupen": "15",
+      "pivovar": "FRANKIES",
+      "nazev": "Sněhulák",
+      "stupen": "14",
       "alkohol": "6",
-      "styl": "IPA (citra, cascade)",
+      "styl": "NEIPA",
       "dalsi": "",
-      "raw": "U VACKŮ – IPA 15°/6% IPA (citra, cascade)"
+      "raw": "FRANKIES – Sněhulák 14°/6% NEIPA"
     },
     {
       "pozice": 4,
