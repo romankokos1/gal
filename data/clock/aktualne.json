@@ -1,6 +1,6 @@
 {
   "zdroj": "https://www.pivniceclock.cz/nabidka/",
-  "zmeneno": "2026-12-22 14:41",
+  "zmeneno": "2026-12-22 16:43",
   "metoda": "nadpis",
   "piva": [
     {
@@ -26,12 +26,12 @@
     {
       "pozice": 3,
       "pivovar": "Clock",
-      "nazev": "Rosemary",
-      "stupen": "11",
+      "nazev": "Tekutý Kapr",
+      "stupen": "12",
       "alkohol": "",
-      "styl": "Herbal Gose",
+      "styl": "Brut IPA",
       "dalsi": "",
-      "raw": "11° Rosemary (Herbal Gose)"
+      "raw": "12° Tekutý Kapr (Brut IPA)"
     },
     {
       "pozice": 4,
