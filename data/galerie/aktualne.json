@@ -1,6 +1,6 @@
 {
   "zdroj": "https://www.galeriepiva.cz/",
-  "zmeneno": "2026-12-21 21:02",
+  "zmeneno": "2026-12-22 13:41",
   "metoda": "nadpis",
   "piva": [
     {
@@ -15,13 +15,13 @@
     },
     {
       "pozice": 2,
-      "pivovar": "MAZÁK",
-      "nazev": "Zimní Pale Ale",
-      "stupen": "13",
-      "alkohol": "5.4",
-      "styl": "Modern Pale Ale (mosaic, eclipse)",
+      "pivovar": "MADCAT",
+      "nazev": "Mosaic A Tak",
+      "stupen": "12",
+      "alkohol": "5.2",
+      "styl": "APA (mosaic)",
       "dalsi": "",
-      "raw": "MAZÁK – Zimní Pale Ale 13°/5,4% Modern Pale Ale (mosaic, eclipse)"
+      "raw": "MADCAT – Mosaic A Tak 12°/5,2% APA (mosaic)"
     },
     {
       "pozice": 3,
