@@ -1,17 +1,17 @@
 {
   "zdroj": "https://www.galeriepiva.cz/",
-  "zmeneno": "2026-12-22 23:51",
+  "zmeneno": "2026-12-23 18:07",
   "metoda": "nadpis",
   "piva": [
     {
       "pozice": 1,
-      "pivovar": "SQBRU",
-      "nazev": "Fresh Hop Lager",
+      "pivovar": "PACOV",
+      "nazev": "Svatý Martin",
       "stupen": "12",
-      "alkohol": "5.1",
-      "styl": "světlý ležák",
+      "alkohol": "4.8",
+      "styl": "světlý ležák (žpč, agnus, mimosa)",
       "dalsi": "",
-      "raw": "SQBRU – Fresh Hop Lager 12°/5,1% světlý ležák"
+      "raw": "PACOV – Svatý Martin 12°/4,8% světlý ležák (žpč, agnus, mimosa)"
     },
     {
       "pozice": 2,
@@ -46,12 +46,12 @@
     {
       "pozice": 5,
       "pivovar": "MAZÁK",
-      "nazev": "Vánoční Punč",
-      "stupen": "13",
-      "alkohol": "6.2",
-      "styl": "Gose s citrusovou kůrou, kardamomem, solí, skořicí, řepou, zázvorem a badyánem",
+      "nazev": "Vánoční Pastry Sour",
+      "stupen": "16",
+      "alkohol": "5.5",
+      "styl": "Pastry Sour s papájou, vanilkou, skořicí a LAKTÓZOU",
       "dalsi": "",
-      "raw": "MAZÁK – Vánoční Punč 13°/6,2% Gose s citrusovou kůrou, kardamomem, solí, skořicí, řepou, zázvorem a badyánem"
+      "raw": "MAZÁK – Vánoční Pastry Sour 16°/5,5% Pastry Sour s papájou, vanilkou, skořicí a LAKTÓZOU"
     }
   ]
 }
