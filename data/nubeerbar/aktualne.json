@@ -1,6 +1,6 @@
 {
   "zdroj": "https://nubeerbar.cz/online-menu",
-  "zmeneno": "2026-12-19 13:06",
+  "zmeneno": "2026-12-23 22:41",
   "metoda": "selektor",
   "piva": [
     {
@@ -15,23 +15,23 @@
     },
     {
       "pozice": 2,
-      "pivovar": "AGENT",
-      "nazev": "SAMURAI",
-      "stupen": "13",
-      "alkohol": "5.7",
-      "styl": "MANDARIN SOUR ALE",
+      "pivovar": "OVIPISTÁN",
+      "nazev": "SENÁTOR",
+      "stupen": "12",
+      "alkohol": "5",
+      "styl": "RAUCHBIER",
       "dalsi": "",
-      "raw": "AGENT SAMURAI 13° | MANDARIN SOUR ALE | 5.7%"
+      "raw": "OVIPISTÁN SENÁTOR 12° | RAUCHBIER | 5%"
     },
     {
       "pozice": 3,
-      "pivovar": "CLOCK",
-      "nazev": "COCOA PORTER",
-      "stupen": "17",
-      "alkohol": "7",
-      "styl": "BALTIC PORTER",
+      "pivovar": "AGENT",
+      "nazev": "BLACK GUN IRISH STOUT",
+      "stupen": "15",
+      "alkohol": "6.1",
+      "styl": "DRY STOUT",
       "dalsi": "",
-      "raw": "CLOCK COCOA PORTER 17° | BALTIC PORTER | 7%"
+      "raw": "AGENT BLACK GUN IRISH STOUT 15° | DRY STOUT | 6.1%"
     },
     {
       "pozice": 4,
@@ -75,23 +75,23 @@
     },
     {
       "pozice": 8,
-      "pivovar": "MORDYŘ",
-      "nazev": "WEST COAST IPA",
-      "stupen": "14",
-      "alkohol": "5.5",
-      "styl": "WEST COAST IPA",
+      "pivovar": "ELEKTRÁRNA",
+      "nazev": "YUZU PALE ALE",
+      "stupen": "10",
+      "alkohol": "4.9",
+      "styl": "YUZU APA",
       "dalsi": "",
-      "raw": "MORDYŘ WEST COAST IPA 14° | WEST COAST IPA | 5.5%"
+      "raw": "ELEKTRÁRNA YUZU PALE ALE 10° | YUZU APA | 4.9%"
     },
     {
       "pozice": 9,
-      "pivovar": "BREWNICORN",
-      "nazev": "PUMPKIN SPICE LATTE",
+      "pivovar": "MORDYŘ",
+      "nazev": "KURTIZÁNA",
       "stupen": "13",
-      "alkohol": "4.8",
-      "styl": "SPICED SOUR",
+      "alkohol": "6.3",
+      "styl": "IPA",
       "dalsi": "",
-      "raw": "BREWNICORN PUMPKIN SPICE LATTE 13° | SPICED SOUR | 4.8%"
+      "raw": "MORDYŘ KURTIZÁNA 13° | IPA | 6.3%"
     },
     {
       "pozice": 10,

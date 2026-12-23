@@ -1,6 +1,6 @@
 {
   "zdroj": "https://www.crafthouse.cz/en/",
-  "zmeneno": "2026-12-23 20:39",
+  "zmeneno": "2026-12-23 22:41",
   "metoda": "selektor",
   "piva": [
     {
@@ -55,16 +55,6 @@
     },
     {
       "pozice": 6,
-      "pivovar": "SomPivo",
-      "nazev": "Kyiv Mule",
-      "stupen": "",
-      "alkohol": "7",
-      "styl": "Sour - Other Gose",
-      "dalsi": "",
-      "raw": "Kyiv Mule | Sour - Other Gose | 7% ABV | SomPivo / SK"
-    },
-    {
-      "pozice": 7,
       "pivovar": "Pivečka",
       "nazev": "Blood Orange Infused Extra Brut IPA",
       "stupen": "",
@@ -74,7 +64,7 @@
       "raw": "Blood Orange Infused Extra Brut IPA | IPA - Brut | 7.3% ABV | Pivovar Pivečka / CZ"
     },
     {
-      "pozice": 8,
+      "pozice": 7,
       "pivovar": "Clock",
       "nazev": "Twist",
       "stupen": "",
@@ -84,7 +74,7 @@
       "raw": "Twist | IPA - Red | 5.8% ABV | Pivovar Clock / CZ"
     },
     {
-      "pozice": 9,
+      "pozice": 8,
       "pivovar": "Vik",
       "nazev": "Cloudy Session",
       "stupen": "",
@@ -94,7 +84,7 @@
       "raw": "Cloudy Session | Pale Ale - New England / Hazy | 4.8% ABV | Pivovar Vik / CZ"
     },
     {
-      "pozice": 10,
+      "pozice": 9,
       "pivovar": "Čestmír",
       "nazev": "Modern Orgy",
       "stupen": "",
@@ -104,7 +94,7 @@
       "raw": "Modern Orgy | IPA - American | 5.5% ABV | Pivovar Čestmír / CZ"
     },
     {
-      "pozice": 11,
+      "pozice": 10,
       "pivovar": "ZICHOVEC",
       "nazev": "Robin na Grepu 12",
       "stupen": "",
@@ -114,7 +104,7 @@
       "raw": "Robin na Grepu 12 | Pale Ale - American | 5.1% ABV | Pivovar ZICHOVEC / CZ"
     },
     {
-      "pozice": 12,
+      "pozice": 11,
       "pivovar": "Čestmír",
       "nazev": "IPA Stereo Lab (Krush/Mosaic)",
       "stupen": "13",
@@ -124,7 +114,7 @@
       "raw": "IPA 13° Stereo Lab (Krush/Mosaic) | IPA - Other | 5.5% ABV | Pivovar Čestmír / CZ"
     },
     {
-      "pozice": 13,
+      "pozice": 12,
       "pivovar": "Potmehúd",
       "nazev": "Weizenbock",
       "stupen": "",
@@ -134,17 +124,17 @@
       "raw": "Weizenbock | Bock - Weizenbock | 7.3% ABV | Pivovar Potmehúd /"
     },
     {
-      "pozice": 14,
-      "pivovar": "nomu brew co.",
-      "nazev": "flow",
+      "pozice": 13,
+      "pivovar": "ZICHOVEC",
+      "nazev": "Nectar of Happiness 17",
       "stupen": "",
-      "alkohol": "6.3",
+      "alkohol": "7",
       "styl": "IPA - New England / Hazy",
       "dalsi": "",
-      "raw": "flow | IPA - New England / Hazy | 6.3% ABV | nomu brew co. / CZ"
+      "raw": "Nectar of Happiness 17 | IPA - New England / Hazy | 7% ABV | Pivovar ZICHOVEC / CZ"
     },
     {
-      "pozice": 15,
+      "pozice": 14,
       "pivovar": "The Barn Beer Co.",
       "nazev": "Barney's Christmas Dreaming 2026",
       "stupen": "",
@@ -154,7 +144,7 @@
       "raw": "Barney's Christmas Dreaming 2026 | IPA - New England / Hazy | 6% ABV | The Barn Beer Co. / CZ"
     },
     {
-      "pozice": 16,
+      "pozice": 15,
       "pivovar": "Chroust",
       "nazev": "Sabat",
       "stupen": "",
@@ -164,7 +154,7 @@
       "raw": "Sabat | IPA - Black / Cascadian Dark Ale | 6.2% ABV | Chroust / CZ"
     },
     {
-      "pozice": 17,
+      "pozice": 16,
       "pivovar": "NOZIB Special Brews",
       "nazev": "YOUR DAD’S IPA Amarillo + Chinook",
       "stupen": "",
@@ -172,6 +162,16 @@
       "styl": "IPA - American",
       "dalsi": "",
       "raw": "YOUR DAD’S IPA Amarillo + Chinook | IPA - American | 6.4% ABV | NOZIB Special Brews / CZ"
+    },
+    {
+      "pozice": 17,
+      "pivovar": "Chroust",
+      "nazev": "Anežka Ch.",
+      "stupen": "",
+      "alkohol": "9.5",
+      "styl": "IPA - Triple New England / Hazy",
+      "dalsi": "",
+      "raw": "Anežka Ch. | IPA - Triple New England / Hazy | 9.5% ABV | Chroust / CZ"
     },
     {
       "pozice": 18,
@@ -195,16 +195,6 @@
     },
     {
       "pozice": 20,
-      "pivovar": "Brouwerij De Brabandere",
-      "nazev": "Petrus Red",
-      "stupen": "",
-      "alkohol": "8.5",
-      "styl": "Fruit Beer",
-      "dalsi": "",
-      "raw": "Petrus Red | Fruit Beer | 8.5% ABV | Brouwerij De Brabandere / BE"
-    },
-    {
-      "pozice": 21,
       "pivovar": "Cobolis",
       "nazev": "Meč Světla",
       "stupen": "24",
