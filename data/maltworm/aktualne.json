@@ -1,6 +1,6 @@
 {
   "zdroj": "https://maltworm.cz/dnes-na-cepu/",
-  "zmeneno": "2026-12-23 18:37",
+  "zmeneno": "2026-12-23 20:39",
   "metoda": "selektor",
   "piva": [
     {
@@ -25,13 +25,13 @@
     },
     {
       "pozice": 3,
-      "pivovar": "Tegernsee",
-      "nazev": "Hell",
-      "stupen": "11",
-      "alkohol": "4.8",
-      "styl": "Münchener Helles",
+      "pivovar": "Staffelberg",
+      "nazev": "Hopfen-Gold-Pils",
+      "stupen": "12",
+      "alkohol": "4.9",
+      "styl": "German Pilsener",
       "dalsi": "",
-      "raw": "Tegernsee Hell | Münchener Helles | 11° | 4,8% | Tegernsee"
+      "raw": "Staffelberg Hopfen-Gold-Pils | German Pilsener | 12° | 4,9% | Staffelberg"
     },
     {
       "pozice": 4,
@@ -95,23 +95,23 @@
     },
     {
       "pozice": 10,
-      "pivovar": "Vinohradský pivovar",
-      "nazev": "Vinohradská",
-      "stupen": "12",
+      "pivovar": "Sibeeria",
+      "nazev": "Good News: Sour Ale Mango & Passion Fruit",
+      "stupen": "",
       "alkohol": "0.5",
-      "styl": "Non-Alcoholic Czech Pale Lager",
+      "styl": "Non-Alcoholic Mango & Passion Fruit Sour Ale",
       "dalsi": "",
-      "raw": "Vinohradská 12° Nealko | Non-Alcoholic Czech Pale Lager | 12° | >0,5% | Vinohradský pivovar"
+      "raw": "Sibeeria Good News: Sour Ale Mango & Passion Fruit | Non-Alcoholic Mango & Passion Fruit Sour Ale | ° | >0,5% | Sibeeria"
     },
     {
       "pozice": 11,
-      "pivovar": "Brewnicorn",
-      "nazev": "New Cipland",
+      "pivovar": "The Barn Beer",
+      "nazev": "Barney’s Christmas Dreaming",
       "stupen": "15",
-      "alkohol": "5.9",
-      "styl": "Milkshake IPA",
+      "alkohol": "6",
+      "styl": "New England IPA",
       "dalsi": "",
-      "raw": "Brewnicorn New Cipland | Milkshake IPA | 15° | 5,9% | Brewnicorn"
+      "raw": "Barn Barney’s Christmas Dreaming | New England IPA | 15° | 6% | The Barn Beer"
     },
     {
       "pozice": 12,

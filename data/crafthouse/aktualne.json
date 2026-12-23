@@ -1,6 +1,6 @@
 {
   "zdroj": "https://www.crafthouse.cz/en/",
-  "zmeneno": "2026-12-23 18:37",
+  "zmeneno": "2026-12-23 20:39",
   "metoda": "selektor",
   "piva": [
     {
@@ -175,16 +175,6 @@
     },
     {
       "pozice": 18,
-      "pivovar": "Brewnicorn",
-      "nazev": "U Krbu",
-      "stupen": "",
-      "alkohol": "8",
-      "styl": "Red Ale - Imperial / Double",
-      "dalsi": "",
-      "raw": "U Krbu | Red Ale - Imperial / Double | 8% ABV | Brewnicorn / CZ"
-    },
-    {
-      "pozice": 19,
       "pivovar": "Čestmír",
       "nazev": "Immortal Stout 15",
       "stupen": "",
@@ -194,7 +184,7 @@
       "raw": "Immortal Stout 15 | Stout - Oatmeal | 6.5% ABV | Pivovar Čestmír / CZ"
     },
     {
-      "pozice": 20,
+      "pozice": 19,
       "pivovar": "Obora",
       "nazev": "Imperial Porter",
       "stupen": "",
@@ -204,7 +194,7 @@
       "raw": "Imperial Porter | Porter - Imperial / Double | 6.9% ABV | Pivovar Obora / CZ"
     },
     {
-      "pozice": 21,
+      "pozice": 20,
       "pivovar": "Brouwerij De Brabandere",
       "nazev": "Petrus Red",
       "stupen": "",
@@ -214,7 +204,7 @@
       "raw": "Petrus Red | Fruit Beer | 8.5% ABV | Brouwerij De Brabandere / BE"
     },
     {
-      "pozice": 22,
+      "pozice": 21,
       "pivovar": "Cobolis",
       "nazev": "Meč Světla",
       "stupen": "24",

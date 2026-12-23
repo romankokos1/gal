@@ -1,27 +1,27 @@
 {
   "zdroj": "https://www.sedmstupnu.cz/",
-  "zmeneno": "2026-12-23 18:37",
+  "zmeneno": "2026-12-23 20:39",
   "metoda": "selektor",
   "piva": [
     {
       "pozice": 1,
-      "pivovar": "Kynšperský Zajíc",
-      "nazev": "Světlý Ležák",
-      "stupen": "12",
-      "alkohol": "5.1",
-      "styl": "Lager",
+      "pivovar": "---",
+      "nazev": "---",
+      "stupen": "",
+      "alkohol": "",
+      "styl": "--- · --- % ABV ---°",
       "dalsi": "",
-      "raw": "Kynšperský Zajíc | Světlý Ležák | Lager · 5,1 % ABV | 12°"
+      "raw": "--- | --- | --- · --- % ABV | ---°"
     },
     {
       "pozice": 2,
-      "pivovar": "Castellum",
-      "nazev": "Řepa, Hruška, Balsamico",
-      "stupen": "11",
-      "alkohol": "4.7",
-      "styl": "Sour",
+      "pivovar": "---",
+      "nazev": "---",
+      "stupen": "",
+      "alkohol": "",
+      "styl": "--- · --- % ABV ---°",
       "dalsi": "",
-      "raw": "Castellum | Řepa, Hruška, Balsamico | Sour · 4,7 % ABV | 11°"
+      "raw": "--- | --- | --- · --- % ABV | ---°"
     },
     {
       "pozice": 3,
@@ -45,43 +45,43 @@
     },
     {
       "pozice": 5,
-      "pivovar": "Preisler x Sedm° x CHIŽ",
-      "nazev": "Problém trpaslíků v mlze",
-      "stupen": "13",
-      "alkohol": "6.2",
-      "styl": "Hazy IPA",
+      "pivovar": "---",
+      "nazev": "---",
+      "stupen": "",
+      "alkohol": "",
+      "styl": "--- · --- % ABV ---°",
       "dalsi": "",
-      "raw": "Preisler × Sedm° × CHIŽ | Problém trpaslíků v mlze | Hazy IPA · 6,2 % ABV | 13°"
+      "raw": "--- | --- | --- · --- % ABV | ---°"
     },
     {
       "pozice": 6,
-      "pivovar": "Vik",
-      "nazev": "Down The Rabbit Hole",
-      "stupen": "31",
-      "alkohol": "11.1",
-      "styl": "Imperial Stout",
+      "pivovar": "---",
+      "nazev": "---",
+      "stupen": "",
+      "alkohol": "",
+      "styl": "--- · --- % ABV ---°",
       "dalsi": "",
-      "raw": "Vik | Down The Rabbit Hole | Imperial Stout · 11,1 % ABV | 31°"
+      "raw": "--- | --- | --- · --- % ABV | ---°"
     },
     {
       "pozice": 7,
-      "pivovar": "Vik",
-      "nazev": "Full Nelson",
-      "stupen": "15",
-      "alkohol": "6.6",
-      "styl": "NEIPA",
+      "pivovar": "---",
+      "nazev": "--- · --- % ABV",
+      "stupen": "",
+      "alkohol": "",
+      "styl": "---°",
       "dalsi": "",
-      "raw": "Vik | Full Nelson | NEIPA · 6,6 % ABV | 15°"
+      "raw": "--- | --- · --- % ABV | ---°"
     },
     {
       "pozice": 8,
-      "pivovar": "Hope",
-      "nazev": "Evermore",
-      "stupen": "15",
-      "alkohol": "6.1",
-      "styl": "IPA",
+      "pivovar": "---",
+      "nazev": "---",
+      "stupen": "",
+      "alkohol": "",
+      "styl": "--- · --- % ABV ---°",
       "dalsi": "",
-      "raw": "Hope | Evermore | IPA · 6,1 % ABV | 15°"
+      "raw": "--- | --- | --- · --- % ABV | ---°"
     }
   ]
 }
