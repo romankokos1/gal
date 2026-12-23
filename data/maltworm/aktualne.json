@@ -1,6 +1,6 @@
 {
   "zdroj": "https://maltworm.cz/dnes-na-cepu/",
-  "zmeneno": "2026-12-23 16:35",
+  "zmeneno": "2026-12-23 18:37",
   "metoda": "selektor",
   "piva": [
     {
@@ -85,13 +85,13 @@
     },
     {
       "pozice": 9,
-      "pivovar": "Libertas",
-      "nazev": "Berliner Weisse Passion Fruit & Mango",
-      "stupen": "10",
-      "alkohol": "4.2",
-      "styl": "Passion Fruit & Mango Sour Ale",
+      "pivovar": "Malt Worm",
+      "nazev": "Zimní Sourname Vánoční Speciál",
+      "stupen": "13",
+      "alkohol": "5.4",
+      "styl": "Apple + Mango + Cinnamon Sour Ale",
       "dalsi": "",
-      "raw": "Libertas Berliner Weisse Passion Fruit & Mango | Passion Fruit & Mango Sour Ale | 10° | 4,2% | Libertas"
+      "raw": "Malt Worm Zimní Sourname Vánoční Speciál | Apple + Mango + Cinnamon Sour Ale | 13° | 5,4% | Malt Worm"
     },
     {
       "pozice": 10,

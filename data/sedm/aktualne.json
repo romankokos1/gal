@@ -1,6 +1,6 @@
 {
   "zdroj": "https://www.sedmstupnu.cz/",
-  "zmeneno": "2026-12-22 22:49",
+  "zmeneno": "2026-12-23 18:37",
   "metoda": "selektor",
   "piva": [
     {
@@ -15,13 +15,13 @@
     },
     {
       "pozice": 2,
-      "pivovar": "Chroust",
-      "nazev": "Hruškový Knedlík",
-      "stupen": "20",
-      "alkohol": "6",
-      "styl": "Pastry Sour",
+      "pivovar": "Castellum",
+      "nazev": "Řepa, Hruška, Balsamico",
+      "stupen": "11",
+      "alkohol": "4.7",
+      "styl": "Sour",
       "dalsi": "",
-      "raw": "Chroust | Hruškový Knedlík | Pastry Sour · 6 % ABV | 20°"
+      "raw": "Castellum | Řepa, Hruška, Balsamico | Sour · 4,7 % ABV | 11°"
     },
     {
       "pozice": 3,

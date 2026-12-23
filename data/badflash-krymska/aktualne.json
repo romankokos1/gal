@@ -1,6 +1,6 @@
 {
   "zdroj": "https://badflash-krymska.cz/section:pivni-listek",
-  "zmeneno": "2026-12-21 21:02",
+  "zmeneno": "2026-12-23 18:37",
   "metoda": "selektor",
   "piva": [
     {
@@ -26,12 +26,12 @@
     {
       "pozice": 3,
       "pivovar": "BAD FLASH",
-      "nazev": "LOST CHANCE",
-      "stupen": "14",
+      "nazev": "CASCADE",
+      "stupen": "12",
       "alkohol": "",
-      "styl": "",
+      "styl": "APA",
       "dalsi": "",
-      "raw": "BAD FLASH LOST CHANCE 14°"
+      "raw": "BAD FLASH CASCADE 12° | APA"
     },
     {
       "pozice": 4,
@@ -75,26 +75,36 @@
     },
     {
       "pozice": 8,
-      "pivovar": "STAROČESKÁ",
-      "nazev": "STUPICKÁ",
-      "stupen": "12",
-      "alkohol": "",
-      "styl": "světlý ležák/lager",
-      "dalsi": "",
-      "raw": "STAROČESKÁ STUPICKÁ 12' | světlý ležák/lager"
-    },
-    {
-      "pozice": 9,
-      "pivovar": "Bad Flash",
-      "nazev": "PODÉL PLOTU",
+      "pivovar": "BAD FLASH",
+      "nazev": "DESÍTKA",
       "stupen": "10",
       "alkohol": "",
       "styl": "",
       "dalsi": "",
-      "raw": "Bad Flash PODÉL PLOTU 10°"
+      "raw": "BAD FLASH DESÍTKA 10°"
+    },
+    {
+      "pozice": 9,
+      "pivovar": "11th",
+      "nazev": "ANNIVERSARY CITRA IPL",
+      "stupen": "12",
+      "alkohol": "",
+      "styl": "",
+      "dalsi": "",
+      "raw": "11th ANNIVERSARY CITRA IPL 12'"
     },
     {
       "pozice": 10,
+      "pivovar": "BAD FLASH",
+      "nazev": "MANGO & CHILLI",
+      "stupen": "12",
+      "alkohol": "",
+      "styl": "SOUR ALE",
+      "dalsi": "",
+      "raw": "BAD FLASH MANGO & CHILLI 12° | SOUR ALE"
+    },
+    {
+      "pozice": 11,
       "pivovar": "BAD FLASH",
       "nazev": "TORPID MIND",
       "stupen": "24",
@@ -104,7 +114,7 @@
       "raw": "BAD FLASH TORPID MIND 24° | Imperial stout 10,5%"
     },
     {
-      "pozice": 11,
+      "pozice": 12,
       "pivovar": "BUDVAR",
       "nazev": "TMAVÝ",
       "stupen": "12",

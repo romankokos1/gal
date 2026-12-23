@@ -1,6 +1,6 @@
 {
   "zdroj": "https://www.klubmalychpivovaru.cz/",
-  "zmeneno": "2026-12-23 00:51",
+  "zmeneno": "2026-12-23 18:37",
   "metoda": "selektor",
   "piva": [
     {
@@ -36,12 +36,12 @@
     {
       "pozice": 4,
       "pivovar": "",
-      "nazev": "Kasteel Rubus Framboise",
-      "stupen": "18",
+      "nazev": "Kasteel Tropical",
+      "stupen": "14",
       "alkohol": "7",
-      "styl": "Belgický malinový speciál",
+      "styl": "Belgický speciál s tropickým ovocem",
       "dalsi": "",
-      "raw": "Kasteel Rubus Framboise, Belgický malinový speciál, 18° tm. nef., 7% vol. Alc"
+      "raw": "Kasteel Tropical, Belgický speciál s tropickým ovocem, 14° sv., 7% vol. Alc"
     },
     {
       "pozice": 5,
@@ -65,13 +65,13 @@
     },
     {
       "pozice": 7,
-      "pivovar": "Brewdog (UK)",
-      "nazev": "Double Hazy Jane",
-      "stupen": "19",
-      "alkohol": "7.2",
+      "pivovar": "NOMU Brew Co.",
+      "nazev": "Flow",
+      "stupen": "15",
+      "alkohol": "6.3",
       "styl": "New England IPA",
       "dalsi": "",
-      "raw": "Brewdog (UK) - Double Hazy Jane, New England IPA, 19° sv. nef., 7, 2% vol. Alc"
+      "raw": "NOMU Brew Co. - Flow, New England IPA, 15° sv. nef., 6, 3% vol. Alc, 20 IBU"
     },
     {
       "pozice": 8,
