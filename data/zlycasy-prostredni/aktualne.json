@@ -1,6 +1,6 @@
 {
   "zdroj": "https://zlycasy.eu/section:prostredni-bar",
-  "zmeneno": "2026-12-21 14:54",
+  "zmeneno": "2026-12-23 16:35",
   "metoda": "selektor",
   "piva": [
     {
@@ -26,12 +26,12 @@
     {
       "pozice": 3,
       "pivovar": "Bad Flash",
-      "nazev": "Cascade APA",
-      "stupen": "12",
+      "nazev": "Rock Café APA",
+      "stupen": "11",
       "alkohol": "",
-      "styl": "American Pale Ale",
+      "styl": "",
       "dalsi": "",
-      "raw": "Bad Flash Cascade APA 12° | American Pale Ale"
+      "raw": "Bad Flash Rock Café APA 11°"
     },
     {
       "pozice": 4,
@@ -55,16 +55,6 @@
     },
     {
       "pozice": 6,
-      "pivovar": "Permon",
-      "nazev": "Sherpa IPA",
-      "stupen": "16",
-      "alkohol": "",
-      "styl": "India Pale Ale",
-      "dalsi": "",
-      "raw": "Permon Sherpa IPA 16° | India Pale Ale | 0,4l"
-    },
-    {
-      "pozice": 7,
       "pivovar": "Zvíkovský",
       "nazev": "Rarášek pšeničné",
       "stupen": "11",
@@ -74,7 +64,7 @@
       "raw": "Zvíkovský Rarášek 11° pšeničné"
     },
     {
-      "pozice": 8,
+      "pozice": 7,
       "pivovar": "Preisler",
       "nazev": "Problém trpaslíků v mlze Hazy IPA",
       "stupen": "13",
@@ -84,7 +74,7 @@
       "raw": "Preisler Problém trpaslíků v mlze 13° Hazy IPA | 4l"
     },
     {
-      "pozice": 9,
+      "pozice": 8,
       "pivovar": "Chotěboř",
       "nazev": "Vánoční Bock",
       "stupen": "16",
@@ -94,7 +84,7 @@
       "raw": "Chotěboř Vánoční Bock 16°"
     },
     {
-      "pozice": 10,
+      "pozice": 9,
       "pivovar": "Budvar",
       "nazev": "Tmavý ležák",
       "stupen": "12",
@@ -104,7 +94,7 @@
       "raw": "Budvar Tmavý ležák 12°"
     },
     {
-      "pozice": 11,
+      "pozice": 10,
       "pivovar": "Budvar",
       "nazev": "33 ležák",
       "stupen": "11",
@@ -114,7 +104,7 @@
       "raw": "Budvar 33 ležák 11° | Světlý ležák"
     },
     {
-      "pozice": 12,
+      "pozice": 11,
       "pivovar": "Bad Flash",
       "nazev": "Prostě ležák",
       "stupen": "12",

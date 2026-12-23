@@ -1,6 +1,6 @@
 {
   "zdroj": "https://maltworm.cz/dnes-na-cepu/",
-  "zmeneno": "2026-12-22 22:49",
+  "zmeneno": "2026-12-23 16:35",
   "metoda": "selektor",
   "piva": [
     {
@@ -15,13 +15,13 @@
     },
     {
       "pozice": 2,
-      "pivovar": "Kamenice nad Lipou",
-      "nazev": "Kamenická 10",
-      "stupen": "10.5",
-      "alkohol": "4.2",
-      "styl": "Czech Pale Lager",
+      "pivovar": "Falkon",
+      "nazev": "Severka",
+      "stupen": "13",
+      "alkohol": "5.4",
+      "styl": "Pale Lager",
       "dalsi": "",
-      "raw": "Kamenická 10 | Czech Pale Lager | 10.5° | 4,2% | Kamenice nad Lipou"
+      "raw": "Falkon Severka | Pale Lager | 13° | 5,4% | Falkon"
     },
     {
       "pozice": 3,
