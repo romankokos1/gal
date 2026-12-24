@@ -1,6 +1,6 @@
 {
   "zdroj": "https://www.crafthouse.cz/en/",
-  "zmeneno": "2026-12-24 20:39",
+  "zmeneno": "2026-12-24 22:41",
   "metoda": "selektor",
   "piva": [
     {
@@ -145,13 +145,13 @@
     },
     {
       "pozice": 15,
-      "pivovar": "The Barn Beer Co.",
-      "nazev": "Barney's Christmas Dreaming 2026",
+      "pivovar": "TamTam",
+      "nazev": "Ever Dream",
       "stupen": "",
-      "alkohol": "6",
-      "styl": "IPA - New England / Hazy",
+      "alkohol": "6.9",
+      "styl": "IPA - White / Wheat",
       "dalsi": "",
-      "raw": "Barney's Christmas Dreaming 2026 | IPA - New England / Hazy | 6% ABV | The Barn Beer Co. / CZ"
+      "raw": "Ever Dream | IPA - White / Wheat | 6.9% ABV | TamTam Brewing Co. / CZ"
     },
     {
       "pozice": 16,
