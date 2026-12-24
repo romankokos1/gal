@@ -1,6 +1,6 @@
 {
   "zdroj": "https://www.crafthouse.cz/en/",
-  "zmeneno": "2026-12-24 18:37",
+  "zmeneno": "2026-12-24 20:39",
   "metoda": "selektor",
   "piva": [
     {
@@ -115,13 +115,13 @@
     },
     {
       "pozice": 12,
-      "pivovar": "Čestmír",
-      "nazev": "IPA Stereo Lab (Krush/Mosaic)",
-      "stupen": "13",
-      "alkohol": "5.5",
-      "styl": "IPA - Other",
+      "pivovar": "Potmehúd",
+      "nazev": "Hop Frontier",
+      "stupen": "",
+      "alkohol": "6.5",
+      "styl": "IPA - American",
       "dalsi": "",
-      "raw": "IPA 13° Stereo Lab (Krush/Mosaic) | IPA - Other | 5.5% ABV | Pivovar Čestmír / CZ"
+      "raw": "Hop Frontier | IPA - American | 6.5% ABV | Pivovar Potmehúd / CZ"
     },
     {
       "pozice": 13,
@@ -155,13 +155,13 @@
     },
     {
       "pozice": 16,
-      "pivovar": "Chroust",
-      "nazev": "Sabat",
+      "pivovar": "černý potoka",
+      "nazev": "Hellion",
       "stupen": "",
-      "alkohol": "6.2",
-      "styl": "IPA - Black / Cascadian Dark Ale",
+      "alkohol": "6",
+      "styl": "IPA - American",
       "dalsi": "",
-      "raw": "Sabat | IPA - Black / Cascadian Dark Ale | 6.2% ABV | Chroust / CZ"
+      "raw": "Hellion | IPA - American | 6% ABV | černý potoka / CZ"
     },
     {
       "pozice": 17,
