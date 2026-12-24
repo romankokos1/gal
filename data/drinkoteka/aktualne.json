@@ -1,6 +1,6 @@
 {
   "zdroj": "https://drinkoteka.cz/",
-  "zmeneno": "2026-12-24 16:35",
+  "zmeneno": "2026-12-24 18:37",
   "metoda": "selektor",
   "piva": [
     {
@@ -35,16 +35,6 @@
     },
     {
       "pozice": 4,
-      "pivovar": "Preisler",
-      "nazev": "NEIPA S Citrou",
-      "stupen": "",
-      "alkohol": "7.0",
-      "styl": "New England",
-      "dalsi": "",
-      "raw": "NEIPA S Citrou | New England · 7.0% | Preisler"
-    },
-    {
-      "pozice": 5,
       "pivovar": "ZICHOVEC",
       "nazev": "Pilsner NewZeal",
       "stupen": "",
@@ -54,7 +44,7 @@
       "raw": "Pilsner NewZeal | New Zealand Pilsner · 5.1% | ZICHOVEC"
     },
     {
-      "pozice": 6,
+      "pozice": 5,
       "pivovar": "Piggy",
       "nazev": "Primitiv Haze",
       "stupen": "",
@@ -64,7 +54,7 @@
       "raw": "Primitiv Haze | Hazy IPA · 6.0% | Piggy"
     },
     {
-      "pozice": 7,
+      "pozice": 6,
       "pivovar": "Ārpus",
       "nazev": "Cryo Mosaic X Nectaron X Krush",
       "stupen": "",
@@ -74,7 +64,7 @@
       "raw": "Cryo Mosaic X Nectaron X Krush | New England · 6.3% | Ārpus"
     },
     {
-      "pozice": 8,
+      "pozice": 7,
       "pivovar": "Preisler",
       "nazev": "Tvrdá Práce",
       "stupen": "",
@@ -84,7 +74,7 @@
       "raw": "Tvrdá Práce | Ležák / Pilsner · 5.2% | Preisler"
     },
     {
-      "pozice": 9,
+      "pozice": 8,
       "pivovar": "Ārpus",
       "nazev": "Cognac Barrel Aged Stout",
       "stupen": "",
@@ -92,6 +82,26 @@
       "styl": "",
       "dalsi": "",
       "raw": "Cognac Barrel Aged Stout | 13.5% | Ārpus"
+    },
+    {
+      "pozice": 9,
+      "pivovar": "ZICHOVEC",
+      "nazev": "Big Swag",
+      "stupen": "",
+      "alkohol": "9.0",
+      "styl": "Double New England",
+      "dalsi": "",
+      "raw": "Big Swag | Double New England · 9.0% | ZICHOVEC"
+    },
+    {
+      "pozice": 10,
+      "pivovar": "Baghaven",
+      "nazev": "Havnesæson Blend 4",
+      "stupen": "",
+      "alkohol": "8.1",
+      "styl": "Farmhouse Ale",
+      "dalsi": "",
+      "raw": "Havnesæson Blend 4 | Farmhouse Ale · 8.1% | Baghaven"
     }
   ]
 }
