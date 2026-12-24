@@ -1,6 +1,6 @@
 {
   "zdroj": "https://nubeerbar.cz/online-menu",
-  "zmeneno": "2026-12-23 22:41",
+  "zmeneno": "2026-12-24 12:31",
   "metoda": "selektor",
   "piva": [
     {
@@ -105,13 +105,13 @@
     },
     {
       "pozice": 11,
-      "pivovar": "KLENOT",
-      "nazev": "SESSION BRUT IPA",
-      "stupen": "10",
-      "alkohol": "5.1",
-      "styl": "SESSION BRUT IPA",
+      "pivovar": "VESELÝ",
+      "nazev": "ČMELÁK WEST COAST IPA",
+      "stupen": "14",
+      "alkohol": "6",
+      "styl": "WEST COAST IPA",
       "dalsi": "",
-      "raw": "KLENOT SESSION BRUT IPA 10° | SESSION BRUT IPA | 5.1%"
+      "raw": "VESELÝ ČMELÁK WEST COAST IPA 14° | WEST COAST IPA | 6%"
     }
   ]
 }

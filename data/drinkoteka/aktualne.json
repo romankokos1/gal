@@ -1,20 +1,10 @@
 {
   "zdroj": "https://drinkoteka.cz/",
-  "zmeneno": "2026-12-23 22:41",
+  "zmeneno": "2026-12-24 12:31",
   "metoda": "selektor",
   "piva": [
     {
       "pozice": 1,
-      "pivovar": "Ārpus",
-      "nazev": "Mango X Cherry X Rhubarb",
-      "stupen": "",
-      "alkohol": "4.5",
-      "styl": "Smoothie Sour",
-      "dalsi": "",
-      "raw": "Mango X Cherry X Rhubarb | Smoothie Sour · 4.5% | Ārpus"
-    },
-    {
-      "pozice": 2,
       "pivovar": "Vault City",
       "nazev": "Dark & Stormy",
       "stupen": "",
@@ -22,6 +12,16 @@
       "styl": "Fruited Sour",
       "dalsi": "",
       "raw": "Dark & Stormy | Fruited Sour · 4.8% | Vault City"
+    },
+    {
+      "pozice": 2,
+      "pivovar": "Ārpus",
+      "nazev": "Mango X Cherry X Rhubarb",
+      "stupen": "",
+      "alkohol": "4.5",
+      "styl": "Smoothie Sour",
+      "dalsi": "",
+      "raw": "Mango X Cherry X Rhubarb | Smoothie Sour · 4.5% | Ārpus"
     },
     {
       "pozice": 3,

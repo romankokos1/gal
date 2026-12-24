@@ -1,20 +1,10 @@
 {
   "zdroj": "https://dcdyne.com/",
-  "zmeneno": "2026-12-19 19:12",
+  "zmeneno": "2026-12-24 12:31",
   "metoda": "selektor",
   "piva": [
     {
       "pozice": 1,
-      "pivovar": "Mazák",
-      "nazev": "Hero IPA",
-      "stupen": "",
-      "alkohol": "",
-      "styl": "Nealko",
-      "dalsi": "",
-      "raw": "NEALKO -Hero IPA (Mazák)"
-    },
-    {
-      "pozice": 2,
       "pivovar": "Bubeneč",
       "nazev": "Maracuja SOUR",
       "stupen": "",
@@ -24,7 +14,7 @@
       "raw": "Maracuja SOUR (Bubeneč)"
     },
     {
-      "pozice": 3,
+      "pozice": 2,
       "pivovar": "VIK",
       "nazev": "Cloudy Session Hazy IPA",
       "stupen": "12",
@@ -34,7 +24,7 @@
       "raw": "Cloudy Session Hazy IPA 12° (VIK)"
     },
     {
-      "pozice": 4,
+      "pozice": 3,
       "pivovar": "Jungberg",
       "nazev": "PP",
       "stupen": "12",
@@ -44,7 +34,7 @@
       "raw": "PP 12° ležák (Jungberg)"
     },
     {
-      "pozice": 5,
+      "pozice": 4,
       "pivovar": "Jungberg",
       "nazev": "Decentní ALE",
       "stupen": "11",
@@ -54,7 +44,7 @@
       "raw": "Decentní ALE 11° (Jungberg)"
     },
     {
-      "pozice": 6,
+      "pozice": 5,
       "pivovar": "Jungberg",
       "nazev": "300 Kurven",
       "stupen": "10",
