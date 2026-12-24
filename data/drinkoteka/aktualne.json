@@ -1,20 +1,10 @@
 {
   "zdroj": "https://drinkoteka.cz/",
-  "zmeneno": "2026-12-24 12:31",
+  "zmeneno": "2026-12-24 14:34",
   "metoda": "selektor",
   "piva": [
     {
       "pozice": 1,
-      "pivovar": "Vault City",
-      "nazev": "Dark & Stormy",
-      "stupen": "",
-      "alkohol": "4.8",
-      "styl": "Fruited Sour",
-      "dalsi": "",
-      "raw": "Dark & Stormy | Fruited Sour · 4.8% | Vault City"
-    },
-    {
-      "pozice": 2,
       "pivovar": "Ārpus",
       "nazev": "Mango X Cherry X Rhubarb",
       "stupen": "",
@@ -22,6 +12,16 @@
       "styl": "Smoothie Sour",
       "dalsi": "",
       "raw": "Mango X Cherry X Rhubarb | Smoothie Sour · 4.5% | Ārpus"
+    },
+    {
+      "pozice": 2,
+      "pivovar": "Vault City",
+      "nazev": "Dark & Stormy",
+      "stupen": "",
+      "alkohol": "4.8",
+      "styl": "Fruited Sour",
+      "dalsi": "",
+      "raw": "Dark & Stormy | Fruited Sour · 4.8% | Vault City"
     },
     {
       "pozice": 3,
@@ -56,12 +56,12 @@
     {
       "pozice": 6,
       "pivovar": "Ārpus",
-      "nazev": "TDH Cryo Mosaic X Nectaron X Krush",
+      "nazev": "Cryo Mosaic X Nectaron X Krush",
       "stupen": "",
       "alkohol": "6.3",
       "styl": "New England",
       "dalsi": "",
-      "raw": "TDH Cryo Mosaic X Nectaron X Krush | New England · 6.3% | Ārpus"
+      "raw": "Cryo Mosaic X Nectaron X Krush | New England · 6.3% | Ārpus"
     },
     {
       "pozice": 7,
@@ -85,6 +85,16 @@
     },
     {
       "pozice": 9,
+      "pivovar": "NOZIB Special Brews",
+      "nazev": "CASABLANCA New Zealand Pale Ale Riwaka + NZ Cascade",
+      "stupen": "",
+      "alkohol": "4.7",
+      "styl": "Pale Ale - New Zealand",
+      "dalsi": "",
+      "raw": "CASABLANCA New Zealand Pale Ale Riwaka + NZ Cascade | Pale Ale - New Zealand · 4.7% | NOZIB Special Brews"
+    },
+    {
+      "pozice": 10,
       "pivovar": "Wild Creatures",
       "nazev": "Cuvee 2023",
       "stupen": "",
