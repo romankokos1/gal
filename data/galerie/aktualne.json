@@ -1,6 +1,6 @@
 {
   "zdroj": "https://www.galeriepiva.cz/",
-  "zmeneno": "2026-12-23 18:07",
+  "zmeneno": "2026-12-24 14:03",
   "metoda": "nadpis",
   "piva": [
     {
@@ -15,13 +15,13 @@
     },
     {
       "pozice": 2,
-      "pivovar": "CHROUST",
-      "nazev": "Hoptopia",
+      "pivovar": "MATUŠKA",
+      "nazev": "California",
       "stupen": "12",
-      "alkohol": "5.3",
-      "styl": "APA (citra, mosaic)",
+      "alkohol": "5.2",
+      "styl": "APA (cascade)",
       "dalsi": "",
-      "raw": "CHROUST – Hoptopia 12°/5,3%/40IBU APA (citra, mosaic)"
+      "raw": "MATUŠKA – California 12°/5,2% APA (cascade)"
     },
     {
       "pozice": 3,
