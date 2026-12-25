@@ -1,6 +1,6 @@
 {
   "zdroj": "https://maltworm.cz/dnes-na-cepu/",
-  "zmeneno": "2026-12-25 16:38",
+  "zmeneno": "2026-12-25 20:42",
   "metoda": "selektor",
   "piva": [
     {
@@ -65,13 +65,13 @@
     },
     {
       "pozice": 7,
-      "pivovar": "Cobolis",
-      "nazev": "Washington",
-      "stupen": "17",
-      "alkohol": "7.7",
+      "pivovar": "Nozib",
+      "nazev": "Hazy Rhapsody",
+      "stupen": "14",
+      "alkohol": "5.7",
       "styl": "New England IPA",
       "dalsi": "",
-      "raw": "Cobolis Washington | New England IPA | 17° | 7,7% | Cobolis"
+      "raw": "Nozib Hazy Rhapsody | New England IPA | 14° | 5,7% | Nozib"
     },
     {
       "pozice": 8,
