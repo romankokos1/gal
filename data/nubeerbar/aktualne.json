@@ -1,6 +1,6 @@
 {
   "zdroj": "https://nubeerbar.cz/online-menu",
-  "zmeneno": "2026-12-24 12:31",
+  "zmeneno": "2026-12-26 11:59",
   "metoda": "selektor",
   "piva": [
     {
@@ -45,13 +45,13 @@
     },
     {
       "pozice": 5,
-      "pivovar": "ČESTMÍR",
-      "nazev": "MODERN ORGY",
-      "stupen": "13",
-      "alkohol": "5.5",
-      "styl": "IPA",
+      "pivovar": "BLUD",
+      "nazev": "HEJZY DŽUS",
+      "stupen": "14",
+      "alkohol": "6",
+      "styl": "NEIPA",
       "dalsi": "",
-      "raw": "ČESTMÍR MODERN ORGY 13° | IPA | 5.5%"
+      "raw": "BLUD HEJZY DŽUS 14° | NEIPA | 6%"
     },
     {
       "pozice": 6,
@@ -65,13 +65,13 @@
     },
     {
       "pozice": 7,
-      "pivovar": "MAISEL’S",
-      "nazev": "WEISSE BAJUWARUS",
-      "stupen": "17",
-      "alkohol": "7.5",
-      "styl": "WEIZENBOCK",
+      "pivovar": "CVIKOV",
+      "nazev": "POLOTMAVÁ",
+      "stupen": "13",
+      "alkohol": "5.7",
+      "styl": "SEMI-DARK LAGER",
       "dalsi": "",
-      "raw": "MAISEL’S WEISSE BAJUWARUS 17° | WEIZENBOCK | 7.5%"
+      "raw": "CVIKOV POLOTMAVÁ 13° | SEMI-DARK LAGER | 5.7%"
     },
     {
       "pozice": 8,
