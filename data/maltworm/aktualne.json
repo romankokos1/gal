@@ -1,6 +1,6 @@
 {
   "zdroj": "https://maltworm.cz/dnes-na-cepu/",
-  "zmeneno": "2026-12-26 20:08",
+  "zmeneno": "2026-12-26 22:09",
   "metoda": "selektor",
   "piva": [
     {
@@ -75,13 +75,13 @@
     },
     {
       "pozice": 8,
-      "pivovar": "Nozib",
-      "nazev": "Winter Harvest",
-      "stupen": "13",
-      "alkohol": "5.5",
-      "styl": "Lemon & Mango & Physalis Sour Ale",
+      "pivovar": "Pivečka",
+      "nazev": "Grapefruit & Rosemary Sour Ale",
+      "stupen": "11",
+      "alkohol": "4.7",
+      "styl": "Grapefruit & Rosemary Sour Ale",
       "dalsi": "",
-      "raw": "Nozib Winter Harvest | Lemon & Mango & Physalis Sour Ale | 13° | 5,5% | Nozib"
+      "raw": "Pivečka Grapefruit & Rosemary Sour Ale | Grapefruit & Rosemary Sour Ale | 11° | 4,7% | Pivečka"
     },
     {
       "pozice": 9,
