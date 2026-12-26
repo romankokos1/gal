@@ -1,40 +1,20 @@
 {
   "zdroj": "https://zlycasy.eu/section:horni-bar",
-  "zmeneno": "2026-12-25 18:40",
+  "zmeneno": "2026-12-26 18:05",
   "metoda": "selektor",
   "piva": [
     {
       "pozice": 1,
       "pivovar": "Bad Flash",
-      "nazev": "Lost Chance IPA",
-      "stupen": "14",
-      "alkohol": "",
-      "styl": "",
-      "dalsi": "",
-      "raw": "Bad Flash Lost Chance 14° IPA"
-    },
-    {
-      "pozice": 2,
-      "pivovar": "Bad Flash",
-      "nazev": "Rock Café APA",
+      "nazev": "Bikini Ale",
       "stupen": "11",
       "alkohol": "",
       "styl": "",
       "dalsi": "",
-      "raw": "Bad Flash Rock Café 11° APA"
+      "raw": "Bad Flash Bikini Ale 11°"
     },
     {
-      "pozice": 3,
-      "pivovar": "Bad Flash",
-      "nazev": "Mango-Chilli Sour Ale",
-      "stupen": "12",
-      "alkohol": "",
-      "styl": "",
-      "dalsi": "",
-      "raw": "Bad Flash Mango-Chilli 12° Sour Ale | 0,3l"
-    },
-    {
-      "pozice": 4,
+      "pozice": 2,
       "pivovar": "Budvar",
       "nazev": "33 světlý ležák",
       "stupen": "11",
@@ -44,7 +24,7 @@
       "raw": "Budvar 33 světlý ležák 11°"
     },
     {
-      "pozice": 5,
+      "pozice": 3,
       "pivovar": "Bad Flash",
       "nazev": "Torpid Mind Imperial Stout",
       "stupen": "24",
@@ -52,6 +32,26 @@
       "styl": "",
       "dalsi": "",
       "raw": "Bad Flash Torpid Mind 24° Imperial Stout | 0,3l"
+    },
+    {
+      "pozice": 4,
+      "pivovar": "Schneider",
+      "nazev": "Blonde",
+      "stupen": "12",
+      "alkohol": "",
+      "styl": "",
+      "dalsi": "",
+      "raw": "Schneider Blonde 12°"
+    },
+    {
+      "pozice": 5,
+      "pivovar": "Zvíkovský",
+      "nazev": "Rarášek pšeničné",
+      "stupen": "11",
+      "alkohol": "",
+      "styl": "",
+      "dalsi": "",
+      "raw": "Zvíkovský Rarášek 11° pšeničné"
     },
     {
       "pozice": 6,
@@ -66,6 +66,16 @@
     {
       "pozice": 7,
       "pivovar": "Bad Flash",
+      "nazev": "Mini Boss NEIPA",
+      "stupen": "9",
+      "alkohol": "",
+      "styl": "",
+      "dalsi": "",
+      "raw": "Bad Flash Mini Boss 9° NEIPA | 0,4l"
+    },
+    {
+      "pozice": 8,
+      "pivovar": "Bad Flash",
       "nazev": "Podél plotu Sour Ale",
       "stupen": "10",
       "alkohol": "",
@@ -74,7 +84,7 @@
       "raw": "Bad Flash Podél plotu 10° Sour Ale | 0,3l"
     },
     {
-      "pozice": 8,
+      "pozice": 9,
       "pivovar": "Preisler",
       "nazev": "NEIPA s Citrou",
       "stupen": "16",
@@ -84,7 +94,7 @@
       "raw": "Preisler NEIPA s Citrou 16° | 0,4l"
     },
     {
-      "pozice": 9,
+      "pozice": 10,
       "pivovar": "Chotěboř",
       "nazev": "Bock polotmavý speciál",
       "stupen": "16",

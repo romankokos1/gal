@@ -1,6 +1,6 @@
 {
   "zdroj": "https://maltworm.cz/dnes-na-cepu/",
-  "zmeneno": "2026-12-26 16:03",
+  "zmeneno": "2026-12-26 18:05",
   "metoda": "selektor",
   "piva": [
     {
@@ -45,6 +45,16 @@
     },
     {
       "pozice": 5,
+      "pivovar": "Clock",
+      "nazev": "Zima",
+      "stupen": "13",
+      "alkohol": "5.7",
+      "styl": "New England Pale Ale",
+      "dalsi": "",
+      "raw": "Clock Zima | New England Pale Ale | 13° | 5,7% | Clock"
+    },
+    {
+      "pozice": 6,
       "pivovar": "Falkon/Hellstork",
       "nazev": "Sinners",
       "stupen": "15",
@@ -54,7 +64,7 @@
       "raw": "Falkon & Hellstork Sinners | American IPA | 15° | 6,2% | Falkon/Hellstork"
     },
     {
-      "pozice": 6,
+      "pozice": 7,
       "pivovar": "Nozib",
       "nazev": "Hazy Rhapsody",
       "stupen": "14",
@@ -64,7 +74,7 @@
       "raw": "Nozib Hazy Rhapsody | New England IPA | 14° | 5,7% | Nozib"
     },
     {
-      "pozice": 7,
+      "pozice": 8,
       "pivovar": "Nozib",
       "nazev": "Winter Harvest",
       "stupen": "13",
@@ -74,7 +84,7 @@
       "raw": "Nozib Winter Harvest | Lemon & Mango & Physalis Sour Ale | 13° | 5,5% | Nozib"
     },
     {
-      "pozice": 8,
+      "pozice": 9,
       "pivovar": "Malt Worm",
       "nazev": "Zimní Sourname Vánoční Speciál",
       "stupen": "13",
@@ -84,7 +94,7 @@
       "raw": "Malt Worm Zimní Sourname Vánoční Speciál | Apple + Mango + Cinnamon Sour Ale | 13° | 5,4% | Malt Worm"
     },
     {
-      "pozice": 9,
+      "pozice": 10,
       "pivovar": "Sibeeria",
       "nazev": "Good News: Sour Ale Mango & Passion Fruit",
       "stupen": "",
@@ -94,7 +104,7 @@
       "raw": "Sibeeria Good News: Sour Ale Mango & Passion Fruit | Non-Alcoholic Mango & Passion Fruit Sour Ale | ° | >0,5% | Sibeeria"
     },
     {
-      "pozice": 10,
+      "pozice": 11,
       "pivovar": "The Barn Beer",
       "nazev": "Barney’s Christmas Dreaming",
       "stupen": "15",
@@ -104,7 +114,7 @@
       "raw": "Barn Barney’s Christmas Dreaming | New England IPA | 15° | 6% | The Barn Beer"
     },
     {
-      "pozice": 11,
+      "pozice": 12,
       "pivovar": "Sibeeria",
       "nazev": "Triple Milkshake IPA",
       "stupen": "20",
@@ -114,17 +124,17 @@
       "raw": "Sibeeria Triple Milkshake IPA | Milkshake IPA | 20° | 8% | Sibeeria"
     },
     {
-      "pozice": 12,
-      "pivovar": "Mazák",
-      "nazev": "Vánoční Stout",
-      "stupen": "16",
-      "alkohol": "6.4",
-      "styl": "Porter/Stout",
+      "pozice": 13,
+      "pivovar": "Radouš",
+      "nazev": "Radoush Stout",
+      "stupen": "12",
+      "alkohol": "5",
+      "styl": "Stout/Porter",
       "dalsi": "",
-      "raw": "Mazák Vánoční Stout | Porter/Stout | 16° | 6,4% | Mazák"
+      "raw": "Radouš Radoush Stout | Stout/Porter | 12° | 5% | Radouš"
     },
     {
-      "pozice": 13,
+      "pozice": 14,
       "pivovar": "Van Honsebrouck",
       "nazev": "Kasteel Rouge",
       "stupen": "18",
@@ -134,7 +144,7 @@
       "raw": "Van Honsebrouck Kasteel Rouge | Belgian Strong Dark Ale/Kriek | 18° | 8% | Van Honsebrouck"
     },
     {
-      "pozice": 14,
+      "pozice": 15,
       "pivovar": "Johannes Cyder",
       "nazev": "Demi Sec",
       "stupen": "",
@@ -144,7 +154,7 @@
       "raw": "Johannes Cyder Demi Sec | Cider | ° | 7% | Johannes Cyder"
     },
     {
-      "pozice": 15,
+      "pozice": 16,
       "pivovar": "",
       "nazev": "Malt Worm Limo Vánoční",
       "stupen": "0",
