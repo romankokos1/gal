@@ -1,6 +1,6 @@
 {
   "zdroj": "https://maltworm.cz/dnes-na-cepu/",
-  "zmeneno": "2026-12-27 00:11",
+  "zmeneno": "2026-12-27 20:19",
   "metoda": "selektor",
   "piva": [
     {
@@ -25,13 +25,13 @@
     },
     {
       "pozice": 3,
-      "pivovar": "Mazák",
-      "nazev": "Single Hop Ale Bru-1",
-      "stupen": "13",
-      "alkohol": "5.5",
+      "pivovar": "Obora",
+      "nazev": "Sunny APA",
+      "stupen": "11.6",
+      "alkohol": "4.8",
       "styl": "American Pale Ale",
       "dalsi": "",
-      "raw": "Mazák Single Hop Ale Bru-1 | American Pale Ale | 13° | 5,5% | Mazák"
+      "raw": "Obora Sunny APA | American Pale Ale | 11.6° | 4,8% | Obora"
     },
     {
       "pozice": 4,
@@ -96,12 +96,12 @@
     {
       "pozice": 10,
       "pivovar": "Sibeeria",
-      "nazev": "Triple Milkshake IPA",
-      "stupen": "20",
-      "alkohol": "8",
-      "styl": "Milkshake IPA",
+      "nazev": "The Sock Giver",
+      "stupen": "16",
+      "alkohol": "6",
+      "styl": "American Porter/Stout",
       "dalsi": "",
-      "raw": "Sibeeria Triple Milkshake IPA | Milkshake IPA | 20° | 8% | Sibeeria"
+      "raw": "Sibeeria The Sock Giver | American Porter/Stout | 16° | 6% | Sibeeria"
     },
     {
       "pozice": 11,
