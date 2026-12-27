@@ -1,6 +1,6 @@
 {
   "zdroj": "https://www.galeriepiva.cz/",
-  "zmeneno": "2026-12-27 22:20",
+  "zmeneno": "2026-12-27 22:52",
   "metoda": "nadpis",
   "piva": [
     {
@@ -30,8 +30,8 @@
       "stupen": "16",
       "alkohol": "6.9",
       "styl": "Single Hop Rye NEIPA (mosaic)",
-      "dalsi": "",
-      "raw": "SKJUBRU – About A Mosaic 16°/6,9% Single Hop Rye NEIPA (mosaic)"
+      "dalsi": "ČERNÝ POTOKA – Hellion 14°/6% IPA (columbus, citra cryo, motueka)",
+      "raw": "SKJUBRU – About A Mosaic 16°/6,9% Single Hop Rye NEIPA (mosaic) //NEXT// ČERNÝ POTOKA – Hellion 14°/6% IPA (columbus, citra cryo, motueka)"
     },
     {
       "pozice": 4,
@@ -50,8 +50,8 @@
       "stupen": "14",
       "alkohol": "6",
       "styl": "Gose se švestkou, mákem, koriandrem a solí",
-      "dalsi": "",
-      "raw": "FALKON – Švestka 14°/6% Gose se švestkou, mákem, koriandrem a solí"
+      "dalsi": "ZICHOVEC – Sour Mango 12°/5,1% kyseláč s mangem",
+      "raw": "FALKON – Švestka 14°/6% Gose se švestkou, mákem, koriandrem a solí //NEXT// ZICHOVEC – Sour Mango 12°/5,1% kyseláč s mangem"
     }
   ]
 }
