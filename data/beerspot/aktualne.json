@@ -1,17 +1,17 @@
 {
   "zdroj": "https://beerspotprague.cz/beer-list/",
-  "zmeneno": "2026-12-20 13:12",
+  "zmeneno": "2026-12-27 12:11",
   "metoda": "selektor",
   "piva": [
     {
       "pozice": 1,
-      "pivovar": "JungBerg",
-      "nazev": "300 Kurven",
+      "pivovar": "Akciový pivovar Libertas",
+      "nazev": "Libertas Bohemian Beer",
       "stupen": "10",
-      "alkohol": "4.1",
-      "styl": "Pilsner - Czech",
+      "alkohol": "4.2",
+      "styl": "Lager - Světlé (Czech Pale)",
       "dalsi": "",
-      "raw": "300 Kurven 10° | Pilsner - Czech | 4.1% ABV | Pivovar JungBerg"
+      "raw": "Libertas 10° Bohemian Beer | Lager - Světlé (Czech Pale) | 4.2% ABV | Akciový pivovar Libertas"
     },
     {
       "pozice": 2,
@@ -75,13 +75,13 @@
     },
     {
       "pozice": 8,
-      "pivovar": "Hope",
-      "nazev": "Evermore",
+      "pivovar": "Pivečka",
+      "nazev": "Orange Infused Extra Brut IPA",
       "stupen": "",
-      "alkohol": "6.1",
-      "styl": "IPA - Other",
+      "alkohol": "7.3",
+      "styl": "IPA - Brut",
       "dalsi": "",
-      "raw": "Evermore | IPA - Other | 6.1% ABV | Hope Brewing Co."
+      "raw": "Orange Infused Extra Brut IPA | IPA - Brut | 7.3% ABV | Pivovar Pivečka"
     },
     {
       "pozice": 9,

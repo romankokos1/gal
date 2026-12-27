@@ -1,6 +1,6 @@
 {
   "zdroj": "https://www.pivniceclock.cz/nabidka/",
-  "zmeneno": "2026-12-23 14:33",
+  "zmeneno": "2026-12-27 12:11",
   "metoda": "nadpis",
   "piva": [
     {
@@ -16,6 +16,16 @@
     {
       "pozice": 2,
       "pivovar": "Clock",
+      "nazev": "Hex",
+      "stupen": "11",
+      "alkohol": "",
+      "styl": "Modern Pale Ale",
+      "dalsi": "",
+      "raw": "11° Hex (Modern Pale Ale)"
+    },
+    {
+      "pozice": 3,
+      "pivovar": "Clock",
       "nazev": "Tekutý Kapr",
       "stupen": "12",
       "alkohol": "",
@@ -24,7 +34,7 @@
       "raw": "12° Tekutý Kapr (Brut IPA)"
     },
     {
-      "pozice": 3,
+      "pozice": 4,
       "pivovar": "Clock",
       "nazev": "VánočníLežák",
       "stupen": "13",
@@ -34,7 +44,7 @@
       "raw": "13° VánočníLežák (Polotmavý ležák)"
     },
     {
-      "pozice": 4,
+      "pozice": 5,
       "pivovar": "Clock",
       "nazev": "Zlatý Prase",
       "stupen": "15",
@@ -44,7 +54,7 @@
       "raw": "15° Zlatý Prase (NEIPA)"
     },
     {
-      "pozice": 5,
+      "pozice": 6,
       "pivovar": "Clock",
       "nazev": "Bezovka",
       "stupen": "",
@@ -54,7 +64,7 @@
       "raw": "Bezovka (Limonáda)"
     },
     {
-      "pozice": 6,
+      "pozice": 7,
       "pivovar": "Clock",
       "nazev": "Krystus",
       "stupen": "",

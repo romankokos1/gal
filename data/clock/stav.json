@@ -1,9 +1,8 @@
 {
-  "chyby_v_rade": 25,
-  "posledni_kontrola": "2026-12-23",
+  "chyby_v_rade": 0,
+  "posledni_kontrola": "2026-12-27",
   "metoda": "nadpis",
-  "pocet_piv": 6,
-  "posledni_zmena": "2026-12-23 14:33",
-  "posledni_chyba": "2026-12-27 00:11",
-  "chyba": "sekce „Dnes na čepu“ nenalezena"
+  "pocet_piv": 7,
+  "posledni_zmena": "2026-12-27 12:11",
+  "posledni_chyba": "2026-12-27 00:11"
 }
