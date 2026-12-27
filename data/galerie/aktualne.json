@@ -1,17 +1,17 @@
 {
   "zdroj": "https://www.galeriepiva.cz/",
-  "zmeneno": "2026-12-27 19:49",
+  "zmeneno": "2026-12-27 22:20",
   "metoda": "nadpis",
   "piva": [
     {
       "pozice": 1,
-      "pivovar": "CHROUST",
-      "nazev": "Světlé",
+      "pivovar": "TWINBERG",
+      "nazev": "Pablo",
       "stupen": "11",
-      "alkohol": "5.1",
-      "styl": "světlý ležák",
+      "alkohol": "4.2",
+      "styl": "světlý ležák (saaz, nelson)",
       "dalsi": "",
-      "raw": "CHROUST – Světlé 11°/5,1%/20IBU světlý ležák"
+      "raw": "TWINBERG – Pablo 11°/4,2% světlý ležák (saaz, nelson)"
     },
     {
       "pozice": 2,
@@ -20,8 +20,8 @@
       "stupen": "11",
       "alkohol": "5.2",
       "styl": "Cold IPA (mosaic, talus, superdelic, simcoe)",
-      "dalsi": "",
-      "raw": "ČESTMÍR – Tuunbag 11°/5,2%/40IBU Cold IPA (mosaic, talus, superdelic, simcoe)"
+      "dalsi": "ČESTMÍR – Juicy Bastard 12°/5% session Hazy IPA",
+      "raw": "ČESTMÍR – Tuunbag 11°/5,2%/40IBU Cold IPA (mosaic, talus, superdelic, simcoe) //NEXT// ČESTMÍR – Juicy Bastard 12°/5% session Hazy IPA"
     },
     {
       "pozice": 3,
