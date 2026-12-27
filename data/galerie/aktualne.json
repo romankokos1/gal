@@ -1,57 +1,57 @@
 {
   "zdroj": "https://www.galeriepiva.cz/",
-  "zmeneno": "2026-12-24 14:03",
+  "zmeneno": "2026-12-27 14:45",
   "metoda": "nadpis",
   "piva": [
     {
       "pozice": 1,
-      "pivovar": "PACOV",
-      "nazev": "Svatý Martin",
-      "stupen": "12",
-      "alkohol": "4.8",
-      "styl": "světlý ležák (žpč, agnus, mimosa)",
+      "pivovar": "CHROUST",
+      "nazev": "Světlé",
+      "stupen": "11",
+      "alkohol": "5.1",
+      "styl": "světlý ležák",
       "dalsi": "",
-      "raw": "PACOV – Svatý Martin 12°/4,8% světlý ležák (žpč, agnus, mimosa)"
+      "raw": "CHROUST – Světlé 11°/5,1%/20IBU světlý ležák"
     },
     {
       "pozice": 2,
-      "pivovar": "MATUŠKA",
-      "nazev": "California",
-      "stupen": "12",
+      "pivovar": "ČERNÝ POTOKA",
+      "nazev": "Ground Control",
+      "stupen": "11",
       "alkohol": "5.2",
-      "styl": "APA (cascade)",
+      "styl": "session IPA (mosaic, citra, columbus)",
       "dalsi": "",
-      "raw": "MATUŠKA – California 12°/5,2% APA (cascade)"
+      "raw": "ČERNÝ POTOKA – Ground Control 11°/5,2% session IPA (mosaic, citra, columbus)"
     },
     {
       "pozice": 3,
-      "pivovar": "FRANKIES",
-      "nazev": "Sněhulák",
-      "stupen": "14",
-      "alkohol": "6",
-      "styl": "NEIPA",
+      "pivovar": "SKJUBRU",
+      "nazev": "About A Mosaic",
+      "stupen": "16",
+      "alkohol": "6.9",
+      "styl": "Single Hop Rye NEIPA (mosaic)",
       "dalsi": "",
-      "raw": "FRANKIES – Sněhulák 14°/6% NEIPA"
+      "raw": "SKJUBRU – About A Mosaic 16°/6,9% Single Hop Rye NEIPA (mosaic)"
     },
     {
       "pozice": 4,
-      "pivovar": "PACOV",
-      "nazev": "Kokos",
+      "pivovar": "SIBEERIA",
+      "nazev": "Soot & Spurtle",
       "stupen": "14",
-      "alkohol": "5.6",
-      "styl": "Milkshake NEIPA s kokosem a laktózou (citra, hbc 1019, talus, cryo talus)",
+      "alkohol": "5.5",
+      "styl": "Oatmeal Stout",
       "dalsi": "",
-      "raw": "PACOV – Kokos 14°/5,6%/30IBU Milkshake NEIPA s kokosem a laktózou (citra, hbc 1019, talus, cryo talus)"
+      "raw": "SIBEERIA – Soot & Spurtle 14°/5,5% Oatmeal Stout"
     },
     {
       "pozice": 5,
-      "pivovar": "MAZÁK",
-      "nazev": "Vánoční Pastry Sour",
-      "stupen": "16",
-      "alkohol": "5.5",
-      "styl": "Pastry Sour s papájou, vanilkou, skořicí a LAKTÓZOU",
+      "pivovar": "FALKON",
+      "nazev": "Švestka",
+      "stupen": "14",
+      "alkohol": "6",
+      "styl": "Gose se švestkou, mákem, koriandrem a solí",
       "dalsi": "",
-      "raw": "MAZÁK – Vánoční Pastry Sour 16°/5,5% Pastry Sour s papájou, vanilkou, skořicí a LAKTÓZOU"
+      "raw": "FALKON – Švestka 14°/6% Gose se švestkou, mákem, koriandrem a solí"
     }
   ]
 }
