@@ -1,6 +1,6 @@
 {
   "zdroj": "https://www.galeriepiva.cz/",
-  "zmeneno": "2026-12-27 14:45",
+  "zmeneno": "2026-12-27 19:49",
   "metoda": "nadpis",
   "piva": [
     {
@@ -15,13 +15,13 @@
     },
     {
       "pozice": 2,
-      "pivovar": "ČERNÝ POTOKA",
-      "nazev": "Ground Control",
+      "pivovar": "ČESTMÍR",
+      "nazev": "Tuunbag",
       "stupen": "11",
       "alkohol": "5.2",
-      "styl": "session IPA (mosaic, citra, columbus)",
+      "styl": "Cold IPA (mosaic, talus, superdelic, simcoe)",
       "dalsi": "",
-      "raw": "ČERNÝ POTOKA – Ground Control 11°/5,2% session IPA (mosaic, citra, columbus)"
+      "raw": "ČESTMÍR – Tuunbag 11°/5,2%/40IBU Cold IPA (mosaic, talus, superdelic, simcoe)"
     },
     {
       "pozice": 3,
