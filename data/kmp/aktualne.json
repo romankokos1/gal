@@ -1,6 +1,6 @@
 {
   "zdroj": "https://www.klubmalychpivovaru.cz/",
-  "zmeneno": "2026-12-27 14:13",
+  "zmeneno": "2026-12-27 18:17",
   "metoda": "selektor",
   "piva": [
     {
@@ -85,13 +85,13 @@
     },
     {
       "pozice": 9,
-      "pivovar": "Zichovec",
-      "nazev": "Germknödel",
-      "stupen": "17",
-      "alkohol": "7",
-      "styl": "Bock se švestkovými povidly, vanilkou a mákem",
+      "pivovar": "CLOCK",
+      "nazev": "Red Baron",
+      "stupen": "13",
+      "alkohol": "5.4",
+      "styl": "nakuřovaný polotmavý ležák, polo.",
       "dalsi": "",
-      "raw": "Zichovec - Germknödel, Bock se švestkovými povidly, vanilkou a mákem, 17° tm. nef., 7% vol. Alc"
+      "raw": "CLOCK - Red Baron, nakuřovaný polotmavý ležák, 13° polo. nef., 5, 4% vol. Alc, 27 IBU"
     },
     {
       "pozice": 10,
