@@ -1,6 +1,6 @@
 {
   "zdroj": "https://www.klubmalychpivovaru.cz/",
-  "zmeneno": "2026-12-28 16:14",
+  "zmeneno": "2026-12-28 18:15",
   "metoda": "selektor",
   "piva": [
     {
@@ -55,13 +55,13 @@
     },
     {
       "pozice": 6,
-      "pivovar": "Permon",
-      "nazev": "Sherpa",
-      "stupen": "16",
-      "alkohol": "7.5",
-      "styl": "India Pale Ale",
+      "pivovar": "",
+      "nazev": "NOZIB Hazy Rhapzody",
+      "stupen": "14",
+      "alkohol": "5.7",
+      "styl": "DDH New Zealand Hazy IPA",
       "dalsi": "",
-      "raw": "Permon - Sherpa, India Pale Ale, 16° sv. nef., 7, 5% vol. Alc, 62 IBU"
+      "raw": "NOZIB <- Hazy Rhapzody, DDH New Zealand Hazy IPA, 14° sv. nef., 5, 7% vol. Alc"
     },
     {
       "pozice": 7,

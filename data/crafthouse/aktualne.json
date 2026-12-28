@@ -1,6 +1,6 @@
 {
   "zdroj": "https://www.crafthouse.cz/en/",
-  "zmeneno": "2026-12-27 18:17",
+  "zmeneno": "2026-12-28 18:15",
   "metoda": "selektor",
   "piva": [
     {
@@ -205,6 +205,16 @@
     },
     {
       "pozice": 21,
+      "pivovar": "Brouwerij De Brabandere",
+      "nazev": "Petrus Red",
+      "stupen": "",
+      "alkohol": "8.5",
+      "styl": "Fruit Beer",
+      "dalsi": "",
+      "raw": "Petrus Red | Fruit Beer | 8.5% ABV | Brouwerij De Brabandere / BE"
+    },
+    {
+      "pozice": 22,
       "pivovar": "Cobolis",
       "nazev": "Meč Světla",
       "stupen": "24",
