@@ -1,17 +1,17 @@
 {
   "zdroj": "https://www.galeriepiva.cz/",
-  "zmeneno": "2026-12-28 20:17",
+  "zmeneno": "2026-12-28 21:19",
   "metoda": "nadpis",
   "piva": [
     {
       "pozice": 1,
-      "pivovar": "TWINBERG",
-      "nazev": "Pablo",
-      "stupen": "11",
-      "alkohol": "4.2",
-      "styl": "světlý ležák (saaz, nelson)",
-      "dalsi": "SKJUBRU – Fresh Hop Lager 12°/4,9% světlý ležák z čerstvého chmele",
-      "raw": "TWINBERG – Pablo 11°/4,2% světlý ležák (saaz, nelson) //NEXT// SKJUBRU – Fresh Hop Lager 12°/4,9% světlý ležák z čerstvého chmele"
+      "pivovar": "SKJUBRU",
+      "nazev": "Fresh Hop Lager",
+      "stupen": "12",
+      "alkohol": "4.9",
+      "styl": "světlý ležák z čerstvého chmele",
+      "dalsi": "",
+      "raw": "SKJUBRU – Fresh Hop Lager 12°/4,9% světlý ležák z čerstvého chmele"
     },
     {
       "pozice": 2,
@@ -45,13 +45,13 @@
     },
     {
       "pozice": 5,
-      "pivovar": "FALKON",
-      "nazev": "Švestka",
-      "stupen": "14",
-      "alkohol": "6",
-      "styl": "Gose se švestkou, mákem, koriandrem a solí",
-      "dalsi": "ZICHOVEC – Sour Mango 12°/5,1% kyseláč s mangem",
-      "raw": "FALKON – Švestka 14°/6% Gose se švestkou, mákem, koriandrem a solí //NEXT// ZICHOVEC – Sour Mango 12°/5,1% kyseláč s mangem"
+      "pivovar": "ZICHOVEC",
+      "nazev": "Sour Mango",
+      "stupen": "12",
+      "alkohol": "5.1",
+      "styl": "kyseláč s mangem",
+      "dalsi": "",
+      "raw": "ZICHOVEC – Sour Mango 12°/5,1% kyseláč s mangem"
     }
   ]
 }
