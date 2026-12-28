@@ -1,6 +1,6 @@
 {
   "zdroj": "https://www.galeriepiva.cz/",
-  "zmeneno": "2026-12-28 00:22",
+  "zmeneno": "2026-12-28 20:17",
   "metoda": "nadpis",
   "piva": [
     {
@@ -16,22 +16,22 @@
     {
       "pozice": 2,
       "pivovar": "ČESTMÍR",
-      "nazev": "Tuunbag",
-      "stupen": "11",
-      "alkohol": "5.2",
-      "styl": "Cold IPA (mosaic, talus, superdelic, simcoe)",
-      "dalsi": "ČESTMÍR – Juicy Bastard 12°/5% session Hazy IPA",
-      "raw": "ČESTMÍR – Tuunbag 11°/5,2%/40IBU Cold IPA (mosaic, talus, superdelic, simcoe) //NEXT// ČESTMÍR – Juicy Bastard 12°/5% session Hazy IPA"
+      "nazev": "Juicy Bastard",
+      "stupen": "12",
+      "alkohol": "5",
+      "styl": "session Hazy IPA",
+      "dalsi": "",
+      "raw": "ČESTMÍR – Juicy Bastard 12°/5% session Hazy IPA"
     },
     {
       "pozice": 3,
-      "pivovar": "SKJUBRU",
-      "nazev": "About A Mosaic",
-      "stupen": "16",
-      "alkohol": "6.9",
-      "styl": "Single Hop Rye NEIPA (mosaic)",
-      "dalsi": "ČERNÝ POTOKA – Hellion 14°/6% IPA (columbus, citra cryo, motueka)",
-      "raw": "SKJUBRU – About A Mosaic 16°/6,9% Single Hop Rye NEIPA (mosaic) //NEXT// ČERNÝ POTOKA – Hellion 14°/6% IPA (columbus, citra cryo, motueka)"
+      "pivovar": "ČERNÝ POTOKA",
+      "nazev": "Hellion",
+      "stupen": "14",
+      "alkohol": "6",
+      "styl": "IPA (columbus, citra cryo, motueka)",
+      "dalsi": "",
+      "raw": "ČERNÝ POTOKA – Hellion 14°/6% IPA (columbus, citra cryo, motueka)"
     },
     {
       "pozice": 4,

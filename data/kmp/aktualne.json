@@ -1,6 +1,6 @@
 {
   "zdroj": "https://www.klubmalychpivovaru.cz/",
-  "zmeneno": "2026-12-28 18:15",
+  "zmeneno": "2026-12-28 20:17",
   "metoda": "selektor",
   "piva": [
     {
@@ -75,13 +75,13 @@
     },
     {
       "pozice": 8,
-      "pivovar": "",
-      "nazev": "Plzeňský Bandita",
-      "stupen": "11",
-      "alkohol": "4.6",
+      "pivovar": "Permon",
+      "nazev": "P.A.P.A.",
+      "stupen": "12",
+      "alkohol": "5",
       "styl": "American Pale Ale",
       "dalsi": "",
-      "raw": "Plzeňský Bandita, American Pale Ale, 11° sv. nef., 4, 6% vol. Alc, 40 IBU"
+      "raw": "Permon - P.A.P.A., American Pale Ale, 12° sv. nef., 5% vol. Alc, 35 IBU"
     },
     {
       "pozice": 9,
