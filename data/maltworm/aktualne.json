@@ -1,6 +1,6 @@
 {
   "zdroj": "https://maltworm.cz/dnes-na-cepu/",
-  "zmeneno": "2026-12-28 16:14",
+  "zmeneno": "2026-12-28 22:20",
   "metoda": "selektor",
   "piva": [
     {
@@ -36,12 +36,12 @@
     {
       "pozice": 4,
       "pivovar": "Obora",
-      "nazev": "Sunny APA",
-      "stupen": "11.6",
-      "alkohol": "4.8",
-      "styl": "American Pale Ale",
+      "nazev": "Nordøl",
+      "stupen": "13.5",
+      "alkohol": "5.9",
+      "styl": "American IPA",
       "dalsi": "",
-      "raw": "Obora Sunny APA | American Pale Ale | 11.6° | 4,8% | Obora"
+      "raw": "Obora Nordøl | American IPA | 13.5° | 5,9% | Obora"
     },
     {
       "pozice": 5,
@@ -95,13 +95,13 @@
     },
     {
       "pozice": 10,
-      "pivovar": "Sibeeria",
-      "nazev": "Good News: Sour Ale Mango & Passion Fruit",
-      "stupen": "",
+      "pivovar": "Rodinný pivovar Zichovec",
+      "nazev": "Drink And Sin",
+      "stupen": "0",
       "alkohol": "0.5",
-      "styl": "Non-Alcoholic Mango & Passion Fruit Sour Ale",
+      "styl": "Non-Alcoholic Flavoured sour Ale",
       "dalsi": "",
-      "raw": "Sibeeria Good News: Sour Ale Mango & Passion Fruit | Non-Alcoholic Mango & Passion Fruit Sour Ale | ° | >0,5% | Sibeeria"
+      "raw": "Zichovec Drink And Sin | Non-Alcoholic Flavoured sour Ale | 0° | 0,5% | Rodinný pivovar Zichovec"
     },
     {
       "pozice": 11,
