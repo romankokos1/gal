@@ -1,6 +1,6 @@
 {
   "zdroj": "https://www.klubmalychpivovaru.cz/",
-  "zmeneno": "2026-12-27 22:20",
+  "zmeneno": "2026-12-28 16:14",
   "metoda": "selektor",
   "piva": [
     {
@@ -36,12 +36,12 @@
     {
       "pozice": 4,
       "pivovar": "",
-      "nazev": "Kasteel Tropical",
-      "stupen": "14",
-      "alkohol": "7",
-      "styl": "Belgický speciál s tropickým ovocem",
+      "nazev": "Kasteel Rouge",
+      "stupen": "18",
+      "alkohol": "8",
+      "styl": "belgický višňový speciál",
       "dalsi": "",
-      "raw": "Kasteel Tropical, Belgický speciál s tropickým ovocem, 14° sv., 7% vol. Alc"
+      "raw": "Kasteel Rouge, belgický višňový speciál, 18° tm., 8% vol. Alc"
     },
     {
       "pozice": 5,
