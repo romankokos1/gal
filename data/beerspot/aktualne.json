@@ -1,20 +1,10 @@
 {
   "zdroj": "https://beerspotprague.cz/beer-list/",
-  "zmeneno": "2026-12-28 18:15",
+  "zmeneno": "2026-12-29 00:21",
   "metoda": "selektor",
   "piva": [
     {
       "pozice": 1,
-      "pivovar": "Vinohradský pivovar",
-      "nazev": "Jantarová 13",
-      "stupen": "",
-      "alkohol": "4.9",
-      "styl": "Lager - Polotmavé (Czech Amber)",
-      "dalsi": "",
-      "raw": "Jantarová 13 | Lager - Polotmavé (Czech Amber) | 4.9% ABV | Vinohradský pivovar"
-    },
-    {
-      "pozice": 2,
       "pivovar": "Akciový pivovar Libertas",
       "nazev": "Libertas Bohemian Beer",
       "stupen": "10",
@@ -24,17 +14,17 @@
       "raw": "Libertas 10° Bohemian Beer | Lager - Světlé (Czech Pale) | 4.2% ABV | Akciový pivovar Libertas"
     },
     {
-      "pozice": 3,
-      "pivovar": "Černokostelecký pivovar",
-      "nazev": "Výroční Marcovní Pivo",
+      "pozice": 2,
+      "pivovar": "Vinohradský pivovar",
+      "nazev": "Jantarová 13",
       "stupen": "",
-      "alkohol": "5.8",
-      "styl": "Pilsner - Czech",
+      "alkohol": "4.9",
+      "styl": "Lager - Polotmavé (Czech Amber)",
       "dalsi": "",
-      "raw": "Výroční Marcovní Pivo | Pilsner - Czech | 5.8% ABV | Černokostelecký pivovar"
+      "raw": "Jantarová 13 | Lager - Polotmavé (Czech Amber) | 4.9% ABV | Vinohradský pivovar"
     },
     {
-      "pozice": 4,
+      "pozice": 3,
       "pivovar": "Černokostelecký pivovar",
       "nazev": "Černá svině",
       "stupen": "",
@@ -44,7 +34,7 @@
       "raw": "Černá svině | Lager - Tmavé (Czech Dark) | 5.8% ABV | Černokostelecký pivovar"
     },
     {
-      "pozice": 5,
+      "pozice": 4,
       "pivovar": "Akciový pivovar Libertas",
       "nazev": "Libertas Hefe Weizen",
       "stupen": "11",
@@ -54,17 +44,17 @@
       "raw": "Libertas 11° Hefe Weizen | Wheat Beer - Hefeweizen | 4.9% ABV | Akciový pivovar Libertas"
     },
     {
-      "pozice": 6,
-      "pivovar": "Garp",
-      "nazev": "GARP 300 - Session IPL",
-      "stupen": "10",
-      "alkohol": "",
-      "styl": "Lager - IPL (India Pale Lager)",
+      "pozice": 5,
+      "pivovar": "Clock",
+      "nazev": "Clock APA",
+      "stupen": "",
+      "alkohol": "5.2",
+      "styl": "Pale Ale - American",
       "dalsi": "",
-      "raw": "10° GARP 300 - Session IPL | Lager - IPL (India Pale Lager) | Pivovar Garp"
+      "raw": "Clock APA | Pale Ale - American | 5.2% ABV | Pivovar Clock"
     },
     {
-      "pozice": 7,
+      "pozice": 6,
       "pivovar": "Mazák",
       "nazev": "Vánoční IPA",
       "stupen": "",
@@ -74,7 +64,7 @@
       "raw": "Vánoční IPA | IPA - American | 6.7% ABV | Pivovar Mazák"
     },
     {
-      "pozice": 8,
+      "pozice": 7,
       "pivovar": "SQBRU [skjuːbru]",
       "nazev": "Ornatus",
       "stupen": "",
@@ -84,7 +74,7 @@
       "raw": "Ornatus | Sour - Fruited Gose | 6.8% ABV | SQBRU [skjuːbru]"
     },
     {
-      "pozice": 9,
+      "pozice": 8,
       "pivovar": "Pivečka",
       "nazev": "Orange Infused Extra Brut IPA",
       "stupen": "",
@@ -94,7 +84,7 @@
       "raw": "Orange Infused Extra Brut IPA | IPA - Brut | 7.3% ABV | Pivovar Pivečka"
     },
     {
-      "pozice": 10,
+      "pozice": 9,
       "pivovar": "Kasteel Brouwerij Vanhonsebrouck",
       "nazev": "Kasteel Rouge",
       "stupen": "",
