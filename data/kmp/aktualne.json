@@ -1,6 +1,6 @@
 {
   "zdroj": "https://www.klubmalychpivovaru.cz/",
-  "zmeneno": "2026-12-29 19:43",
+  "zmeneno": "2026-12-29 21:45",
   "metoda": "selektor",
   "piva": [
     {
@@ -25,13 +25,13 @@
     },
     {
       "pozice": 3,
-      "pivovar": "",
-      "nazev": "NOZIB Winter Harvest",
-      "stupen": "13",
+      "pivovar": "Permon",
+      "nazev": "Joe in the Garden",
+      "stupen": "12",
       "alkohol": "5.5",
-      "styl": "kyseláč s mangem, citrónem a mochyní",
+      "styl": "Štrůdl\", kyseláč s jablky, skořicí, vanilkou a mořskou solí",
       "dalsi": "",
-      "raw": "NOZIB <- Winter Harvest, kyseláč s mangem, citrónem a mochyní, 13° sv. nef., 5, 5% vol. Alc"
+      "raw": "Permon - Joe in the Garden , , Štrůdl\", kyseláč s jablky, skořicí, vanilkou a mořskou solí, 12° sv. nef., 5, 5% vol. Alc, 5 IBU"
     },
     {
       "pozice": 4,

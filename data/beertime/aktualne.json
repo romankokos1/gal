@@ -1,6 +1,6 @@
 {
   "zdroj": "https://www.beertime.pub/",
-  "zmeneno": "2026-12-29 13:36",
+  "zmeneno": "2026-12-29 21:45",
   "metoda": "selektor",
   "piva": [
     {
@@ -146,12 +146,12 @@
     {
       "pozice": 15,
       "pivovar": "OUD BEERSEL",
-      "nazev": "Cortese Grape",
+      "nazev": "Rabarber",
       "stupen": "",
-      "alkohol": "8",
-      "styl": "Lambic Infused with Grape Alc.",
+      "alkohol": "5",
+      "styl": "Lambic with Rhubarb",
       "dalsi": "",
-      "raw": "OUD BEERSEL | Cortese Grape | Lambic Infused with Grape Alc. 8%"
+      "raw": "OUD BEERSEL | Rabarber | Lambic with Rhubarb, Alc. 5%"
     }
   ]
 }

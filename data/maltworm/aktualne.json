@@ -1,6 +1,6 @@
 {
   "zdroj": "https://maltworm.cz/dnes-na-cepu/",
-  "zmeneno": "2026-12-29 17:41",
+  "zmeneno": "2026-12-29 21:45",
   "metoda": "selektor",
   "piva": [
     {
@@ -76,12 +76,12 @@
     {
       "pozice": 8,
       "pivovar": "Malt Worm",
-      "nazev": "Zimní Sourname červený hrozen",
+      "nazev": "Zimní Sourname višeň",
       "stupen": "13",
       "alkohol": "5.4",
-      "styl": "Red Grapes Sour Ale",
+      "styl": "Sour Cherry Sour Ale",
       "dalsi": "",
-      "raw": "Malt Worm Zimní Sourname červený hrozen | Red Grapes Sour Ale | 13° | 5,4% | Malt Worm"
+      "raw": "Malt Worm Zimní Sourname višeň | Sour Cherry Sour Ale | 13° | 5,4% | Malt Worm"
     },
     {
       "pozice": 9,
