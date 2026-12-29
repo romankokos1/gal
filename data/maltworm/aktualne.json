@@ -1,6 +1,6 @@
 {
   "zdroj": "https://maltworm.cz/dnes-na-cepu/",
-  "zmeneno": "2026-12-29 21:45",
+  "zmeneno": "2026-12-29 23:46",
   "metoda": "selektor",
   "piva": [
     {
@@ -35,13 +35,13 @@
     },
     {
       "pozice": 4,
-      "pivovar": "Obora",
-      "nazev": "Nordøl",
-      "stupen": "13.5",
-      "alkohol": "5.9",
-      "styl": "American IPA",
+      "pivovar": "Kos",
+      "nazev": "Nanobot",
+      "stupen": "12",
+      "alkohol": "5",
+      "styl": "American Pale Ale",
       "dalsi": "",
-      "raw": "Obora Nordøl | American IPA | 13.5° | 5,9% | Obora"
+      "raw": "Kos Nanobot | American Pale Ale | 12° | 5% | Kos"
     },
     {
       "pozice": 5,
