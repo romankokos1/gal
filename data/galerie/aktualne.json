@@ -1,17 +1,17 @@
 {
   "zdroj": "https://www.galeriepiva.cz/",
-  "zmeneno": "2026-12-29 19:43",
+  "zmeneno": "2026-12-29 22:16",
   "metoda": "nadpis",
   "piva": [
     {
       "pozice": 1,
-      "pivovar": "ZICHOVEC",
-      "nazev": "Euphoria Vera",
-      "stupen": "12",
-      "alkohol": "5.1",
-      "styl": "světlý ležák z moderního českého chmele",
+      "pivovar": "ČESTMÍR",
+      "nazev": "Čest",
+      "stupen": "11",
+      "alkohol": "4.5",
+      "styl": "světlý ležák",
       "dalsi": "",
-      "raw": "ZICHOVEC – Euphoria Vera 12°/5,1% světlý ležák z moderního českého chmele"
+      "raw": "ČESTMÍR – Čest 11°/4,5% světlý ležák"
     },
     {
       "pozice": 2,
