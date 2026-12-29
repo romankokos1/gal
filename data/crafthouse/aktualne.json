@@ -1,6 +1,6 @@
 {
   "zdroj": "https://www.crafthouse.cz/en/",
-  "zmeneno": "2026-12-29 00:21",
+  "zmeneno": "2026-12-29 17:41",
   "metoda": "selektor",
   "piva": [
     {
@@ -165,16 +165,6 @@
     },
     {
       "pozice": 17,
-      "pivovar": "NOZIB Special Brews",
-      "nazev": "YOUR DAD’S IPA Amarillo + Chinook",
-      "stupen": "",
-      "alkohol": "6.4",
-      "styl": "IPA - American",
-      "dalsi": "",
-      "raw": "YOUR DAD’S IPA Amarillo + Chinook | IPA - American | 6.4% ABV | NOZIB Special Brews / CZ"
-    },
-    {
-      "pozice": 18,
       "pivovar": "Chroust",
       "nazev": "Anežka Ch.",
       "stupen": "",
@@ -184,7 +174,7 @@
       "raw": "Anežka Ch. | IPA - Triple New England / Hazy | 9.5% ABV | Chroust / CZ"
     },
     {
-      "pozice": 19,
+      "pozice": 18,
       "pivovar": "Čestmír",
       "nazev": "Immortal Stout 15",
       "stupen": "",
@@ -194,7 +184,7 @@
       "raw": "Immortal Stout 15 | Stout - Oatmeal | 6.5% ABV | Pivovar Čestmír / CZ"
     },
     {
-      "pozice": 20,
+      "pozice": 19,
       "pivovar": "Obora",
       "nazev": "Imperial Porter",
       "stupen": "",
@@ -204,7 +194,7 @@
       "raw": "Imperial Porter | Porter - Imperial / Double | 6.9% ABV | Pivovar Obora / CZ"
     },
     {
-      "pozice": 21,
+      "pozice": 20,
       "pivovar": "Brouwerij De Brabandere",
       "nazev": "Petrus Red",
       "stupen": "",
@@ -214,7 +204,7 @@
       "raw": "Petrus Red | Fruit Beer | 8.5% ABV | Brouwerij De Brabandere / BE"
     },
     {
-      "pozice": 22,
+      "pozice": 21,
       "pivovar": "Cobolis",
       "nazev": "Meč Světla",
       "stupen": "24",
