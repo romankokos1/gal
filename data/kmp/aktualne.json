@@ -1,6 +1,6 @@
 {
   "zdroj": "https://www.klubmalychpivovaru.cz/",
-  "zmeneno": "2026-12-29 15:39",
+  "zmeneno": "2026-12-29 19:43",
   "metoda": "selektor",
   "piva": [
     {
@@ -15,13 +15,13 @@
     },
     {
       "pozice": 2,
-      "pivovar": "CLOCK",
-      "nazev": "Anežka",
-      "stupen": "11",
-      "alkohol": "4.8",
+      "pivovar": "Bakalář",
+      "nazev": "Vánoční speciál",
+      "stupen": "13",
+      "alkohol": "5.8",
       "styl": "světlý ležák",
       "dalsi": "",
-      "raw": "CLOCK - Anežka, světlý ležák, 11° sv. nef., 4, 8% vol. Alc, 35 IBU"
+      "raw": "Bakalář - Vánoční speciál, světlý ležák, 13° sv., 5, 8% vol. Alc, 38 IBU"
     },
     {
       "pozice": 3,
@@ -95,13 +95,13 @@
     },
     {
       "pozice": 10,
-      "pivovar": "Hubertus Kácov",
-      "nazev": "Medium",
-      "stupen": "11",
-      "alkohol": "4.4",
-      "styl": "světlý ležák",
+      "pivovar": "Libertas",
+      "nazev": "Bohemian Beer",
+      "stupen": "10",
+      "alkohol": "4",
+      "styl": "světlé výčepní",
       "dalsi": "",
-      "raw": "Hubertus Kácov - Medium, světlý ležák, 11° sv. nef., 4, 4% vol. Alc, 31 IBU"
+      "raw": "Libertas - Bohemian Beer, světlé výčepní, 10° sv. nef., 4% vol. Alc, 30 IBU"
     }
   ]
 }

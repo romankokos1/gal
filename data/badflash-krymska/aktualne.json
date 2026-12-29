@@ -1,6 +1,6 @@
 {
   "zdroj": "https://badflash-krymska.cz/section:pivni-listek",
-  "zmeneno": "2026-12-23 18:37",
+  "zmeneno": "2026-12-29 19:43",
   "metoda": "selektor",
   "piva": [
     {
@@ -16,12 +16,12 @@
     {
       "pozice": 2,
       "pivovar": "BAD FLASH",
-      "nazev": "RED SHORTS",
-      "stupen": "15",
-      "alkohol": "6.5",
-      "styl": "red IPA",
+      "nazev": "LOST CHANCE",
+      "stupen": "14",
+      "alkohol": "",
+      "styl": "",
       "dalsi": "",
-      "raw": "BAD FLASH RED SHORTS 15° | red IPA 6,5%"
+      "raw": "BAD FLASH LOST CHANCE 14°"
     },
     {
       "pozice": 3,
@@ -85,23 +85,23 @@
     },
     {
       "pozice": 9,
-      "pivovar": "11th",
-      "nazev": "ANNIVERSARY CITRA IPL",
+      "pivovar": "BAD FLASH",
+      "nazev": "CITRA IPL",
       "stupen": "12",
       "alkohol": "",
       "styl": "",
       "dalsi": "",
-      "raw": "11th ANNIVERSARY CITRA IPL 12'"
+      "raw": "BAD FLASH CITRA IPL 12°"
     },
     {
       "pozice": 10,
-      "pivovar": "BAD FLASH",
-      "nazev": "MANGO & CHILLI",
-      "stupen": "12",
+      "pivovar": "Bad Flash",
+      "nazev": "PODÉL PLOTU",
+      "stupen": "10",
       "alkohol": "",
-      "styl": "SOUR ALE",
+      "styl": "",
       "dalsi": "",
-      "raw": "BAD FLASH MANGO & CHILLI 12° | SOUR ALE"
+      "raw": "Bad Flash PODÉL PLOTU 10°"
     },
     {
       "pozice": 11,

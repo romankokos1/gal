@@ -1,17 +1,17 @@
 {
   "zdroj": "https://www.galeriepiva.cz/",
-  "zmeneno": "2026-12-28 21:19",
+  "zmeneno": "2026-12-29 19:43",
   "metoda": "nadpis",
   "piva": [
     {
       "pozice": 1,
-      "pivovar": "SKJUBRU",
-      "nazev": "Fresh Hop Lager",
+      "pivovar": "ZICHOVEC",
+      "nazev": "Euphoria Vera",
       "stupen": "12",
-      "alkohol": "4.9",
-      "styl": "světlý ležák z čerstvého chmele",
+      "alkohol": "5.1",
+      "styl": "světlý ležák z moderního českého chmele",
       "dalsi": "",
-      "raw": "SKJUBRU – Fresh Hop Lager 12°/4,9% světlý ležák z čerstvého chmele"
+      "raw": "ZICHOVEC – Euphoria Vera 12°/5,1% světlý ležák z moderního českého chmele"
     },
     {
       "pozice": 2,
