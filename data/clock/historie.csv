@@ -54,7 +54,7 @@ clock|antonio,Clock,Antonio,14,,Grapefruit Brut IPA,14° Antonio (Grapefruit Bru
 clock|twist,Clock,Twist,14,,Red IPA,14° Twist (Red IPA),2026-12-04 16:57,2026-12-08 20:17,,
 clock|anezka,Clock,Anežka,11,,Pilsner,11° Anežka (Pilsner),2026-12-05 14:23,2026-12-08 12:09,,
 clock|glee,Clock,Glee,11,,Gluten Reduced PA,11° Glee (Gluten Reduced PA),2026-12-05 22:31,2026-12-16 22:30,,
-clock|hektor,Clock,Hektor,10,,Výčepní,10° Hektor (Výčepní),2026-12-08 12:09,,,
+clock|hektor,Clock,Hektor,10,,Výčepní,10° Hektor (Výčepní),2026-12-08 12:09,2026-12-29 13:36,,
 clock|balthazar,Clock,Balthazar,12,,Tmavý ležák,12° Balthazar (Tmavý ležák),2026-12-08 20:17,2026-12-15 16:08,,
 clock|double ipa,Clock,Double IPA,19,,No Idols!,19° Double IPA (No Idols!),2026-12-09 18:56,2026-12-18 21:44,,
 clock|zlaty prase,Clock,Zlatý Prase,15,,NEIPA,15° Zlatý Prase (NEIPA),2026-12-10 16:47,2026-12-19 17:10,,
@@ -73,3 +73,4 @@ clock|zlaty prase,Clock,Zlatý Prase,15,,NEIPA,15° Zlatý Prase (NEIPA),2026-12
 clock|hex,Clock,Hex,11,,Modern Pale Ale,11° Hex (Modern Pale Ale),2026-12-27 12:11,,,
 clock|zima,Clock,Zima,13,,NEIPA,13° Zima (NEIPA),2026-12-28 14:12,,,
 clock|nana,Clock,Nana,,,Alcohol Free,Nana (Alcohol Free),2026-12-28 14:12,,,
+clock|anezka,Clock,Anežka,11,,Pilsner,11° Anežka (Pilsner),2026-12-29 13:36,,,

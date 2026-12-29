@@ -1,6 +1,6 @@
 {
   "zdroj": "https://script.google.com/macros/s/AKfycbxr-NJuTt9ujr3HV01EbTPsczwLapK1ej_BzNaODyn9Jotj3iE_LzBcKvrsjbzV0kI/exec",
-  "zmeneno": "2026-12-19 21:14",
+  "zmeneno": "2026-12-29 13:36",
   "metoda": "selektor",
   "piva": [
     {
@@ -35,13 +35,13 @@
     },
     {
       "pozice": 4,
-      "pivovar": "Matuška",
-      "nazev": "FLORIDA",
-      "stupen": "10",
-      "alkohol": "4.2",
-      "styl": "PALE ALE",
+      "pivovar": "CLOCK",
+      "nazev": "KRYSTUS",
+      "stupen": "7",
+      "alkohol": "0.5",
+      "styl": "ALC. FREE IPA",
       "dalsi": "",
-      "raw": "FLORIDA | PALE ALE | 10° | 4,2 %"
+      "raw": "CLOCK- KRYSTUS | ALC. FREE IPA | 7° | 0,5 %"
     },
     {
       "pozice": 5,
@@ -55,13 +55,13 @@
     },
     {
       "pozice": 6,
-      "pivovar": "CLOCK",
-      "nazev": "KRYSTUS",
-      "stupen": "7",
-      "alkohol": "0.5",
-      "styl": "ALC. FREE IPA",
+      "pivovar": "PREISLER",
+      "nazev": "NEIPA S CITROU",
+      "stupen": "16",
+      "alkohol": "7",
+      "styl": "NEIPA",
       "dalsi": "",
-      "raw": "CLOCK- KRYSTUS | ALC. FREE IPA | 7° | 0,5 %"
+      "raw": "PREISLER - NEIPA S CITROU | NEIPA | 16° | 7 %"
     },
     {
       "pozice": 7,
@@ -75,13 +75,13 @@
     },
     {
       "pozice": 8,
-      "pivovar": "PREISLER",
-      "nazev": "NEIPA S CITROU",
-      "stupen": "16",
-      "alkohol": "7",
-      "styl": "NEIPA",
+      "pivovar": "Matuška",
+      "nazev": "KILOPILS",
+      "stupen": "12",
+      "alkohol": "",
+      "styl": "WEST COAST PILSNER",
       "dalsi": "",
-      "raw": "PREISLER - NEIPA S CITROU | NEIPA | 16° | 7 %"
+      "raw": "KILOPILS | WEST COAST PILSNER | 12° | 0.051"
     },
     {
       "pozice": 9,
@@ -95,13 +95,13 @@
     },
     {
       "pozice": 10,
-      "pivovar": "Matuška",
-      "nazev": "KILOPILS",
-      "stupen": "12",
+      "pivovar": "BOARD",
+      "nazev": "LOWCARB IPA",
+      "stupen": "8",
       "alkohol": "",
-      "styl": "WEST COAST PILSNER",
+      "styl": "IPA",
       "dalsi": "",
-      "raw": "KILOPILS | WEST COAST PILSNER | 12° | 0.051"
+      "raw": "BOARD- LOWCARB IPA | IPA | 8° | 0.035"
     }
   ]
 }

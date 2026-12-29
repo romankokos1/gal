@@ -1,6 +1,6 @@
 {
   "zdroj": "https://drinkoteka.cz/",
-  "zmeneno": "2026-12-28 20:17",
+  "zmeneno": "2026-12-29 13:36",
   "metoda": "selektor",
   "piva": [
     {
@@ -55,13 +55,13 @@
     },
     {
       "pozice": 6,
-      "pivovar": "PintaX Verdant",
+      "pivovar": "Verdant X Pinta",
       "nazev": "Beskidy",
       "stupen": "",
       "alkohol": "6.5",
-      "styl": "New England IPA",
+      "styl": "New England",
       "dalsi": "",
-      "raw": "Beskidy | New England IPA · 6.5% | PintaX Verdant"
+      "raw": "Beskidy | New England · 6.5% | Verdant X Pinta"
     },
     {
       "pozice": 7,
