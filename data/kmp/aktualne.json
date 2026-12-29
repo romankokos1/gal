@@ -1,6 +1,6 @@
 {
   "zdroj": "https://www.klubmalychpivovaru.cz/",
-  "zmeneno": "2026-12-28 20:17",
+  "zmeneno": "2026-12-29 15:39",
   "metoda": "selektor",
   "piva": [
     {
@@ -55,23 +55,23 @@
     },
     {
       "pozice": 6,
-      "pivovar": "",
-      "nazev": "NOZIB Hazy Rhapzody",
+      "pivovar": "Černý Potoka",
+      "nazev": "Hellion",
       "stupen": "14",
-      "alkohol": "5.7",
-      "styl": "DDH New Zealand Hazy IPA",
+      "alkohol": "6.4",
+      "styl": "West Coast IPA",
       "dalsi": "",
-      "raw": "NOZIB <- Hazy Rhapzody, DDH New Zealand Hazy IPA, 14° sv. nef., 5, 7% vol. Alc"
+      "raw": "Černý Potoka - Hellion, West Coast IPA, 14° sv. nef., 6, 4% vol. Alc"
     },
     {
       "pozice": 7,
-      "pivovar": "NOMU Brew Co.",
-      "nazev": "Flow",
-      "stupen": "15",
-      "alkohol": "6.3",
-      "styl": "New England IPA",
+      "pivovar": "Černý Potoka",
+      "nazev": "Hellion",
+      "stupen": "14",
+      "alkohol": "6.4",
+      "styl": "West Coast IPA",
       "dalsi": "",
-      "raw": "NOMU Brew Co. - Flow, New England IPA, 15° sv. nef., 6, 3% vol. Alc, 20 IBU"
+      "raw": "Černý Potoka - Hellion, West Coast IPA, 14° sv. nef., 6, 4% vol. Alc"
     },
     {
       "pozice": 8,
