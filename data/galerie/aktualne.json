@@ -1,6 +1,6 @@
 {
   "zdroj": "https://www.galeriepiva.cz/",
-  "zmeneno": "2026-12-29 22:16",
+  "zmeneno": "2026-12-30 18:00",
   "metoda": "nadpis",
   "piva": [
     {
@@ -15,13 +15,13 @@
     },
     {
       "pozice": 2,
-      "pivovar": "ČESTMÍR",
-      "nazev": "Juicy Bastard",
+      "pivovar": "CLOCK",
+      "nazev": "Clock",
       "stupen": "12",
-      "alkohol": "5",
-      "styl": "session Hazy IPA",
+      "alkohol": "5.2",
+      "styl": "APA (simcoe, cascade)",
       "dalsi": "",
-      "raw": "ČESTMÍR – Juicy Bastard 12°/5% session Hazy IPA"
+      "raw": "CLOCK – Clock 12°/5,2% APA (simcoe, cascade)"
     },
     {
       "pozice": 3,
@@ -45,13 +45,13 @@
     },
     {
       "pozice": 5,
-      "pivovar": "ZICHOVEC",
-      "nazev": "Sour Mango",
-      "stupen": "12",
-      "alkohol": "5.1",
-      "styl": "kyseláč s mangem",
+      "pivovar": "SIBEERIA",
+      "nazev": "The Candle Keeper",
+      "stupen": "19",
+      "alkohol": "6.8",
+      "styl": "Pastry Sour Ale w/ Blackcurrant, Dates & Vanilla",
       "dalsi": "",
-      "raw": "ZICHOVEC – Sour Mango 12°/5,1% kyseláč s mangem"
+      "raw": "SIBEERIA – The Candle Keeper 19°/6,8% Pastry Sour Ale w/ Blackcurrant, Dates & Vanilla"
     }
   ]
 }
