@@ -1,10 +1,10 @@
 {
   "zpusob_stazeni": "prohlizec",
-  "chyby_v_rade": 152,
+  "chyby_v_rade": 153,
   "posledni_kontrola": "2026-12-07",
   "metoda": "selektor",
   "pocet_piv": 6,
   "posledni_zmena": "2026-12-06 16:35",
-  "posledni_chyba": "2026-12-30 16:59",
+  "posledni_chyba": "2026-12-30 19:02",
   "chyba": "Stránku se nepodařilo stáhnout: prohlížeč dostal HTTP 401 (prohlizec)"
 }

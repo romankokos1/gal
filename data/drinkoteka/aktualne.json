@@ -1,6 +1,6 @@
 {
   "zdroj": "https://drinkoteka.cz/",
-  "zmeneno": "2026-12-30 12:55",
+  "zmeneno": "2026-12-30 19:02",
   "metoda": "selektor",
   "piva": [
     {
@@ -36,12 +36,12 @@
     {
       "pozice": 4,
       "pivovar": "ZICHOVEC",
-      "nazev": "Big Swag",
+      "nazev": "Big Swag 20",
       "stupen": "",
       "alkohol": "9.0",
       "styl": "Double New England",
       "dalsi": "",
-      "raw": "Big Swag | Double New England · 9.0% | ZICHOVEC"
+      "raw": "Big Swag 20 | Double New England · 9.0% | ZICHOVEC"
     },
     {
       "pozice": 5,
