@@ -1,6 +1,6 @@
 {
   "zdroj": "https://www.pivniceclock.cz/nabidka/",
-  "zmeneno": "2026-12-29 21:45",
+  "zmeneno": "2026-12-30 14:57",
   "metoda": "nadpis",
   "piva": [
     {
@@ -16,22 +16,22 @@
     {
       "pozice": 2,
       "pivovar": "Clock",
+      "nazev": "Balthazar",
+      "stupen": "12",
+      "alkohol": "",
+      "styl": "Tmavý ležák",
+      "dalsi": "",
+      "raw": "12° Balthazar (Tmavý ležák)"
+    },
+    {
+      "pozice": 3,
+      "pivovar": "Clock",
       "nazev": "Jackpot",
       "stupen": "12",
       "alkohol": "",
       "styl": "Infused Pale Ale",
       "dalsi": "",
       "raw": "12° Jackpot (Infused Pale Ale)"
-    },
-    {
-      "pozice": 3,
-      "pivovar": "Clock",
-      "nazev": "VánočníLežák",
-      "stupen": "13",
-      "alkohol": "",
-      "styl": "Polotmavý ležák",
-      "dalsi": "",
-      "raw": "13° VánočníLežák (Polotmavý ležák)"
     },
     {
       "pozice": 4,

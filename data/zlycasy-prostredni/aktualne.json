@@ -1,6 +1,6 @@
 {
   "zdroj": "https://zlycasy.eu/section:prostredni-bar",
-  "zmeneno": "2026-12-23 16:35",
+  "zmeneno": "2026-12-30 14:57",
   "metoda": "selektor",
   "piva": [
     {
@@ -55,6 +55,16 @@
     },
     {
       "pozice": 6,
+      "pivovar": "Bad Flash",
+      "nazev": "Red Shorts",
+      "stupen": "15",
+      "alkohol": "",
+      "styl": "India Red Ale polotmavé svrchně kvašené pivo",
+      "dalsi": "",
+      "raw": "Bad Flash Red Shorts 15° | India Red Ale polotmavé svrchně kvašené pivo"
+    },
+    {
+      "pozice": 7,
       "pivovar": "Zvíkovský",
       "nazev": "Rarášek pšeničné",
       "stupen": "11",
@@ -64,17 +74,17 @@
       "raw": "Zvíkovský Rarášek 11° pšeničné"
     },
     {
-      "pozice": 7,
-      "pivovar": "Preisler",
-      "nazev": "Problém trpaslíků v mlze Hazy IPA",
-      "stupen": "13",
-      "alkohol": "",
-      "styl": "4l",
+      "pozice": 8,
+      "pivovar": "Bad Flash",
+      "nazev": "Lost Chance",
+      "stupen": "14",
+      "alkohol": "6",
+      "styl": "India Pale Ale",
       "dalsi": "",
-      "raw": "Preisler Problém trpaslíků v mlze 13° Hazy IPA | 4l"
+      "raw": "Bad Flash Lost Chance 14° | India Pale Ale | 6%"
     },
     {
-      "pozice": 8,
+      "pozice": 9,
       "pivovar": "Chotěboř",
       "nazev": "Vánoční Bock",
       "stupen": "16",
@@ -84,7 +94,7 @@
       "raw": "Chotěboř Vánoční Bock 16°"
     },
     {
-      "pozice": 9,
+      "pozice": 10,
       "pivovar": "Budvar",
       "nazev": "Tmavý ležák",
       "stupen": "12",
@@ -94,7 +104,7 @@
       "raw": "Budvar Tmavý ležák 12°"
     },
     {
-      "pozice": 10,
+      "pozice": 11,
       "pivovar": "Budvar",
       "nazev": "33 ležák",
       "stupen": "11",
@@ -104,7 +114,7 @@
       "raw": "Budvar 33 ležák 11° | Světlý ležák"
     },
     {
-      "pozice": 11,
+      "pozice": 12,
       "pivovar": "Bad Flash",
       "nazev": "Prostě ležák",
       "stupen": "12",
