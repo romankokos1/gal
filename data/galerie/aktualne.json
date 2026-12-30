@@ -1,6 +1,6 @@
 {
   "zdroj": "https://www.galeriepiva.cz/",
-  "zmeneno": "2026-12-30 21:04",
+  "zmeneno": "2026-12-30 21:35",
   "metoda": "nadpis",
   "piva": [
     {
@@ -25,23 +25,23 @@
     },
     {
       "pozice": 3,
-      "pivovar": "ČERNÝ KAMIEN(SK)",
+      "pivovar": "ČIERNÝ KAMEN(SK)",
       "nazev": "Juicy Sofi",
       "stupen": "14",
       "alkohol": "6.2",
       "styl": "NEIPA (cryo, mosaic)",
       "dalsi": "",
-      "raw": "ČERNÝ KAMIEN(SK) – Juicy Sofi 14°/6,2% NEIPA (cryo, mosaic)"
+      "raw": "ČIERNÝ KAMEN(SK) – Juicy Sofi 14°/6,2% NEIPA (cryo, mosaic)"
     },
     {
       "pozice": 4,
-      "pivovar": "SIBEERIA",
-      "nazev": "Soot & Spurtle",
-      "stupen": "14",
-      "alkohol": "5.5",
-      "styl": "Oatmeal Stout",
+      "pivovar": "SKJUBRU & GALERIE PIVA",
+      "nazev": "To se Muselo Stout",
+      "stupen": "13",
+      "alkohol": "5.6",
+      "styl": "čokoládo malinový stout",
       "dalsi": "",
-      "raw": "SIBEERIA – Soot & Spurtle 14°/5,5% Oatmeal Stout"
+      "raw": "SKJUBRU & GALERIE PIVA – To se Muselo Stout 13°/5,6% čokoládo malinový stout"
     },
     {
       "pozice": 5,
