@@ -1,6 +1,6 @@
 {
   "zdroj": "https://nubeerbar.cz/online-menu",
-  "zmeneno": "2026-12-28 14:12",
+  "zmeneno": "2026-12-30 23:05",
   "metoda": "selektor",
   "piva": [
     {
@@ -55,13 +55,13 @@
     },
     {
       "pozice": 6,
-      "pivovar": "CHROUST",
-      "nazev": "JET LAG",
-      "stupen": "12",
-      "alkohol": "",
-      "styl": "APA",
+      "pivovar": "ČESTMÍR",
+      "nazev": "IPA ARISE",
+      "stupen": "14",
+      "alkohol": "6.2",
+      "styl": "IPA",
       "dalsi": "",
-      "raw": "CHROUST JET LAG 12° | APA"
+      "raw": "ČESTMÍR IPA ARISE 14° | IPA | 6.2%"
     },
     {
       "pozice": 7,

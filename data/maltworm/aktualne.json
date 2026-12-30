@@ -1,6 +1,6 @@
 {
   "zdroj": "https://maltworm.cz/dnes-na-cepu/",
-  "zmeneno": "2026-12-30 19:02",
+  "zmeneno": "2026-12-30 23:05",
   "metoda": "selektor",
   "piva": [
     {
@@ -55,13 +55,13 @@
     },
     {
       "pozice": 6,
-      "pivovar": "Raven",
-      "nazev": "Christmas IPA",
-      "stupen": "16",
-      "alkohol": "6.5",
+      "pivovar": "Nozib",
+      "nazev": "Your Dad’s IPA",
+      "stupen": "14",
+      "alkohol": "6.4",
       "styl": "American IPA",
       "dalsi": "",
-      "raw": "Raven Christmas IPA | American IPA | 16° | 6,5% | Raven"
+      "raw": "Nozib Your Dad’s IPA | American IPA | 14° | 6,4% | Nozib"
     },
     {
       "pozice": 7,
