@@ -1,6 +1,6 @@
 {
   "zdroj": "https://www.galeriepiva.cz/",
-  "zmeneno": "2026-12-30 18:00",
+  "zmeneno": "2026-12-30 21:04",
   "metoda": "nadpis",
   "piva": [
     {
@@ -25,13 +25,13 @@
     },
     {
       "pozice": 3,
-      "pivovar": "ČERNÝ POTOKA",
-      "nazev": "Hellion",
+      "pivovar": "ČERNÝ KAMIEN(SK)",
+      "nazev": "Juicy Sofi",
       "stupen": "14",
-      "alkohol": "6",
-      "styl": "IPA (columbus, citra cryo, motueka)",
+      "alkohol": "6.2",
+      "styl": "NEIPA (cryo, mosaic)",
       "dalsi": "",
-      "raw": "ČERNÝ POTOKA – Hellion 14°/6% IPA (columbus, citra cryo, motueka)"
+      "raw": "ČERNÝ KAMIEN(SK) – Juicy Sofi 14°/6,2% NEIPA (cryo, mosaic)"
     },
     {
       "pozice": 4,

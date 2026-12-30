@@ -1,6 +1,6 @@
 {
   "zdroj": "https://drinkoteka.cz/",
-  "zmeneno": "2026-12-30 19:02",
+  "zmeneno": "2026-12-30 21:04",
   "metoda": "selektor",
   "piva": [
     {
@@ -25,16 +25,6 @@
     },
     {
       "pozice": 3,
-      "pivovar": "NOZIB",
-      "nazev": "CASABLANCA / Riwaka + NZ Cascade",
-      "stupen": "",
-      "alkohol": "4.7",
-      "styl": "New Zealand Pale",
-      "dalsi": "",
-      "raw": "CASABLANCA / Riwaka + NZ Cascade | New Zealand Pale · 4.7% | NOZIB"
-    },
-    {
-      "pozice": 4,
       "pivovar": "ZICHOVEC",
       "nazev": "Big Swag 20",
       "stupen": "",
@@ -44,7 +34,7 @@
       "raw": "Big Swag 20 | Double New England · 9.0% | ZICHOVEC"
     },
     {
-      "pozice": 5,
+      "pozice": 4,
       "pivovar": "ZICHOVEC",
       "nazev": "Nothing But Luna",
       "stupen": "",
@@ -54,7 +44,7 @@
       "raw": "Nothing But Luna | New England · 7.0% | ZICHOVEC"
     },
     {
-      "pozice": 6,
+      "pozice": 5,
       "pivovar": "Verdant X Pinta",
       "nazev": "Beskidy",
       "stupen": "",
@@ -64,7 +54,7 @@
       "raw": "Beskidy | New England · 6.5% | Verdant X Pinta"
     },
     {
-      "pozice": 7,
+      "pozice": 6,
       "pivovar": "Ārpus",
       "nazev": "Cryo Mosaic X Nectaron X Krush",
       "stupen": "",
@@ -74,7 +64,7 @@
       "raw": "Cryo Mosaic X Nectaron X Krush | New England · 6.3% | Ārpus"
     },
     {
-      "pozice": 8,
+      "pozice": 7,
       "pivovar": "Bizon",
       "nazev": "Nostalgie 77",
       "stupen": "",
@@ -84,7 +74,7 @@
       "raw": "Nostalgie 77 | Pilsner - Czech · 4.7% | Pivovar Bizon"
     },
     {
-      "pozice": 9,
+      "pozice": 8,
       "pivovar": "Ārpus",
       "nazev": "Cognac Barrel Aged Stout",
       "stupen": "",
@@ -94,7 +84,7 @@
       "raw": "Cognac Barrel Aged Stout | 13.5% | Ārpus"
     },
     {
-      "pozice": 10,
+      "pozice": 9,
       "pivovar": "Baghaven",
       "nazev": "Havnesæson Blend 4",
       "stupen": "",
