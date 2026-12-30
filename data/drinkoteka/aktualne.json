@@ -1,6 +1,6 @@
 {
   "zdroj": "https://drinkoteka.cz/",
-  "zmeneno": "2026-12-29 23:46",
+  "zmeneno": "2026-12-30 12:55",
   "metoda": "selektor",
   "piva": [
     {
@@ -75,6 +75,16 @@
     },
     {
       "pozice": 8,
+      "pivovar": "Bizon",
+      "nazev": "Nostalgie 77",
+      "stupen": "",
+      "alkohol": "4.7",
+      "styl": "Pilsner - Czech",
+      "dalsi": "",
+      "raw": "Nostalgie 77 | Pilsner - Czech · 4.7% | Pivovar Bizon"
+    },
+    {
+      "pozice": 9,
       "pivovar": "Ārpus",
       "nazev": "Cognac Barrel Aged Stout",
       "stupen": "",
@@ -84,7 +94,7 @@
       "raw": "Cognac Barrel Aged Stout | 13.5% | Ārpus"
     },
     {
-      "pozice": 9,
+      "pozice": 10,
       "pivovar": "Baghaven",
       "nazev": "Havnesæson Blend 4",
       "stupen": "",

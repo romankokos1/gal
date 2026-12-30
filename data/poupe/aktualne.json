@@ -1,6 +1,6 @@
 {
   "zdroj": "https://www.pivovar-poupe.cz/",
-  "zmeneno": "2026-12-20 11:10",
+  "zmeneno": "2026-12-30 12:55",
   "metoda": "selektor",
   "piva": [
     {
@@ -16,12 +16,12 @@
     {
       "pozice": 2,
       "pivovar": "Poupě",
-      "nazev": "Gose Ostružina",
+      "nazev": "Gose Višeň + Rybíz",
       "stupen": "10",
       "alkohol": "",
       "styl": "",
       "dalsi": "",
-      "raw": "Gose 10% - Ostružina (Poupě)"
+      "raw": "Gose 10% - Višeň + Rybíz (Poupě)"
     },
     {
       "pozice": 3,

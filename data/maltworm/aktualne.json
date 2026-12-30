@@ -1,6 +1,6 @@
 {
   "zdroj": "https://maltworm.cz/dnes-na-cepu/",
-  "zmeneno": "2026-12-29 23:46",
+  "zmeneno": "2026-12-30 12:55",
   "metoda": "selektor",
   "piva": [
     {
@@ -85,13 +85,13 @@
     },
     {
       "pozice": 9,
-      "pivovar": "Chroust",
-      "nazev": "Ice Tea Sour",
-      "stupen": "11",
-      "alkohol": "4.8",
-      "styl": "Lime & GreenTea Sour Ale",
+      "pivovar": "Rodinný pivovar Zichovec",
+      "nazev": "Like a Phở",
+      "stupen": "12",
+      "alkohol": "5.1",
+      "styl": "Flavoured Sour Ale",
       "dalsi": "",
-      "raw": "Chroust Ice Tea Sour | Lime & GreenTea Sour Ale | 11° | 4,8% | Chroust"
+      "raw": "Zichovec Like a Phở | Flavoured Sour Ale | 12° | 5,1% | Rodinný pivovar Zichovec"
     },
     {
       "pozice": 10,
@@ -156,12 +156,12 @@
     {
       "pozice": 16,
       "pivovar": "",
-      "nazev": "Malt Worm Limo Vánoční",
+      "nazev": "Malt Worm Limo Orange+Cranberry",
       "stupen": "0",
       "alkohol": "0",
       "styl": "Lemonade",
       "dalsi": "",
-      "raw": "Malt Worm Limo Vánoční | Lemonade | 0° | 0%"
+      "raw": "Malt Worm Limo Orange+Cranberry | Lemonade | 0° | 0%"
     }
   ]
 }

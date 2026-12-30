@@ -1,17 +1,17 @@
 {
   "zdroj": "https://script.google.com/macros/s/AKfycbwjbw54JsFO2Vt_HA8qMqidmMJyxUVEwJyGm_aVaUxD1BQdGj9gWBogD4i3ZZL8ZxBo/exec",
-  "zmeneno": "2026-12-22 12:39",
+  "zmeneno": "2026-12-30 12:55",
   "metoda": "selektor",
   "piva": [
     {
       "pozice": 1,
       "pivovar": "Matuška",
-      "nazev": "DVANÁCTKA",
-      "stupen": "12",
-      "alkohol": "5.1",
+      "nazev": "DESÍTKA",
+      "stupen": "10",
+      "alkohol": "4.2",
       "styl": "LAGER",
       "dalsi": "",
-      "raw": "DVANÁCTKA | LAGER | 12° | 5,1 %"
+      "raw": "DESÍTKA | LAGER | 10° | 4,2 %"
     },
     {
       "pozice": 2,
@@ -56,6 +56,16 @@
     {
       "pozice": 6,
       "pivovar": "Matuška",
+      "nazev": "KILOPILS",
+      "stupen": "12",
+      "alkohol": "5.1",
+      "styl": "WEST COAST PILSNER",
+      "dalsi": "",
+      "raw": "KILOPILS | WEST COAST PILSNER | 12° | 5,1 %"
+    },
+    {
+      "pozice": 7,
+      "pivovar": "Matuška",
       "nazev": "ZLATÁ RAKETA",
       "stupen": "17",
       "alkohol": "7",
@@ -64,7 +74,7 @@
       "raw": "ZLATÁ RAKETA | INDIA PALE ALE | 17° | 7 %"
     },
     {
-      "pozice": 7,
+      "pozice": 8,
       "pivovar": "Matuška",
       "nazev": "VÁNOČNÍ",
       "stupen": "19",
