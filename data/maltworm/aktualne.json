@@ -1,6 +1,6 @@
 {
   "zdroj": "https://maltworm.cz/dnes-na-cepu/",
-  "zmeneno": "2026-12-30 14:57",
+  "zmeneno": "2026-12-30 16:59",
   "metoda": "selektor",
   "piva": [
     {
@@ -25,13 +25,13 @@
     },
     {
       "pozice": 3,
-      "pivovar": "Arcobräu Gräfliches Brauhaus",
-      "nazev": "Urfass Premium Hell",
-      "stupen": "11",
-      "alkohol": "5.2",
-      "styl": "Münchner Helles",
+      "pivovar": "Göller",
+      "nazev": "Drosendorf Dunkles Festbier",
+      "stupen": "13",
+      "alkohol": "5.5",
+      "styl": "Rauchbier",
       "dalsi": "",
-      "raw": "Arcobräu Urfass Premium Hell | Münchner Helles | 11° | 5,2% | Arcobräu Gräfliches Brauhaus"
+      "raw": "Göller Drosendorf Dunkles Festbier | Rauchbier | 13° | 5,5% | Göller"
     },
     {
       "pozice": 4,
