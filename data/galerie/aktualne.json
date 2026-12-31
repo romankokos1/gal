@@ -1,6 +1,6 @@
 {
   "zdroj": "https://www.galeriepiva.cz/",
-  "zmeneno": "2026-12-31 14:02",
+  "zmeneno": "2026-12-31 20:24",
   "metoda": "nadpis",
   "piva": [
     {
@@ -15,13 +15,13 @@
     },
     {
       "pozice": 2,
-      "pivovar": "RAVEN",
-      "nazev": "New Year",
+      "pivovar": "MAZÁK",
+      "nazev": "Cryo Cascade",
       "stupen": "12",
-      "alkohol": "5.1",
-      "styl": "New Beer 2027, APA (motueka, azacca, cryo citra)",
-      "dalsi": "MAZÁK – Cryo Cascade 12°/5,3%/40IBU APA (cryo cascade, cascade, magnum)",
-      "raw": "RAVEN – New Year, New Beer 2027 12°/5,1%/35IBU APA (motueka, azacca, cryo citra) //NEXT// MAZÁK – Cryo Cascade 12°/5,3%/40IBU APA (cryo cascade, cascade, magnum)"
+      "alkohol": "5.3",
+      "styl": "APA (cryo cascade, cascade, magnum)",
+      "dalsi": "",
+      "raw": "MAZÁK – Cryo Cascade 12°/5,3%/40IBU APA (cryo cascade, cascade, magnum)"
     },
     {
       "pozice": 3,
