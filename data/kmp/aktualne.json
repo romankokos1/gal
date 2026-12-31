@@ -1,6 +1,6 @@
 {
   "zdroj": "https://www.klubmalychpivovaru.cz/",
-  "zmeneno": "2026-12-30 12:55",
+  "zmeneno": "2026-12-31 19:52",
   "metoda": "selektor",
   "piva": [
     {
@@ -36,12 +36,12 @@
     {
       "pozice": 4,
       "pivovar": "",
-      "nazev": "Kasteel Rouge",
+      "nazev": "Kasteel Rubus Framboise",
       "stupen": "18",
-      "alkohol": "8",
-      "styl": "belgický višňový speciál",
+      "alkohol": "7",
+      "styl": "Belgický malinový speciál",
       "dalsi": "",
-      "raw": "Kasteel Rouge, belgický višňový speciál, 18° tm., 8% vol. Alc"
+      "raw": "Kasteel Rubus Framboise, Belgický malinový speciál, 18° tm. nef., 7% vol. Alc"
     },
     {
       "pozice": 5,
@@ -85,13 +85,13 @@
     },
     {
       "pozice": 9,
-      "pivovar": "CLOCK",
-      "nazev": "Red Baron",
-      "stupen": "13",
-      "alkohol": "5.4",
-      "styl": "nakuřovaný polotmavý ležák, polo.",
+      "pivovar": "",
+      "nazev": "Dampfbierbrauerei Zwiesel",
+      "stupen": "12",
+      "alkohol": "5.3",
+      "styl": "Weissbier Hell",
       "dalsi": "",
-      "raw": "CLOCK - Red Baron, nakuřovaný polotmavý ležák, 13° polo. nef., 5, 4% vol. Alc, 27 IBU"
+      "raw": "Dampfbierbrauerei Zwiesel, Weissbier Hell, 12° sv. nef., 5, 3% vol. Alc"
     },
     {
       "pozice": 10,

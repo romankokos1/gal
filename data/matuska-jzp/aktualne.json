@@ -1,6 +1,6 @@
 {
   "zdroj": "https://script.google.com/macros/s/AKfycbwjbw54JsFO2Vt_HA8qMqidmMJyxUVEwJyGm_aVaUxD1BQdGj9gWBogD4i3ZZL8ZxBo/exec",
-  "zmeneno": "2026-12-30 12:55",
+  "zmeneno": "2026-12-31 19:52",
   "metoda": "selektor",
   "piva": [
     {
@@ -15,13 +15,13 @@
     },
     {
       "pozice": 2,
-      "pivovar": "Matuška",
-      "nazev": "BYLINNÝ STŘÍZLIVEC",
-      "stupen": "6",
-      "alkohol": "0.5",
-      "styl": "ALC. FREE GOSE",
+      "pivovar": "BOARD",
+      "nazev": "JÍZDA Z PIVA",
+      "stupen": "11",
+      "alkohol": "4.5",
+      "styl": "GOSE",
       "dalsi": "",
-      "raw": "BYLINNÝ STŘÍZLIVEC | ALC. FREE GOSE | 6° | 0,5 %"
+      "raw": "BOARD: JÍZDA Z PIVA | GOSE | 11° | 4,5 %"
     },
     {
       "pozice": 3,
@@ -35,13 +35,13 @@
     },
     {
       "pozice": 4,
-      "pivovar": "BOARD",
-      "nazev": "JÍZDA Z PIVA",
-      "stupen": "11",
-      "alkohol": "4.5",
-      "styl": "GOSE",
+      "pivovar": "Matuška",
+      "nazev": "WINTER ALE",
+      "stupen": "14",
+      "alkohol": "5.8",
+      "styl": "IPA",
       "dalsi": "",
-      "raw": "BOARD: JÍZDA Z PIVA | GOSE | 11° | 4,5 %"
+      "raw": "WINTER ALE | IPA | 14° | 5,8 %"
     },
     {
       "pozice": 5,
@@ -66,22 +66,22 @@
     {
       "pozice": 7,
       "pivovar": "Matuška",
-      "nazev": "ZLATÁ RAKETA",
-      "stupen": "17",
-      "alkohol": "7",
-      "styl": "INDIA PALE ALE",
-      "dalsi": "",
-      "raw": "ZLATÁ RAKETA | INDIA PALE ALE | 17° | 7 %"
-    },
-    {
-      "pozice": 8,
-      "pivovar": "Matuška",
       "nazev": "VÁNOČNÍ",
       "stupen": "19",
       "alkohol": "7.8",
       "styl": "DOPPELBOCK",
       "dalsi": "",
       "raw": "VÁNOČNÍ | DOPPELBOCK | 19° | 7,8 %"
+    },
+    {
+      "pozice": 8,
+      "pivovar": "Matuška",
+      "nazev": "BYLINNÝ STŘÍZLIVEC",
+      "stupen": "6",
+      "alkohol": "0.5",
+      "styl": "ALC. FREE GOSE",
+      "dalsi": "",
+      "raw": "BYLINNÝ STŘÍZLIVEC | ALC. FREE GOSE | 6° | 0,5 %"
     }
   ]
 }

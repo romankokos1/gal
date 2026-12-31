@@ -1,17 +1,17 @@
 {
   "zdroj": "https://beerspotprague.cz/beer-list/",
-  "zmeneno": "2026-12-29 19:43",
+  "zmeneno": "2026-12-31 19:52",
   "metoda": "selektor",
   "piva": [
     {
       "pozice": 1,
-      "pivovar": "Akciový pivovar Libertas",
-      "nazev": "Libertas Bohemian Beer",
+      "pivovar": "JungBerg",
+      "nazev": "300 Kurven",
       "stupen": "10",
-      "alkohol": "4.2",
-      "styl": "Lager - Světlé (Czech Pale)",
+      "alkohol": "4.1",
+      "styl": "Pilsner - Czech",
       "dalsi": "",
-      "raw": "Libertas 10° Bohemian Beer | Lager - Světlé (Czech Pale) | 4.2% ABV | Akciový pivovar Libertas"
+      "raw": "300 Kurven 10° | Pilsner - Czech | 4.1% ABV | Pivovar JungBerg"
     },
     {
       "pozice": 2,
@@ -66,22 +66,22 @@
     {
       "pozice": 7,
       "pivovar": "Mazák",
-      "nazev": "Vánoční IPA",
+      "nazev": "Sabro Modern IPA 14",
       "stupen": "",
-      "alkohol": "6.7",
+      "alkohol": "6",
       "styl": "IPA - American",
       "dalsi": "",
-      "raw": "Vánoční IPA | IPA - American | 6.7% ABV | Pivovar Mazák"
+      "raw": "Sabro Modern IPA 14 | IPA - American | 6% ABV | Pivovar Mazák"
     },
     {
       "pozice": 8,
-      "pivovar": "SQBRU [skjuːbru]",
-      "nazev": "Ornatus",
+      "pivovar": "Garp",
+      "nazev": "Garp 811 - Raspberry Sour",
       "stupen": "",
-      "alkohol": "6.8",
-      "styl": "Sour - Fruited Gose",
+      "alkohol": "4.2",
+      "styl": "Sour - Fruited",
       "dalsi": "",
-      "raw": "Ornatus | Sour - Fruited Gose | 6.8% ABV | SQBRU [skjuːbru]"
+      "raw": "Garp 811 - Raspberry Sour | Sour - Fruited | 4.2% ABV | Pivovar Garp"
     },
     {
       "pozice": 9,
