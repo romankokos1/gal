@@ -1,6 +1,6 @@
 {
   "zdroj": "https://drinkoteka.cz/",
-  "zmeneno": "2026-12-30 21:04",
+  "zmeneno": "2026-12-31 17:42",
   "metoda": "selektor",
   "piva": [
     {
@@ -25,26 +25,16 @@
     },
     {
       "pozice": 3,
-      "pivovar": "ZICHOVEC",
-      "nazev": "Big Swag 20",
+      "pivovar": "NOZIB",
+      "nazev": "ADVENTURES #20 Mosaic+Motueka",
       "stupen": "",
-      "alkohol": "9.0",
-      "styl": "Double New England",
+      "alkohol": "5.6",
+      "styl": "New England",
       "dalsi": "",
-      "raw": "Big Swag 20 | Double New England · 9.0% | ZICHOVEC"
+      "raw": "ADVENTURES #20 Mosaic+Motueka | New England · 5.6% | NOZIB"
     },
     {
       "pozice": 4,
-      "pivovar": "ZICHOVEC",
-      "nazev": "Nothing But Luna",
-      "stupen": "",
-      "alkohol": "7.0",
-      "styl": "New England",
-      "dalsi": "",
-      "raw": "Nothing But Luna | New England · 7.0% | ZICHOVEC"
-    },
-    {
-      "pozice": 5,
       "pivovar": "Verdant X Pinta",
       "nazev": "Beskidy",
       "stupen": "",
@@ -54,7 +44,7 @@
       "raw": "Beskidy | New England · 6.5% | Verdant X Pinta"
     },
     {
-      "pozice": 6,
+      "pozice": 5,
       "pivovar": "Ārpus",
       "nazev": "Cryo Mosaic X Nectaron X Krush",
       "stupen": "",
@@ -64,17 +54,17 @@
       "raw": "Cryo Mosaic X Nectaron X Krush | New England · 6.3% | Ārpus"
     },
     {
-      "pozice": 7,
+      "pozice": 6,
       "pivovar": "Bizon",
-      "nazev": "Nostalgie 77",
+      "nazev": "Nostalgie",
       "stupen": "",
       "alkohol": "4.7",
-      "styl": "Pilsner - Czech",
+      "styl": "Ležák / Pilsner",
       "dalsi": "",
-      "raw": "Nostalgie 77 | Pilsner - Czech · 4.7% | Pivovar Bizon"
+      "raw": "Nostalgie | Ležák / Pilsner · 4.7% | Pivovar Bizon"
     },
     {
-      "pozice": 8,
+      "pozice": 7,
       "pivovar": "Ārpus",
       "nazev": "Cognac Barrel Aged Stout",
       "stupen": "",
@@ -84,7 +74,7 @@
       "raw": "Cognac Barrel Aged Stout | 13.5% | Ārpus"
     },
     {
-      "pozice": 9,
+      "pozice": 8,
       "pivovar": "Baghaven",
       "nazev": "Havnesæson Blend 4",
       "stupen": "",
