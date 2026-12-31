@@ -1,6 +1,6 @@
 {
   "zdroj": "https://maltworm.cz/dnes-na-cepu/",
-  "zmeneno": "2026-12-30 23:05",
+  "zmeneno": "2026-12-31 13:22",
   "metoda": "selektor",
   "piva": [
     {
@@ -15,13 +15,13 @@
     },
     {
       "pozice": 2,
-      "pivovar": "Kos",
-      "nazev": "Mr. Kotel",
-      "stupen": "11",
-      "alkohol": "4.5",
+      "pivovar": "Stern",
+      "nazev": "Ponávka",
+      "stupen": "10",
+      "alkohol": "4.1",
       "styl": "Czech Pale Lager",
       "dalsi": "",
-      "raw": "Kos Mr. Kotel | Czech Pale Lager | 11° | 4,5% | Kos"
+      "raw": "Stern Ponávka | Czech Pale Lager | 10° | 4,1% | Stern"
     },
     {
       "pozice": 3,
@@ -76,12 +76,12 @@
     {
       "pozice": 8,
       "pivovar": "Malt Worm",
-      "nazev": "Zimní Sourname višeň",
+      "nazev": "Zimní Sourname malina",
       "stupen": "13",
       "alkohol": "5.4",
-      "styl": "Sour Cherry Sour Ale",
+      "styl": "Raspberry Sour Ale",
       "dalsi": "",
-      "raw": "Malt Worm Zimní Sourname višeň | Sour Cherry Sour Ale | 13° | 5,4% | Malt Worm"
+      "raw": "Malt Worm Zimní Sourname malina | Raspberry Sour Ale | 13° | 5,4% | Malt Worm"
     },
     {
       "pozice": 9,
