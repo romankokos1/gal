@@ -1,6 +1,6 @@
 {
   "zdroj": "https://maltworm.cz/dnes-na-cepu/",
-  "zmeneno": "2026-12-31 13:22",
+  "zmeneno": "2026-12-31 23:55",
   "metoda": "selektor",
   "piva": [
     {
@@ -15,13 +15,13 @@
     },
     {
       "pozice": 2,
-      "pivovar": "Stern",
-      "nazev": "Ponávka",
+      "pivovar": "Obora",
+      "nazev": "Výčepní 10",
       "stupen": "10",
-      "alkohol": "4.1",
+      "alkohol": "4",
       "styl": "Czech Pale Lager",
       "dalsi": "",
-      "raw": "Stern Ponávka | Czech Pale Lager | 10° | 4,1% | Stern"
+      "raw": "Obora Výčepní 10 | Czech Pale Lager | 10° | 4% | Obora"
     },
     {
       "pozice": 3,
@@ -45,13 +45,13 @@
     },
     {
       "pozice": 5,
-      "pivovar": "Blud",
-      "nazev": "Hejz",
-      "stupen": "11",
-      "alkohol": "4.7",
+      "pivovar": "Obora",
+      "nazev": "Ale NE",
+      "stupen": "12",
+      "alkohol": "5",
       "styl": "New England Pale Ale",
       "dalsi": "",
-      "raw": "Blud Hejz | New England Pale Ale | 11° | 4,7% | Blud"
+      "raw": "Obora Ale NE | New England Pale Ale | 12° | 5% | Obora"
     },
     {
       "pozice": 6,
@@ -105,13 +105,13 @@
     },
     {
       "pozice": 11,
-      "pivovar": "Unertl Haag",
-      "nazev": "Weißbier",
-      "stupen": "",
-      "alkohol": "4.8",
+      "pivovar": "Ayinger",
+      "nazev": "Bräuweisse",
+      "stupen": "11.8",
+      "alkohol": "5.1",
       "styl": "Hefeweizen",
       "dalsi": "",
-      "raw": "Unertl Weißbier | Hefeweizen | ° | 4,8% | Unertl Haag"
+      "raw": "Ayinger Bräuweisse | Hefeweizen | 11.8° | 5,1% | Ayinger"
     },
     {
       "pozice": 12,
