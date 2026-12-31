@@ -1,1 +1,42 @@
-[]
+[
+  {
+    "pivovar": "CHROUST",
+    "nazev": "Světlé",
+    "stupen": "11",
+    "alkohol": "5.1",
+    "styl": "světlý ležák inspirovaný něm. helles",
+    "raw": "CHROUST – Světlé 11°/5,1%/20IBU světlý ležák inspirovaný něm. helles"
+  },
+  {
+    "pivovar": "MAZÁK",
+    "nazev": "Cryo Cascade",
+    "stupen": "12",
+    "alkohol": "5.3",
+    "styl": "APA (cryo cascade, cascade, magnum)",
+    "raw": "MAZÁK – Cryo Cascade 12°/5,3%/40IBU APA (cryo cascade, cascade, magnum)"
+  },
+  {
+    "pivovar": "FALKON",
+    "nazev": "Meteor",
+    "stupen": "13",
+    "alkohol": "5.6",
+    "styl": "Oldschool Modern IPA (citra cryo, nectaron, nz cascade)",
+    "raw": "FALKON – Meteor 13°/5,6% Oldschool Modern IPA (citra cryo, nectaron, nz cascade)"
+  },
+  {
+    "pivovar": "GAMMA (DK) + HOP HOOLIGANS (RO) + SIBEERIA",
+    "nazev": "Tubular",
+    "stupen": "",
+    "alkohol": "5.5",
+    "styl": "Cold IPA (cryo centennial, ella, nelson)",
+    "raw": "GAMMA (DK) + HOP HOOLIGANS (RO) + SIBEERIA – Tubular 5,5% Cold IPA (cryo centennial, ella, nelson)"
+  },
+  {
+    "pivovar": "ZLOUN",
+    "nazev": "Orange & Honey",
+    "stupen": "11",
+    "alkohol": "3.5",
+    "styl": "kyseláč s medem a pomerančem",
+    "raw": "ZLOUN – Orange & Honey 11°/3,5% kyseláč s medem a pomerančem"
+  }
+]

@@ -1,27 +1,27 @@
 {
   "zdroj": "https://www.galeriepiva.cz/",
-  "zmeneno": "2026-12-30 21:35",
+  "zmeneno": "2026-12-31 14:02",
   "metoda": "nadpis",
   "piva": [
     {
       "pozice": 1,
-      "pivovar": "ČESTMÍR",
-      "nazev": "Čest",
-      "stupen": "11",
-      "alkohol": "4.5",
-      "styl": "světlý ležák",
-      "dalsi": "",
-      "raw": "ČESTMÍR – Čest 11°/4,5% světlý ležák"
+      "pivovar": "SIBEERIA",
+      "nazev": "The Napper",
+      "stupen": "13",
+      "alkohol": "5.6",
+      "styl": "světlý ležák (žpč, saaz shine)",
+      "dalsi": "CHROUST – Světlé 11°/5,1%/20IBU světlý ležák inspirovaný něm. helles",
+      "raw": "SIBEERIA – The Napper 13°/5,6% světlý ležák (žpč, saaz shine) //NEXT// CHROUST – Světlé 11°/5,1%/20IBU světlý ležák inspirovaný něm. helles"
     },
     {
       "pozice": 2,
-      "pivovar": "CLOCK",
-      "nazev": "Clock",
+      "pivovar": "RAVEN",
+      "nazev": "New Year",
       "stupen": "12",
-      "alkohol": "5.2",
-      "styl": "APA (simcoe, cascade)",
-      "dalsi": "",
-      "raw": "CLOCK – Clock 12°/5,2% APA (simcoe, cascade)"
+      "alkohol": "5.1",
+      "styl": "New Beer 2027, APA (motueka, azacca, cryo citra)",
+      "dalsi": "MAZÁK – Cryo Cascade 12°/5,3%/40IBU APA (cryo cascade, cascade, magnum)",
+      "raw": "RAVEN – New Year, New Beer 2027 12°/5,1%/35IBU APA (motueka, azacca, cryo citra) //NEXT// MAZÁK – Cryo Cascade 12°/5,3%/40IBU APA (cryo cascade, cascade, magnum)"
     },
     {
       "pozice": 3,
@@ -30,8 +30,8 @@
       "stupen": "14",
       "alkohol": "6.2",
       "styl": "NEIPA (cryo, mosaic)",
-      "dalsi": "",
-      "raw": "ČIERNÝ KAMEN(SK) – Juicy Sofi 14°/6,2% NEIPA (cryo, mosaic)"
+      "dalsi": "FALKON – Meteor 13°/5,6% Oldschool Modern IPA (citra cryo, nectaron, nz cascade)",
+      "raw": "ČIERNÝ KAMEN(SK) – Juicy Sofi 14°/6,2% NEIPA (cryo, mosaic) //NEXT// FALKON – Meteor 13°/5,6% Oldschool Modern IPA (citra cryo, nectaron, nz cascade)"
     },
     {
       "pozice": 4,
@@ -40,8 +40,8 @@
       "stupen": "13",
       "alkohol": "5.6",
       "styl": "čokoládo malinový stout",
-      "dalsi": "",
-      "raw": "SKJUBRU & GALERIE PIVA – To se Muselo Stout 13°/5,6% čokoládo malinový stout"
+      "dalsi": "GAMMA (DK) + HOP HOOLIGANS (RO) + SIBEERIA – Tubular 5,5% Cold IPA (cryo centennial, ella, nelson)",
+      "raw": "SKJUBRU & GALERIE PIVA – To se Muselo Stout 13°/5,6% čokoládo malinový stout //NEXT// GAMMA (DK) + HOP HOOLIGANS (RO) + SIBEERIA – Tubular 5,5% Cold IPA (cryo centennial, ella, nelson)"
     },
     {
       "pozice": 5,
@@ -50,8 +50,8 @@
       "stupen": "19",
       "alkohol": "6.8",
       "styl": "Pastry Sour Ale w/ Blackcurrant, Dates & Vanilla",
-      "dalsi": "",
-      "raw": "SIBEERIA – The Candle Keeper 19°/6,8% Pastry Sour Ale w/ Blackcurrant, Dates & Vanilla"
+      "dalsi": "ZLOUN – Orange & Honey 11°/3,5% kyseláč s medem a pomerančem",
+      "raw": "SIBEERIA – The Candle Keeper 19°/6,8% Pastry Sour Ale w/ Blackcurrant, Dates & Vanilla //NEXT// ZLOUN – Orange & Honey 11°/3,5% kyseláč s medem a pomerančem"
     }
   ]
 }
