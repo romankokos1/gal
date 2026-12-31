@@ -1,17 +1,17 @@
 {
   "zdroj": "https://www.galeriepiva.cz/",
-  "zmeneno": "2026-12-31 20:24",
+  "zmeneno": "2026-12-31 21:54",
   "metoda": "nadpis",
   "piva": [
     {
       "pozice": 1,
-      "pivovar": "SIBEERIA",
-      "nazev": "The Napper",
-      "stupen": "13",
-      "alkohol": "5.6",
-      "styl": "světlý ležák (žpč, saaz shine)",
-      "dalsi": "CHROUST – Světlé 11°/5,1%/20IBU světlý ležák inspirovaný něm. helles",
-      "raw": "SIBEERIA – The Napper 13°/5,6% světlý ležák (žpč, saaz shine) //NEXT// CHROUST – Světlé 11°/5,1%/20IBU světlý ležák inspirovaný něm. helles"
+      "pivovar": "CHROUST",
+      "nazev": "Světlé",
+      "stupen": "11",
+      "alkohol": "5.1",
+      "styl": "světlý ležák inspirovaný něm. helles",
+      "dalsi": "",
+      "raw": "CHROUST – Světlé 11°/5,1%/20IBU světlý ležák inspirovaný něm. helles"
     },
     {
       "pozice": 2,
@@ -25,13 +25,13 @@
     },
     {
       "pozice": 3,
-      "pivovar": "ČIERNÝ KAMEN(SK)",
-      "nazev": "Juicy Sofi",
-      "stupen": "14",
-      "alkohol": "6.2",
-      "styl": "NEIPA (cryo, mosaic)",
-      "dalsi": "FALKON – Meteor 13°/5,6% Oldschool Modern IPA (citra cryo, nectaron, nz cascade)",
-      "raw": "ČIERNÝ KAMEN(SK) – Juicy Sofi 14°/6,2% NEIPA (cryo, mosaic) //NEXT// FALKON – Meteor 13°/5,6% Oldschool Modern IPA (citra cryo, nectaron, nz cascade)"
+      "pivovar": "FALKON",
+      "nazev": "Meteor",
+      "stupen": "13",
+      "alkohol": "5.6",
+      "styl": "Oldschool Modern IPA (citra cryo, nectaron, nz cascade)",
+      "dalsi": "",
+      "raw": "FALKON – Meteor 13°/5,6% Oldschool Modern IPA (citra cryo, nectaron, nz cascade)"
     },
     {
       "pozice": 4,

@@ -1,21 +1,5 @@
 [
   {
-    "pivovar": "CHROUST",
-    "nazev": "Světlé",
-    "stupen": "11",
-    "alkohol": "5.1",
-    "styl": "světlý ležák inspirovaný něm. helles",
-    "raw": "CHROUST – Světlé 11°/5,1%/20IBU světlý ležák inspirovaný něm. helles"
-  },
-  {
-    "pivovar": "FALKON",
-    "nazev": "Meteor",
-    "stupen": "13",
-    "alkohol": "5.6",
-    "styl": "Oldschool Modern IPA (citra cryo, nectaron, nz cascade)",
-    "raw": "FALKON – Meteor 13°/5,6% Oldschool Modern IPA (citra cryo, nectaron, nz cascade)"
-  },
-  {
     "pivovar": "GAMMA (DK) + HOP HOOLIGANS (RO) + SIBEERIA",
     "nazev": "Tubular",
     "stupen": "",
