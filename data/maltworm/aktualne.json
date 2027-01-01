@@ -1,6 +1,6 @@
 {
   "zdroj": "https://maltworm.cz/dnes-na-cepu/",
-  "zmeneno": "2027-01-01 19:57",
+  "zmeneno": "2027-01-01 21:59",
   "metoda": "selektor",
   "piva": [
     {
@@ -55,13 +55,13 @@
     },
     {
       "pozice": 6,
-      "pivovar": "Nozib",
-      "nazev": "Your Dad’s IPA",
-      "stupen": "14",
-      "alkohol": "6.4",
+      "pivovar": "Mazák",
+      "nazev": "Rainbow of Death",
+      "stupen": "16",
+      "alkohol": "7",
       "styl": "American IPA",
       "dalsi": "",
-      "raw": "Nozib Your Dad’s IPA | American IPA | 14° | 6,4% | Nozib"
+      "raw": "Mazák Rainbow of Death | American IPA | 16° | 7% | Mazák"
     },
     {
       "pozice": 7,
@@ -115,13 +115,13 @@
     },
     {
       "pozice": 12,
-      "pivovar": "Sibeeria",
-      "nazev": "The Sock Giver",
-      "stupen": "16",
-      "alkohol": "6",
-      "styl": "Oatmeal Stout",
+      "pivovar": "Matuška",
+      "nazev": "Čert",
+      "stupen": "11",
+      "alkohol": "4.9",
+      "styl": "English Porter/Stout",
       "dalsi": "",
-      "raw": "Sibeeria The Sock Giver | Oatmeal Stout | 16° | 6% | Sibeeria"
+      "raw": "Matuška Čert | English Porter/Stout | 11° | 4,9% | Matuška"
     },
     {
       "pozice": 13,
