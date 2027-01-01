@@ -1,6 +1,6 @@
 {
   "zdroj": "https://www.crafthouse.cz/en/",
-  "zmeneno": "2026-12-30 19:02",
+  "zmeneno": "2027-01-01 17:55",
   "metoda": "selektor",
   "piva": [
     {
@@ -155,6 +155,16 @@
     },
     {
       "pozice": 16,
+      "pivovar": "NOZIB Special Brews",
+      "nazev": "NEIPA ADVENTURES #20 Mosaic + Motueka",
+      "stupen": "",
+      "alkohol": "5.6",
+      "styl": "IPA - New England / Hazy",
+      "dalsi": "",
+      "raw": "NEIPA ADVENTURES #20 Mosaic + Motueka | IPA - New England / Hazy | 5.6% ABV | NOZIB Special Brews / CZ"
+    },
+    {
+      "pozice": 17,
       "pivovar": "Chroust",
       "nazev": "Anežka Ch.",
       "stupen": "",
@@ -164,7 +174,7 @@
       "raw": "Anežka Ch. | IPA - Triple New England / Hazy | 9.5% ABV | Chroust / CZ"
     },
     {
-      "pozice": 17,
+      "pozice": 18,
       "pivovar": "Čestmír",
       "nazev": "Immortal Stout 15",
       "stupen": "",
@@ -174,7 +184,7 @@
       "raw": "Immortal Stout 15 | Stout - Oatmeal | 6.5% ABV | Pivovar Čestmír / CZ"
     },
     {
-      "pozice": 18,
+      "pozice": 19,
       "pivovar": "Obora",
       "nazev": "Imperial Porter",
       "stupen": "",
@@ -184,7 +194,7 @@
       "raw": "Imperial Porter | Porter - Imperial / Double | 6.9% ABV | Pivovar Obora / CZ"
     },
     {
-      "pozice": 19,
+      "pozice": 20,
       "pivovar": "Brouwerij De Brabandere",
       "nazev": "Petrus Red",
       "stupen": "",
@@ -194,7 +204,7 @@
       "raw": "Petrus Red | Fruit Beer | 8.5% ABV | Brouwerij De Brabandere / BE"
     },
     {
-      "pozice": 20,
+      "pozice": 21,
       "pivovar": "Cobolis",
       "nazev": "Meč Světla",
       "stupen": "24",
