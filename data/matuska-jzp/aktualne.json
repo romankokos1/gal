@@ -1,6 +1,6 @@
 {
   "zdroj": "https://script.google.com/macros/s/AKfycbwjbw54JsFO2Vt_HA8qMqidmMJyxUVEwJyGm_aVaUxD1BQdGj9gWBogD4i3ZZL8ZxBo/exec",
-  "zmeneno": "2026-12-31 19:52",
+  "zmeneno": "2027-01-01 13:51",
   "metoda": "selektor",
   "piva": [
     {
@@ -66,12 +66,12 @@
     {
       "pozice": 7,
       "pivovar": "Matuška",
-      "nazev": "VÁNOČNÍ",
+      "nazev": "DŘEVO",
       "stupen": "19",
       "alkohol": "7.8",
-      "styl": "DOPPELBOCK",
+      "styl": "WOOD-AGED DOPPELBOCK",
       "dalsi": "",
-      "raw": "VÁNOČNÍ | DOPPELBOCK | 19° | 7,8 %"
+      "raw": "DŘEVO | WOOD-AGED DOPPELBOCK | 19° | 7,8 %"
     },
     {
       "pozice": 8,
