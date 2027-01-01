@@ -1,6 +1,6 @@
 {
   "zdroj": "https://maltworm.cz/dnes-na-cepu/",
-  "zmeneno": "2027-01-01 17:55",
+  "zmeneno": "2027-01-01 19:57",
   "metoda": "selektor",
   "piva": [
     {
@@ -15,13 +15,13 @@
     },
     {
       "pozice": 2,
-      "pivovar": "Obora",
-      "nazev": "Výčepní 10",
+      "pivovar": "Parní pivovar Hauskrecht",
+      "nazev": "Špilberk",
       "stupen": "10",
-      "alkohol": "4",
-      "styl": "Czech Pale Lager",
+      "alkohol": "3.8",
+      "styl": "Pale Lager",
       "dalsi": "",
-      "raw": "Obora Výčepní 10 | Czech Pale Lager | 10° | 4% | Obora"
+      "raw": "Hauskrecht Špilberk | Pale Lager | 10° | 3,8% | Parní pivovar Hauskrecht"
     },
     {
       "pozice": 3,
@@ -125,13 +125,13 @@
     },
     {
       "pozice": 13,
-      "pivovar": "Radouš",
-      "nazev": "Radoush Stout",
-      "stupen": "12",
-      "alkohol": "5",
-      "styl": "Stout/Porter",
+      "pivovar": "Wild Creatures",
+      "nazev": "Meditation (2020)",
+      "stupen": "15",
+      "alkohol": "7.2",
+      "styl": "Wild Beer (Spontaneous Fermentation)",
       "dalsi": "",
-      "raw": "Radouš Radoush Stout | Stout/Porter | 12° | 5% | Radouš"
+      "raw": "Wild Creatures Meditation (2020) | Wild Beer (Spontaneous Fermentation) | 15° | 7,2% | Wild Creatures"
     },
     {
       "pozice": 14,
