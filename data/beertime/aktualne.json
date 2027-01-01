@@ -1,6 +1,6 @@
 {
   "zdroj": "https://www.beertime.pub/",
-  "zmeneno": "2027-01-01 13:51",
+  "zmeneno": "2027-01-01 15:53",
   "metoda": "selektor",
   "piva": [
     {
@@ -95,13 +95,13 @@
     },
     {
       "pozice": 10,
-      "pivovar": "VIK",
-      "nazev": "Cloudy Session",
+      "pivovar": "RAVEN",
+      "nazev": "New Year, New Beer",
       "stupen": "12",
-      "alkohol": "4.8",
-      "styl": "Hazy Pale Ale",
+      "alkohol": "5.1",
+      "styl": "A.P.A.",
       "dalsi": "",
-      "raw": "VIK | Cloudy Session | Hazy Pale Ale 12°, Alc. 4,8%, IBU 27"
+      "raw": "RAVEN | New Year, New Beer | A.P.A. 12°, Alc. 5,1%"
     },
     {
       "pozice": 11,
@@ -115,13 +115,13 @@
     },
     {
       "pozice": 12,
-      "pivovar": "STRAHOV / ZICHOVEC",
-      "nazev": "Germknödel",
-      "stupen": "17",
-      "alkohol": "6.5",
-      "styl": "Doppelbock",
+      "pivovar": "ZHŮŘÁK",
+      "nazev": "Winter Solstice",
+      "stupen": "14",
+      "alkohol": "6.1",
+      "styl": "White I.P.A.",
       "dalsi": "",
-      "raw": "STRAHOV / ZICHOVEC | Germknödel | Doppelbock 17°, Alc. 6,5%"
+      "raw": "ZHŮŘÁK | Winter Solstice | White I.P.A. 14°, Alc. 6,1%, IBU 45"
     },
     {
       "pozice": 13,
