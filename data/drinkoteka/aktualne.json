@@ -1,6 +1,6 @@
 {
   "zdroj": "https://drinkoteka.cz/",
-  "zmeneno": "2026-12-31 19:52",
+  "zmeneno": "2027-01-02 14:41",
   "metoda": "selektor",
   "piva": [
     {
@@ -55,16 +55,6 @@
     },
     {
       "pozice": 6,
-      "pivovar": "Bizon",
-      "nazev": "Nostalgie",
-      "stupen": "",
-      "alkohol": "4.7",
-      "styl": "Ležák / Pilsner",
-      "dalsi": "",
-      "raw": "Nostalgie | Ležák / Pilsner · 4.7% | Pivovar Bizon"
-    },
-    {
-      "pozice": 7,
       "pivovar": "Baghaven",
       "nazev": "Havnesæson Blend 4",
       "stupen": "",
