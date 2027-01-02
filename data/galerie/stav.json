@@ -1,10 +1,9 @@
 {
-  "chyby_v_rade": 1,
+  "chyby_v_rade": 0,
   "posledni_kontrola": "2027-01-02",
   "metoda": "nadpis",
   "pocet_piv": 5,
   "posledni_zmena": "2027-01-02 14:11",
-  "zpusob_stazeni": "hlavicky",
-  "posledni_chyba": "2027-01-02 15:20",
-  "chyba": "Stránku se nepodařilo stáhnout: HTTP 429 (hlavicky); prohlížeč dostal HTTP 429 (prohlizec)"
+  "zpusob_stazeni": "prohlizec",
+  "posledni_chyba": "2027-01-02 15:20"
 }
