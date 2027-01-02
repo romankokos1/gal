@@ -1,17 +1,17 @@
 {
   "zdroj": "https://www.galeriepiva.cz/",
-  "zmeneno": "2026-12-31 21:54",
+  "zmeneno": "2027-01-02 14:11",
   "metoda": "nadpis",
   "piva": [
     {
       "pozice": 1,
-      "pivovar": "CHROUST",
-      "nazev": "Světlé",
+      "pivovar": "MAZÁK",
+      "nazev": "Extra Hořká",
       "stupen": "11",
-      "alkohol": "5.1",
-      "styl": "světlý ležák inspirovaný něm. helles",
+      "alkohol": "4.4",
+      "styl": "světlý ležák",
       "dalsi": "",
-      "raw": "CHROUST – Světlé 11°/5,1%/20IBU světlý ležák inspirovaný něm. helles"
+      "raw": "MAZÁK – Extra Hořká 11°/4,4% světlý ležák"
     },
     {
       "pozice": 2,
